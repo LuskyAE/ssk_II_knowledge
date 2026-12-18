@@ -12,5 +12,12 @@
     "description": "Snímková frekvencia, história projekcie, prekladaný obraz, farebná televízia a vysoké fps.",
     "file": "02_frame_rate.json",
     "count": 100
+  },
+  {
+    "id": "03",
+    "title": "Pomer strán a pixel",
+    "description": "Zápis pomeru strán, DAR, SAR, PAR, čierne pásy a výpočet rozmerov pre video a projekciu.",
+    "file": "03_aspect_ratio.json",
+    "count": 100
   }
 ]
