@@ -1,7 +1,7 @@
 {
   "id": "01",
   "title": "Video štandardy",
-  "version": "1.1",
+  "version": "1.2",
   "questions": [
     {
       "id": "v01-001",
@@ -10,9 +10,9 @@
       "question": "Ktoré štyri parametre obrazu sú základom tejto hodiny?",
       "answers": [
         "Rozlíšenie, fps, pomer strán a metóda snímania",
-        "Hlasitosť, kodek, formát a bitrate",
-        "Rozlíšenie, názov súboru, veľkosť súboru a dátum",
-        "FPS, hlasitosť, titulky a bitrate"
+        "Rozlíšenie, fps, pomer strán a dĺžka klipu",
+        "Rozlíšenie, pomer strán, metóda snímania a veľkosť monitora",
+        "Rozlíšenie, snímková frekvencia, dĺžka klipu a názov súboru"
       ],
       "correct": 0,
       "explanation": "Štyri sledované parametre určujú priestorové rozlíšenie, časovú frekvenciu, proporcie obrazu a spôsob skladania snímok."
@@ -23,10 +23,10 @@
       "level": 1,
       "question": "Čo definujú video štandardy?",
       "answers": [
-        "Dohodnuté technické vlastnosti video signálu",
-        "Iba žáner filmového diela",
-        "Iba cenu kamery",
-        "Iba dĺžku videa"
+        "Dohodnuté technické vlastnosti obrazového signálu",
+        "Výhradne spôsob uloženia stôp do súboru",
+        "Výhradne požiadavky na fyzické rozmery displeja",
+        "Výhradne spôsob kompresie obrazovej stopy"
       ],
       "correct": 0,
       "explanation": "Štandardy umožňujú kompatibilný záznam, spracovanie a zobrazenie videa."
@@ -66,9 +66,9 @@
       "question": "Ktorý parameter je vyjadrený zápisom 16 : 9?",
       "answers": [
         "Pomer strán obrazu",
-        "Počet snímok za sekundu",
-        "Rozlíšenie v pixeloch",
-        "Poradie polí"
+        "Snímková frekvencia",
+        "Rozlíšenie snímky v pixeloch",
+        "Metóda snímania"
       ],
       "correct": 0,
       "explanation": "Pomer strán je proporčný vzťah šírky a výšky."
@@ -105,15 +105,15 @@
       "id": "v01-008",
       "subtopic": "Základné parametre",
       "level": 2,
-      "question": "Dve videá majú rovnaké rozlíšenie, ale jedno 25 fps a druhé 50 fps. Čím sa líšia?",
+      "question": "Dva progresívne klipy majú rovnaký raster. Prvý má 25 fps, druhý 50 fps. Ktorý údaj je pri druhom klipe dvojnásobný?",
       "answers": [
-        "Časovým vzorkovaním pohybu",
-        "Počtom pixelov jednej snímky",
-        "Automaticky pomerom strán",
-        "Nutne farebnou hĺbkou"
+        "Počet snímok za sekundu",
+        "Počet pixelov v jednej snímke",
+        "Trvanie jednej snímky",
+        "Výška obrazu v pixeloch"
       ],
       "correct": 0,
-      "explanation": "Rozlíšenie určuje detaily jednej snímky, fps počet snímok v čase."
+      "explanation": "Pri 50 fps sa za sekundu zaznamená dvakrát viac snímok. Raster je v oboch prípadoch rovnaký."
     },
     {
       "id": "v01-009",
@@ -130,18 +130,18 @@
       "explanation": "Rovnaké rozlíšenie 1920 × 1080 môže byť progresívne aj prekladané; označenie i to explicitne určuje."
     },
     {
-      "id": "v01-010",
+      "id": "v01-010-r1",
       "subtopic": "Základné parametre",
       "level": 3,
-      "question": "Dve videá majú rovnaké štyri základné parametre. Musia mať rovnakú vizuálnu kvalitu?",
+      "question": "Dva klipy majú zhodné rozlíšenie, fps, pomer strán aj metódu snímania. V druhom je tvár menej ostrá. Ktorá príčina je zlučiteľná s týmito údajmi?",
       "answers": [
-        "Nie, záleží aj na optike, svetle, kompresii a ďalších vlastnostiach",
-        "Áno, vždy",
-        "Áno, ak je rozlíšenie aspoň HD",
-        "Nie, pretože rovnaké fps nikdy neexistuje"
+        "Druhý záber bol nepresne zaostrený.",
+        "Druhý záber má menej pixelov v snímke.",
+        "Druhý záber má menej snímok za sekundu.",
+        "Druhý záber má odlišnú metódu snímania."
       ],
       "correct": 0,
-      "explanation": "Štyri parametre opisujú technické vlastnosti signálu, no nezaručujú kvalitu zdroja ani spracovania."
+      "explanation": "Rozlíšenie opisuje rozmery rastra. Množstvo viditeľných detailov závisí aj od toho, čo pri zázname zachytila optika."
     },
     {
       "id": "v01-011",
@@ -191,13 +191,13 @@
       "level": 1,
       "question": "Čomu zodpovedá jeden megapixel (1 MP)?",
       "answers": [
-        "Približne 1 000 000 pixelom",
-        "1 000 pixelom",
-        "2 000 000 pixelom",
-        "1 024 pixelom"
+        "1 000 000 pixelom",
+        "1 024 000 pixelom",
+        "100 000 pixelom",
+        "10 000 000 pixelom"
       ],
       "correct": 0,
-      "explanation": "Mega znamená milión; MP je jednotka počtu obrazových bodov."
+      "explanation": "Predpona mega označuje milión. Jeden megapixel je presne milión pixelov."
     },
     {
       "id": "v01-015",
@@ -206,9 +206,9 @@
       "question": "Ako zistíš celkový počet pixelov jednej snímky?",
       "answers": [
         "Vynásobíš šírku a výšku v pixeloch",
-        "Sčítaš šírku a výšku",
-        "Vydelíš fps rozlíšením",
-        "Vynásobíš iba výšku hodnotou fps"
+        "Sčítaš šírku a výšku v pixeloch",
+        "Vydelíš šírku výškou",
+        "Vynásobíš šírku hodnotou fps"
       ],
       "correct": 0,
       "explanation": "Každý riadok obsahuje daný počet pixelov; počet riadkov je výška."
@@ -312,18 +312,18 @@
       "explanation": "7680/1920 = 4 a 4320/1080 = 4; 4 × 4 = 16."
     },
     {
-      "id": "v01-023",
+      "id": "v01-023-r1",
       "subtopic": "Rozlíšenie a megapixely",
       "level": 3,
-      "question": "Ako sa zmení počet pixelov, ak sa zdvojnásobí šírka aj výška obrazu?",
+      "question": "Obrazový raster zmenšíš na polovicu šírky a polovicu výšky. Aká časť pôvodného počtu pixelov ostane v jednej snímke?",
       "answers": [
-        "Zväčší sa štvornásobne",
-        "Zväčší sa dvojnásobne",
-        "Zostane rovnaký",
-        "Zväčší sa o polovicu"
+        "Štvrtina",
+        "Polovica",
+        "Tri štvrtiny",
+        "Osmina"
       ],
       "correct": 0,
-      "explanation": "Počet pixelov je súčin dvoch rozmerov. Oba násobíš dvoma."
+      "explanation": "Počet pixelov závisí od oboch rozmerov. Polovica krát polovica je štvrtina."
     },
     {
       "id": "v01-024",
@@ -331,10 +331,10 @@
       "level": 3,
       "question": "Ktoré rozlíšenie má viac pixelov: 1920 × 1080 alebo 2048 × 1080?",
       "answers": [
-        "2048 × 1080, pretože má väčšiu šírku pri rovnakej výške",
-        "1920 × 1080, pretože má menšiu šírku",
-        "Obe majú rovnaký počet pixelov",
-        "Nedá sa určiť bez fps"
+        "2048 × 1080 má viac pixelov.",
+        "1920 × 1080 má viac pixelov.",
+        "Oba rastre majú rovnako pixelov.",
+        "Poradie závisí od fps."
       ],
       "correct": 0,
       "explanation": "Pri rovnakej výške má širší raster viac pixelov; fps počet pixelov snímky nemení."
@@ -345,10 +345,10 @@
       "level": 3,
       "question": "Prečo zväčšenie nekvalitného SD záznamu na 4K automaticky nepridá skutočné detaily scény?",
       "answers": [
-        "Nové pixely sa odhadujú z dostupných dát, chýbajúce informácie zdroj nemusí obsahovať",
-        "Pretože 4K má menej pixelov než SD",
-        "Pretože SD nemožno zobraziť na displeji",
-        "Pretože zmena rozlíšenia vždy zníži fps"
+        "Zväčšenie dopočíta pixely z dostupných dát. Chýbajúci detail tým nemusí obnoviť.",
+        "Nový raster obsahuje viac pixelov a tým zaručuje obnovu pôvodných detailov.",
+        "Pri rovnakom počte snímok za sekundu sú detaily v oboch súboroch rovnako ostré.",
+        "Pri zachovanom pomere strán sa každý chýbajúci detail obnoví bez zmeny."
       ],
       "correct": 0,
       "explanation": "Zväčšenie rozlíšenia pridá obrazové body, ale nezaručuje obnovu detailov, ktoré pôvodná kamera nezaznamenala."
@@ -374,9 +374,9 @@
       "question": "Čo znamená 50 fps pri progresívnom zázname?",
       "answers": [
         "50 celých snímok za sekundu",
-        "50 pixelov vo výške",
-        "50 sekúnd videa",
-        "50 polsnímok za minútu"
+        "50 prekladaných polí za sekundu",
+        "50 celých snímok za dve sekundy",
+        "50 riadkov v každej snímke"
       ],
       "correct": 0,
       "explanation": "Pri progresívnom videu fps počíta celé snímky."
@@ -485,10 +485,10 @@
       "level": 2,
       "question": "Ako sa typicky prejaví zvýšenie fps pri rovnakom trvaní a vhodnom prehrávaní?",
       "answers": [
-        "Väčšou časovou plynulosťou pohybu",
-        "Automaticky ostrejším statickým obrazom",
-        "Zmenou pomeru strán na 4 : 3",
-        "Znížením počtu zaznamenaných snímok"
+        "Jemnejšími časovými krokmi pohybu",
+        "Väčším počtom pixelov v snímke",
+        "Dlhšími časovými krokmi medzi snímkami",
+        "Väčšou šírkou obrazu pri rovnakej výške"
       ],
       "correct": 0,
       "explanation": "Vyššia snímková frekvencia zachytáva viac okamihov pohybu."
@@ -499,10 +499,10 @@
       "level": 2,
       "question": "Kedy môže byť pri nízkom fps viditeľné trhanie pohybu?",
       "answers": [
-        "Pri rýchlom pohybe a príliš riedkom časovom vzorkovaní",
-        "Iba pri rozlíšení 8K",
-        "Iba pri pomere 16 : 9",
-        "Nikdy"
+        "Pri rýchlom pohybe s veľkou zmenou polohy medzi snímkami",
+        "Pri statickom zábere bez zmeny polohy",
+        "Najmä po zmene 4 : 3 na 16 : 9 bez zmeny fps",
+        "Pri rovnakom pohybe až po zvýšení počtu zaznamenaných okamihov"
       ],
       "correct": 0,
       "explanation": "Vnímanie plynulosti závisí od pohybu, expozície a zobrazenia; neexistuje univerzálna ostrá hranica 12 fps."
@@ -522,18 +522,18 @@
       "explanation": "Rýchlosť = výstupné fps / vstupné fps × 100 = 25/50 × 100."
     },
     {
-      "id": "v01-038",
+      "id": "v01-038-r1",
       "subtopic": "Snímková frekvencia",
       "level": 3,
-      "question": "Video 48 fps prehráš na časovej osi 24 fps bez dopočítavania a vynechávania snímok. Aká je rýchlosť?",
+      "question": "Záber zaznamenaný pri 60 fps chceš prehrať na časovej osi 24 fps. Každú zdrojovú snímku použiješ presne raz. Akú rýchlosť nastavíš?",
       "answers": [
-        "50 %",
-        "25 %",
+        "40 %",
+        "60 %",
         "100 %",
-        "200 %"
+        "250 %"
       ],
       "correct": 0,
-      "explanation": "24/48 = 0,5. Video sa prehráva polovičnou rýchlosťou a trvá dvojnásobne."
+      "explanation": "24 ÷ 60 = 0,4. Nastavíš 40 % pôvodnej rýchlosti. Hodnota 60 % je veľkosť zníženia rýchlosti."
     },
     {
       "id": "v01-039",
@@ -543,8 +543,8 @@
       "answers": [
         "Trvanie sa zdvojnásobí",
         "Trvanie sa skráti na polovicu",
-        "Rozlíšenie sa zdvojnásobí",
-        "Pomer strán sa zmení"
+        "Trvanie sa nezmení",
+        "Trvanie sa predĺži na trojnásobok"
       ],
       "correct": 0,
       "explanation": "60 vstupných snímok zaberie pri 30 fps dve sekundy namiesto jednej."
@@ -553,15 +553,15 @@
       "id": "v01-040",
       "subtopic": "Snímková frekvencia",
       "level": 3,
-      "question": "Prečo otázka „aké maximálne spomalenie umožní 48 fps“ potrebuje ďalší údaj?",
+      "question": "Máš záber pri 48 fps a chceš ho spomaliť tak, aby sa každá zdrojová snímka na časovej osi použila presne raz. Ktorý údaj potrebuješ ešte poznať?",
       "answers": [
-        "Treba poznať cieľové fps a požiadavku na spracovanie snímok",
-        "Treba iba poznať pomer strán",
-        "Stačí vedieť, že video je Full HD",
-        "Spomalenie je vždy 50 %"
+        "Snímkovú frekvenciu časovej osi",
+        "Rozlíšenie časovej osi",
+        "Pomer strán výstupu",
+        "Pôvodnú dĺžku záberu"
       ],
       "correct": 0,
-      "explanation": "Bez cieľovej snímkovej frekvencie a pravidiel interpolácie či opakovania nemožno stanoviť jediný výsledok."
+      "explanation": "Pomer výstupných a vstupných fps určí rýchlosť, pri ktorej pripadne na každý výstupný krok jedna pôvodná snímka."
     },
     {
       "id": "v01-041",
@@ -598,9 +598,9 @@
       "question": "Aký tvar má obraz s pomerom 1 : 1?",
       "answers": [
         "Štvorec",
-        "Širokouhlý obdĺžnik",
+        "Vodorovný obdĺžnik",
         "Zvislý obdĺžnik",
-        "Kruh"
+        "Tvar sa pri zmene rozlíšenia nedá určiť."
       ],
       "correct": 0,
       "explanation": "Šírka sa rovná výške."
@@ -651,15 +651,39 @@
       "id": "v01-047-r1",
       "subtopic": "Pomer strán – základy",
       "level": 2,
-      "question": "Ktorá dvojica štandardov má podľa tabuľky v prezentácii rovnaký pomer strán 16 : 9?",
+      "question": "Ktorá dvojica má podľa porovnania zhodný pomer zobrazených strán?",
       "answers": [
         "Full HD a 4K UHD",
-        "SD PAL standard (4 : 3) a Full HD",
-        "HD 720p a SD NTSC standard (4 : 3)",
-        "DCI 2K (1,90 : 1) a SD PAL standard (4 : 3)"
+        "SD PAL 4 : 3 a Full HD",
+        "4K UHD a DCI 2K",
+        "DCI 2K a SD PAL 4 : 3"
       ],
       "correct": 0,
-      "explanation": "V prehľade majú bežné Full HD a 4K UHD zhodný pomer strán 16 : 9."
+      "explanation": "V prehľade majú bežné Full HD a 4K UHD zhodný pomer strán 16 : 9.",
+      "support": {
+        "headers": [
+          "Video štandard",
+          "Pomer strán"
+        ],
+        "rows": [
+          [
+            "SD PAL, štandardná verzia",
+            "4 : 3"
+          ],
+          [
+            "Full HD",
+            "16 : 9"
+          ],
+          [
+            "4K UHD",
+            "16 : 9"
+          ],
+          [
+            "DCI 2K, plný raster",
+            "Približne 1,90 : 1"
+          ]
+        ]
+      }
     },
     {
       "id": "v01-048",
@@ -676,18 +700,37 @@
       "explanation": "16/9 ≈ 1,7778; po delení oboch strán deviatimi dostaneš 1,78 : 1."
     },
     {
-      "id": "v01-049-r1",
+      "id": "v01-049-r2",
       "subtopic": "Pomer strán – základy",
       "level": 2,
-      "question": "Ktoré dva pomery strán sa v prezentácii uvádzajú pri štandarde DCI 2K?",
+      "question": "Ako môžu v prehľade DCI 2K platiť oba uvedené pomery strán?",
       "answers": [
-        "1,90 : 1 a 2,39 : 1",
-        "4 : 3 a 16 : 9",
-        "1 : 1 a 9 : 16",
-        "16 : 9 a 1 : 1"
+        "Široký obraz Scope môže využiť len časť výšky plného rastra.",
+        "Oba pomery opisujú celú mriežku 2048 × 1080 bez rozdielu.",
+        "Scope označuje zvýšenie výšky plného rastra na 2390 px.",
+        "Po zvýšení fps sa zmení pomer celého rastra na 2,39 : 1."
       ],
       "correct": 0,
-      "explanation": "V prehľade 2K sú uvedené príklady kinoformátov 1,90 : 1 a 2,39 : 1."
+      "explanation": "Pomer celého rastra je približne 1,90 : 1. Široký obraz Scope má menšiu aktívnu výšku.",
+      "support": {
+        "headers": [
+          "DCI 2K",
+          "Raster",
+          "Pomer strán"
+        ],
+        "rows": [
+          [
+            "Plný raster",
+            "2048 × 1080",
+            "Približne 1,90 : 1"
+          ],
+          [
+            "Široký obraz Scope",
+            "2048 × 858",
+            "Približne 2,39 : 1"
+          ]
+        ]
+      }
     },
     {
       "id": "v01-050-r1",
@@ -718,18 +761,18 @@
       "explanation": "2,39 je väčšie než 16/9 ≈ 1,78, 4/3 ≈ 1,33 aj 1/1 = 1."
     },
     {
-      "id": "v01-052-r1",
+      "id": "v01-052-r2",
       "subtopic": "Pomer strán – základy",
       "level": 3,
-      "question": "Dva obrazy majú rovnakú výšku. Jeden má pomer 16 : 9 a druhý 4 : 3. Ktorý má väčšiu šírku?",
+      "question": "Dva obrazy majú rovnakú šírku. Jeden má pomer 16 : 9, druhý 4 : 3. Ktorý je vyšší?",
       "answers": [
-        "Obraz 16 : 9",
         "Obraz 4 : 3",
-        "Oba sú rovnako široké",
-        "Nedá sa určiť bez fps"
+        "Obraz 16 : 9",
+        "Výšky sú rovnaké",
+        "Výšku určí až snímková frekvencia"
       ],
       "correct": 0,
-      "explanation": "16/9 ≈ 1,78, kým 4/3 ≈ 1,33. Pri rovnakej výške je obraz 16 : 9 širší."
+      "explanation": "Pri rovnakej šírke je výška 3/4 šírky pri 4 : 3 a 9/16 šírky pri 16 : 9. Obraz 4 : 3 je vyšší."
     },
     {
       "id": "v01-053",
@@ -737,10 +780,10 @@
       "level": 3,
       "question": "Čo hrozí, keď sa video zobrazí s nesprávnym pomerom strán?",
       "answers": [
-        "Obraz bude geometricky deformovaný",
-        "Počet snímok sa vždy zdvojnásobí",
-        "Každý pixel zmení farbu na bielu",
-        "Video sa automaticky skonvertuje na PAL"
+        "Kruh sa môže zobraziť ako elipsa.",
+        "Zmení sa iba počet farebných odtieňov.",
+        "Zmení sa iba trvanie každej snímky.",
+        "Zníži sa ostrosť, ale proporcie objektov sa určite zachovajú."
       ],
       "correct": 0,
       "explanation": "Nesprávna interpretácia šírky a výšky môže obraz vytiahnuť alebo stlačiť."
@@ -749,15 +792,35 @@
       "id": "v01-054-r1",
       "subtopic": "Pomer strán – základy",
       "level": 3,
-      "question": "Ktoré označenie tradičného SD videa sa v tabuľke spája s pomerom 16 : 9?",
+      "question": "Projekt vyžaduje SD obraz s rovnakým pomerom strán ako Full HD. Ktorú možnosť vyberieš?",
       "answers": [
-        "Widescreen",
-        "Standard (4 : 3)",
-        "Progressive",
-        "Interlaced"
+        "SD Widescreen",
+        "SD Standard",
+        "Obe SD verzie",
+        "Ani jednu SD verziu"
       ],
       "correct": 0,
-      "explanation": "Widescreen označuje širokouhlý obraz. V tabuľke je pri SD variante widescreen uvedených 16 : 9, pri variante standard 4 : 3."
+      "explanation": "SD Widescreen aj Full HD majú pomer 16 : 9. SD Standard má 4 : 3.",
+      "support": {
+        "headers": [
+          "Variant",
+          "Pomer strán"
+        ],
+        "rows": [
+          [
+            "SD Standard",
+            "4 : 3"
+          ],
+          [
+            "SD Widescreen",
+            "16 : 9"
+          ],
+          [
+            "Full HD",
+            "16 : 9"
+          ]
+        ]
+      }
     },
     {
       "id": "v01-055-r1",
@@ -780,9 +843,9 @@
       "question": "Aké dve metódy zobrazenia či snímania obrazu rozlišujeme v učive?",
       "answers": [
         "Prekladanú a progresívnu",
-        "Analógovú a zvukovú",
-        "HD a UHD",
-        "Vertikálnu a horizontálnu"
+        "Analógovú a digitálnu",
+        "Štandardnú a širokouhlú",
+        "Konštantnú a premenlivú"
       ],
       "correct": 0,
       "explanation": "Interlaced a progressive opisujú spôsob usporiadania obrazových riadkov v čase."
@@ -795,8 +858,8 @@
       "answers": [
         "p",
         "i",
-        "k",
-        "mp"
+        "fps",
+        "HD"
       ],
       "correct": 0,
       "explanation": "P je skratka progressive scan."
@@ -809,8 +872,8 @@
       "answers": [
         "i",
         "p",
-        "k",
-        "mp"
+        "fps",
+        "SD"
       ],
       "correct": 0,
       "explanation": "I je skratka interlaced."
@@ -823,8 +886,8 @@
       "answers": [
         "V každom časovom kroku ako celá snímka",
         "Striedaním polí párnych a nepárnych riadkov",
-        "Iba ako zvuk",
-        "Vždy bez pohybu"
+        "Ako dvojica zvislých polovíc v rôznych okamihoch",
+        "Iba ako riadky, ktoré sa zmenili od predchádzajúceho poľa"
       ],
       "correct": 0,
       "explanation": "Progresívny záznam zachytáva kompletné snímky."
@@ -889,29 +952,29 @@
       "id": "v01-064-r1",
       "subtopic": "Metódy snímania",
       "level": 2,
-      "question": "Ktorý z dvojice zápisov 1080p a 1080i zobrazuje celé snímky postupne?",
+      "question": "Záznam je označený 1080p. Kolega tvrdí, že p v tomto zápise znamená pixely. Čo p vyjadruje?",
       "answers": [
-        "1080p",
-        "1080i",
-        "Oba zápisy označujú prekladané video",
-        "Ani jeden z týchto zápisov"
+        "Progresívny spôsob spracovania celých snímok",
+        "Poradie dvoch polí prekladaného obrazu",
+        "Počet celých snímok za sekundu",
+        "Pomer šírky k výške obrazu"
       ],
       "correct": 0,
-      "explanation": "Progresívny spôsob zobrazenia pracuje s celými snímkami; p je skratka progressive."
+      "explanation": "Číslo 1080 označuje výšku rastra. Písmeno p znamená progressive."
     },
     {
       "id": "v01-065",
       "subtopic": "Metódy snímania",
       "level": 2,
-      "question": "Čo znamená 1080p25?",
+      "question": "Čo hovoria čísla a písmeno v označení 1080p25?",
       "answers": [
-        "1920 × 1080, progresívne, 25 snímok/s pri bežnom Full HD rastri",
-        "1080 polí za sekundu a 25 pixelov",
-        "1080 × 25 pixelov, prekladane",
-        "Prekladané 1080 so 100 poľami"
+        "1080 riadkov, progresívny obraz, 25 snímok za sekundu",
+        "1080 riadkov, prekladaný obraz, 25 polí za sekundu",
+        "1080 pixelov na šírku, progresívny obraz, 25 snímok za sekundu",
+        "1080 riadkov, progresívny obraz, 50 snímok za sekundu"
       ],
       "correct": 0,
-      "explanation": "P25 znamená 25 celých snímok/s, 1080 je výška. V kontexte Full HD ide o raster 1920 × 1080."
+      "explanation": "1080 je výška rastra, p je progresívna metóda a 25 je počet celých snímok za sekundu."
     },
     {
       "id": "v01-066-r1",
@@ -945,21 +1008,21 @@
       "id": "v01-068-r1",
       "subtopic": "Metódy snímania",
       "level": 3,
-      "question": "Ktorá kombinácia štandardu a metódy podľa prehľadu nie je správna?",
+      "question": "Archív označil jednu položku nesprávnou metódou snímania. Ktorú musíš opraviť?",
       "answers": [
         "HD 720p – prekladané",
         "Full HD 1080i – prekladané",
         "Full HD 1080p – progresívne",
-        "4K UHD – progresívne"
+        "4K UHD 2160p – progresívne"
       ],
       "correct": 0,
-      "explanation": "HD 720p je progresívne, čo vyjadruje aj písmeno p. Ostatné tri kombinácie zodpovedajú tabuľke."
+      "explanation": "Písmeno p v označení 720p označuje progresívne spracovanie."
     },
     {
       "id": "v01-069-r1",
       "subtopic": "Metódy snímania",
       "level": 3,
-      "question": "Ktoré dva video štandardy majú v tabuľke rovnaký raster a odlišnú metódu snímania?",
+      "question": "Ktoré dva riadky majú rovnaký raster a líšia sa metódou snímania?",
       "answers": [
         "Full HD 1080p a Full HD 1080i",
         "HD 720p a 4K UHD",
@@ -967,21 +1030,65 @@
         "Full HD 1080p a DCI 2K"
       ],
       "correct": 0,
-      "explanation": "Obidva varianty Full HD majú rozlíšenie 1920 × 1080, ale p je progresívne a i prekladané."
+      "explanation": "Obidva varianty Full HD majú rozlíšenie 1920 × 1080, ale p je progresívne a i prekladané.",
+      "support": {
+        "headers": [
+          "Variant",
+          "Raster",
+          "Metóda"
+        ],
+        "rows": [
+          [
+            "HD 720p",
+            "1280 × 720",
+            "Progresívna"
+          ],
+          [
+            "Full HD 1080i",
+            "1920 × 1080",
+            "Prekladaná"
+          ],
+          [
+            "Full HD 1080p",
+            "1920 × 1080",
+            "Progresívna"
+          ],
+          [
+            "4K UHD",
+            "3840 × 2160",
+            "Progresívna"
+          ],
+          [
+            "SD PAL",
+            "720 × 576",
+            "Prekladaná"
+          ],
+          [
+            "8K UHD",
+            "7680 × 4320",
+            "Progresívna"
+          ],
+          [
+            "DCI 2K, plný raster",
+            "2048 × 1080",
+            "Progresívna"
+          ]
+        ]
+      }
     },
     {
-      "id": "v01-070",
+      "id": "v01-070-r1",
       "subtopic": "Metódy snímania",
       "level": 3,
-      "question": "Prečo 1080i a 1080p pri rovnakom rastri nie sú totožné?",
+      "question": "Záber je označený 1080i. Nový projekt je 1080p a používa rovnakú výšku rastra. Čo treba pri prevode zohľadniť?",
       "answers": [
-        "Líšia sa metódou snímania alebo skladania riadkov v čase",
-        "1080i má vždy výšku 720",
-        "1080p je vždy 4K",
-        "Iba 1080i môže byť farebné"
+        "Zdroj pracuje s poľami, cieľ s celými snímkami.",
+        "Zdroj aj cieľ používajú polia, zmenil sa iba názov.",
+        "Zdroj má polovicu riadkov a cieľ ich dvakrát viac.",
+        "Zdroj pracuje s celými snímkami, cieľ s poľami."
       ],
       "correct": 0,
-      "explanation": "Rovnakých 1080 riadkov neznamená rovnakú časovú štruktúru obrazu."
+      "explanation": "Pri 1080i je obraz prekladaný. Progresívne 1080p pracuje s celými snímkami a číslo 1080 má v oboch prípadoch rovnaký význam."
     },
     {
       "id": "v01-071",
@@ -1004,9 +1111,9 @@
       "question": "Kde sa tradične používal NTSC?",
       "answers": [
         "USA, Kanada a Japonsko",
-        "Výhradne vo Francúzsku",
-        "Výhradne v Austrálii",
-        "Výhradne na Slovensku"
+        "Francúzsko, Rusko a Austrália",
+        "Nemecko, Spojené kráľovstvo a Austrália",
+        "Slovensko, Nemecko a Španielsko"
       ],
       "correct": 0,
       "explanation": "NTSC bol rozšírený napríklad v Severnej Amerike a Japonsku."
@@ -1018,9 +1125,9 @@
       "question": "Kde bol historicky rozšírený PAL?",
       "answers": [
         "V mnohých európskych krajinách a Austrálii",
-        "Výhradne v USA",
-        "Výhradne v Kanade",
-        "Iba v Japonsku"
+        "Najmä v USA a Kanade",
+        "Najmä v Japonsku a Kanade",
+        "Najmä v USA a Japonsku"
       ],
       "correct": 0,
       "explanation": "PAL sa používal v mnohých častiach Európy, Ázie, Afriky aj Austrálie; nie vo všetkých krajinách rovnako."
@@ -1116,9 +1223,9 @@
       "question": "Ktorý formát je typickým príkladom využitia SD v minulosti?",
       "answers": [
         "DVD-Video",
+        "Klasický HD Blu-ray",
         "4K UHD Blu-ray",
-        "8K televízor ako formát natívneho vysielania",
-        "DCI 4K kino"
+        "Digitálne kino DCI 2K"
       ],
       "correct": 0,
       "explanation": "DVD-Video sa bežne spája so štandardným rozlíšením; UHD Blu-ray využíva vyšší raster."
@@ -1144,9 +1251,9 @@
       "question": "Ktoré pomery zobrazovaného obrazu boli bežné v digitálnych SD systémoch?",
       "answers": [
         "4 : 3 a 16 : 9",
-        "Iba 1 : 1",
-        "Iba 9 : 16",
-        "Iba 2,39 : 1"
+        "4 : 3 a 1 : 1",
+        "16 : 9 a 9 : 16",
+        "16 : 9 a 2,39 : 1"
       ],
       "correct": 0,
       "explanation": "SD môže niesť tradičný 4 : 3 aj širokouhlý 16 : 9 obraz."
@@ -1157,38 +1264,38 @@
       "level": 3,
       "question": "Prečo nie je presné stotožniť analógový PAL priamo s rasterom 720 × 576?",
       "answers": [
-        "Raster je vlastnosť odvodeného digitálneho SD formátu, nie počet horizontálnych digitálnych pixelov analógového signálu",
-        "PAL je výhradne digitálny 4K kodek",
-        "PAL neexistoval",
-        "PAL je iba pomer strán"
+        "720 × 576 uvádza počet bodov digitálneho rastra. Analógový signál nemá rovnakú vodorovnú mriežku.",
+        "720 × 576 je presný počet bodov priamo v analógovom aj digitálnom signáli.",
+        "720 × 576 opisuje počet celých snímok v analógovom a digitálnom prenose.",
+        "720 × 576 je vždy pomer zobrazených strán analógového obrazu."
       ],
       "correct": 0,
       "explanation": "Analógový televízny signál nemá rovnakú diskrétnu horizontálnu pixelovú mriežku ako digitálny raster."
     },
     {
-      "id": "v01-084",
+      "id": "v01-084-r1",
       "subtopic": "Analógové štandardy a SD",
       "level": 3,
-      "question": "Ktoré tvrdenie o NTSC je najpresnejšie?",
+      "question": "Pri porovnaní čiernobieleho a farebného NTSC žiak tvrdí, že oba používajú presne 30 fps. Ktorá oprava je správna?",
       "answers": [
-        "V bežnom farebnom NTSC je frekvencia približne 29,97 rámca/s, často zaokrúhľovaná na 30",
-        "Všetky systémy NTSC majú presne 25 fps",
-        "Farebný NTSC má vždy presne 60 celých snímok/s",
-        "NTSC je synonymom 4K"
+        "Pôvodný čiernobiely NTSC má 30 fps, farebný približne 29,97 fps.",
+        "Pôvodný čiernobiely NTSC má približne 29,97 fps, farebný presne 30 fps.",
+        "Pôvodný čiernobiely NTSC má 25 fps, farebný približne 29,97 fps.",
+        "Pôvodný čiernobiely NTSC má 30 fps, farebný približne 59,94 celých snímok/s."
       ],
       "correct": 0,
-      "explanation": "29,97 vychádza z frekvencie 30000/1001; hodnota 30 sa v učive môže používať len ako zaokrúhlenie."
+      "explanation": "Po zavedení farby sa časovanie zmenilo na približne 29,97 snímky/s alebo 59,94 poľa/s."
     },
     {
       "id": "v01-085-r1",
       "subtopic": "Analógové štandardy a SD",
       "level": 3,
-      "question": "Ktorý súbor údajov zodpovedá tradičnému SD PAL standard podľa prezentácie?",
+      "question": "Ktoré parametre zodpovedajú tradičnému SD PAL Standard?",
       "answers": [
         "720 × 576, 25 fps, 4 : 3, prekladané",
-        "720 × 480, 29,97 fps, 4 : 3, prekladané",
-        "1280 × 720, 25 fps, 16 : 9, progresívne",
-        "1920 × 1080, 25 fps, 16 : 9, progresívne"
+        "720 × 576, 25 fps, 16 : 9, prekladané",
+        "720 × 480, približne 29,97 fps, 4 : 3, prekladané",
+        "720 × 576, 25 fps, 4 : 3, progresívne"
       ],
       "correct": 0,
       "explanation": "SD PAL standard sa v tabuľke spája s rozlíšením 720 × 576, 25 fps, pomerom 4 : 3 a prekladanou metódou snímania."
@@ -1306,32 +1413,32 @@
       "explanation": "2160p pri uvedenom rastri patrí do 4K UHD."
     },
     {
-      "id": "v01-094",
+      "id": "v01-094-r1",
       "subtopic": "HD, 2K a UHD",
       "level": 2,
-      "question": "Ktorá dvojica štandardov má podľa tabuľky pomer 16 : 9?",
+      "question": "4K UHD má raster 3840 × 2160. 8K UHD má 7680 × 4320. Čo sa pri prechode z prvého do druhého nemení?",
       "answers": [
-        "4K UHD a 8K UHD",
-        "DCI 2K (1,90 : 1) a SD PAL standard (4 : 3)",
-        "SD NTSC standard (4 : 3) a Full HD",
-        "SD PAL standard (4 : 3) a HD 720p"
+        "Pomer šírky k výške rastra",
+        "Šírka v pixeloch",
+        "Výška v pixeloch",
+        "Počet pixelov jednej snímky"
       ],
       "correct": 0,
-      "explanation": "V prehľade majú 4K UHD aj 8K UHD rovnaký širokouhlý pomer strán 16 : 9."
+      "explanation": "Šírka aj výška sa násobia dvoma. Ich podiel ostane 16 : 9."
     },
     {
-      "id": "v01-095",
+      "id": "v01-095-r1",
       "subtopic": "HD, 2K a UHD",
       "level": 2,
-      "question": "Ktoré rozlíšenia sa typicky využívajú pri HD televízii a Blu-ray (štandardnom, nie UHD)?",
+      "question": "Na staršom disku je video 720 × 576; na klasickom HD Blu-ray je stopa 1920 × 1080. Ako ich zaradíš podľa uvedených rastrov?",
       "answers": [
-        "HD 720 a Full HD 1080",
-        "Iba SD 480",
-        "Iba DCI 4K",
-        "Iba 8K"
+        "Prvé patrí do SD, druhé do HD.",
+        "Prvé patrí do HD, druhé do UHD.",
+        "Obe patria do SD.",
+        "Obe patria do HD."
       ],
       "correct": 0,
-      "explanation": "HD televízia a klasické HD Blu-ray využívajú HD rozlíšenia; konkrétne profily sa môžu líšiť."
+      "explanation": "720 × 576 je typický digitálny SD raster. 1920 × 1080 zodpovedá Full HD, ktoré patrí do triedy HD."
     },
     {
       "id": "v01-096",
@@ -1348,18 +1455,18 @@
       "explanation": "24 a 48 fps sú klasické prevádzkové úrovne DCI 2K; nejde o úplný zoznam všetkých neskorších možností."
     },
     {
-      "id": "v01-097",
+      "id": "v01-097-r1",
       "subtopic": "HD, 2K a UHD",
       "level": 2,
-      "question": "Ktorý raster sa hodí na 4K UHD export pre bežný 16 : 9 televízor?",
+      "question": "Klient chce 4K UHD pre bežný televízor 16 : 9. Vyexportuješ 4096 × 2160. Čo treba podľa požiadavky zmeniť v rastri exportu?",
       "answers": [
-        "3840 × 2160",
-        "2048 × 1080",
-        "720 × 480",
-        "1920 × 1080"
+        "Šírku nastaviť na 3840 px a výšku ponechať 2160 px.",
+        "Výšku nastaviť na 3840 px a šírku ponechať 4096 px.",
+        "Šírku ponechať 4096 px, oba rastre sú presne 16 : 9.",
+        "Zmenšiť obidva rozmery na 1920 × 1080 px."
       ],
       "correct": 0,
-      "explanation": "Televízne 4K UHD používa rozlíšenie 3840 × 2160 a v tabuľke pomer 16 : 9."
+      "explanation": "Televízne 4K UHD má raster 3840 × 2160. Šírka 4096 pri rovnakej výške tvorí iný pomer."
     },
     {
       "id": "v01-098",
@@ -1393,12 +1500,12 @@
       "id": "v01-100-r1",
       "subtopic": "HD, 2K a UHD",
       "level": 3,
-      "question": "Ktorá kombinácia parametrov v tabuľke zodpovedá 8K UHD pri 50 fps?",
+      "question": "Na export treba 8K UHD pri 50 fps. Ktorú sadu nastavení zvolíš?",
       "answers": [
         "7680 × 4320, 50 fps, 16 : 9, progresívne",
         "3840 × 2160, 50 fps, 16 : 9, progresívne",
-        "7680 × 4320, 50 fps, 4 : 3, prekladané",
-        "2048 × 1080, 50 fps, 1,90 : 1, progresívne"
+        "7680 × 4320, 25 fps, 16 : 9, progresívne",
+        "7680 × 4320, 50 polí/s, 16 : 9, prekladané"
       ],
       "correct": 0,
       "explanation": "8K UHD má rozlíšenie 7680 × 4320. V tabuľke je uvedených viacero frekvencií vrátane 50 fps, pomer 16 : 9 a progresívna metóda."

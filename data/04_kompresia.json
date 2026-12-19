@@ -1,7 +1,7 @@
 {
   "id": "04",
   "title": "Kompresia",
-  "version": "1.0",
+  "version": "1.1",
   "questions": [
     {
       "id": "v04-001",
@@ -23,10 +23,10 @@
       "level": 1,
       "question": "Čo robí kóder pri exporte?",
       "answers": [
-        "Mení všetky snímky na zvukovú stopu.",
+        "Dekóduje dáta na zobrazenie pri prehrávaní.",
         "Kóduje obraz alebo zvuk do výstupnej podoby.",
-        "Prehráva hotový súbor bez jeho čítania.",
-        "Určuje fyzickú veľkosť obrazovky."
+        "Vyberie existujúcu stopu na prehratie.",
+        "Zmení príponu už uloženého súboru."
       ],
       "correct": 1,
       "explanation": "Pri exporte sa obrazové alebo zvukové dáta zapisujú podľa pravidiel kodeku."
@@ -79,27 +79,27 @@
       "level": 1,
       "question": "Ktorá výhoda je pri menšom súbore priamo spojená s úložiskom?",
       "answers": [
-        "Zmenší sa rozlíšenie monitora.",
+        "Klipy budú mať pri rovnakej dĺžke viac snímok.",
         "Na rovnaký disk sa zmestí viac záberov podobnej dĺžky.",
-        "Monitor zobrazí viac farieb.",
-        "Každý klip obsahuje viac snímok za sekundu."
+        "Rozlíšenie klipov sa zvýši bez ďalšej úpravy.",
+        "Na disku sa zmenší iba zvuk, aj keď je celý súbor menší."
       ],
       "correct": 1,
       "explanation": "Menší súbor zaberie menej miesta. Farby a frekvencia snímok sú samostatné parametre."
     },
     {
-      "id": "v04-007",
+      "id": "v04-007-r1",
       "subtopic": "Kompresia, kodek a kontajner",
       "level": 1,
-      "question": "Čo v analógii s jazykom videa predstavuje dekódovanie?",
+      "question": "V Premiere Pro vyberieš výstupný kodek a klient výstup otvorí v prehrávači. Kedy sa použije dekodér?",
       "answers": [
-        "Rozdelenie videa na jednotlivé súbory.",
-        "Zmena názvu exportovaného súboru.",
-        "Čítanie zakódovaného zápisu pri prehrávaní.",
-        "Zápis zakódovaného obrazu pri exporte."
+        "Keď Premiere vytvorí zakódované dáta pri exporte.",
+        "Keď nastavíš najvyššiu povolenú veľkosť súboru.",
+        "Keď prehrávač spracuje zakódovaný obraz alebo zvuk.",
+        "Keď vyberieš názov alebo príponu súboru."
       ],
       "correct": 2,
-      "explanation": "Pri kódovaní sa dáta zapisujú, pri dekódovaní čítajú."
+      "explanation": "Kóder vytvára zakódované dáta a dekodér ich spracúva na prehrávanie."
     },
     {
       "id": "v04-008",
@@ -122,9 +122,9 @@
       "question": "Pri rovnakom pripojení odosielaš dve verzie klipu. Jedna má 40 MB a druhá 80 MB. Ktorá sa má preniesť rýchlejšie?",
       "answers": [
         "Verzia 40 MB, lebo sa prenesie menej dát.",
-        "Verzia 80 MB, lebo sú väčšie súbory efektívnejšie.",
-        "Obe rovnako, lebo ide o rovnakú dĺžku videa.",
-        "Rozhoduje iba snímková frekvencia."
+        "Verzia 80 MB, lebo sa väčší súbor pri odoslaní automaticky prenáša vyššou rýchlosťou.",
+        "Obe rovnako, ak majú rovnaký čas prehrávania.",
+        "Z veľkostí sa to nedá určiť ani pri rovnakej prenosovej rýchlosti."
       ],
       "correct": 0,
       "explanation": "Pri rovnakej prenosovej rýchlosti kratší prenos vyžaduje menší objem dát."
@@ -135,10 +135,10 @@
       "level": 2,
       "question": "Prehrávač otvorí súbor, zvuk počuješ, obraz chýba. Ktorú vlastnosť má zmysel skontrolovať?",
       "answers": [
-        "Hodnotu PAR použitú v zošite.",
+        "Podporu zvukového kodeku ako prvú, keďže zvuk už hrá.",
         "Podporu použitého video kodeku.",
-        "Iba názov zvukového súboru.",
-        "Svetelnosť monitora."
+        "Približnú veľkosť súboru podľa bitrate.",
+        "Pomer strán sekvencie, z ktorej sa exportovalo."
       ],
       "correct": 1,
       "explanation": "Zvuk a obraz sa môžu dekódovať odlišnými kodekmi. Problém môže byť v podpore obrazovej stopy."
@@ -163,9 +163,9 @@
       "level": 3,
       "question": "Klient požaduje MP4 s obrazom H.264. Tvoj MP4 má obraz H.265. Čo je potrebné urobiť?",
       "answers": [
-        "Premenovať príponu na .mp4 a kodek ponechať.",
-        "Znížiť bitrate H.265 až na hodnotu H.264.",
-        "Prebaliť nezmenený obraz H.265 do druhého MP4.",
+        "Znova exportovať do MP4, ale ponechať H.265.",
+        "Znížiť bitrate H.265 na odporúčanú hodnotu pre H.264.",
+        "Exportovať s H.264 do MOV.",
         "Exportovať obraz s kodekom H.264 do MP4."
       ],
       "correct": 3,
@@ -234,9 +234,9 @@
       "question": "Aký môže byť viditeľný výsledok silnej stratovej kompresie?",
       "answers": [
         "Úbytok detailov alebo bloky v obraze.",
-        "Na každej snímke pribudne viac pôvodných detailov.",
-        "Predĺži sa čas prehrávania.",
-        "Obraz sa prehrá iba v opačnom poradí."
+        "Zmena pomeru strán bez zmeny rozmerov a PAR.",
+        "Rovnomerné predĺženie každej scény.",
+        "Získanie pôvodného detailu zo silne komprimovaného záberu."
       ],
       "correct": 0,
       "explanation": "Pri silnej kompresii sa zmeny môžu prejaviť viditeľnými artefaktmi."
@@ -290,9 +290,9 @@
       "question": "Porovnávaš bezstratový a dobre nastavený stratový export toho istého zdroja. Čo môže rozhodnúť, aj keď obraz vyzerá podobne?",
       "answers": [
         "Požiadavka na presnú obnovu dát alebo na malý súbor.",
-        "To, či majú súbory rovnakú príponu.",
-        "Počet písmen v názve kodeku.",
-        "To, či ide o vodorovný alebo zvislý titulok."
+        "Rovnaká prípona oboch exportov ako dôkaz rovnakej kvality.",
+        "Zhodné rozlíšenie ako záruka rovnakých hodnôt pixelov.",
+        "Rovnaké fps ako záruka rovnakého spôsobu kompresie."
       ],
       "correct": 0,
       "explanation": "Bezstratový export vyhovuje presnej obnove. Stratový export sa hodí, ak je prioritou menšia veľkosť."
@@ -373,10 +373,10 @@
       "level": 1,
       "question": "Aký je základný princíp P-snímky?",
       "answers": [
-        "Označuje celú skupinu snímok.",
-        "Číta obraz výlučne zo zvukovej stopy.",
+        "Kóduje celý obraz bez inej snímky ako referencie.",
+        "V preberanej schéme využíva predikciu z oboch strán ako B.",
         "Využíva predikciu z referenčnej snímky.",
-        "Musí mať všetky obrazové údaje uložené samostatne."
+        "Označuje celú skupinu snímok."
       ],
       "correct": 2,
       "explanation": "V školskej schéme P využíva predchádzajúcu referenčnú snímku."
@@ -410,18 +410,18 @@
       "explanation": "V schéme sú samostatne kódované I-snímky."
     },
     {
-      "id": "v04-030",
+      "id": "v04-030-r1",
       "subtopic": "Intraframe, interframe a GOP",
       "level": 2,
-      "question": "V schéme I B B P sa B-snímka opiera o obraz pred sebou aj za sebou. Ktorá snímka je v tejto schéme kódovaná samostatne?",
+      "question": "V schéme I B B P sa prvá B-snímka opiera o najbližšiu referenciu pred sebou aj za sebou. Ktorá dvojica to je?",
       "answers": [
-        "P",
-        "I",
-        "Prvá B",
-        "Druhá B"
+        "I a druhá B",
+        "I a P",
+        "Druhá B a P",
+        "Obe B"
       ],
       "correct": 1,
-      "explanation": "I je samostatne kódovaná. P a B využívajú referencie."
+      "explanation": "V tejto schéme sú referenciami B-snímky samostatná I pred ňou a P za ňou."
     },
     {
       "id": "v04-031",
@@ -452,29 +452,29 @@
       "explanation": "Šípka označuje referenciu v školskej schéme. P môže obsahovať informáciu potrebnú na zachytenie zmeny."
     },
     {
-      "id": "v04-033",
+      "id": "v04-033-r1",
       "subtopic": "Intraframe, interframe a GOP",
       "level": 2,
-      "question": "Vyššia účinnosť kódovania medzi snímkami znamená čo v rámci tejto hodiny?",
+      "question": "V zošite zaberá I-snímka v ukážkovej schéme viac miesta než P-snímka. Čo môžeš povedať o rovnakom pomere veľkostí v inom klipe?",
       "answers": [
-        "Opakujúce sa obrazové údaje sa nemusia ukladať samostatne v každej snímke.",
-        "Každá snímka sa automaticky zmenší na polovicu rozlíšenia.",
-        "Prehrávač začne zobrazovať vždy menšie fps.",
-        "Všetky klipy budú mať rovnakú veľkosť."
+        "Je to ilustračný príklad. Veľkosť snímok závisí aj od obsahu a nastavení kódovania.",
+        "P-snímka musí v každom klipe zaberať presne rovnaký podiel veľkosti I-snímky.",
+        "Pri rovnakom fps musia byť všetky I-snímky v oboch klipoch rovnako veľké.",
+        "Z pomeru veľkostí I a P sa dá určiť, či je video bezstratové."
       ],
       "correct": 0,
-      "explanation": "Úspora vzniká využitím podobností. Rozlíšenie a fps môžu zostať rovnaké."
+      "explanation": "I, P a B hovoria o spôsobe kódovania snímky. Konkrétne veľkosti v schéme sú ilustračné a pomer medzi nimi nie je pevný."
     },
     {
       "id": "v04-034",
       "subtopic": "Intraframe, interframe a GOP",
       "level": 2,
-      "question": "V porovnaní dvoch schém chceš vybrať tú, v ktorej sa pri preskoku na snímku môže dekódovať iba táto snímka. Ktorú vyberieš?",
+      "question": "Pri strihu chceš, aby sa každá snímka dala dekódovať bez obrazovej referencie na inú snímku. Ktorá zo schém to umožňuje?",
       "answers": [
-        "Schému s čo najväčším počtom B-snímok.",
-        "Schému iba s I-snímkami.",
-        "Schému iba s P-snímkami.",
-        "Schému iba s B-snímkami."
+        "I B B P",
+        "I I I I",
+        "I P P P",
+        "I B P I"
       ],
       "correct": 1,
       "explanation": "Samostatne kódovaná snímka nepotrebuje obraz inej snímky."
@@ -525,12 +525,12 @@
       "id": "v04-038",
       "subtopic": "Intraframe, interframe a GOP",
       "level": 3,
-      "question": "V schéme I B B P odoberieš referenčnú I-snímku. Ostatné údaje nezmeníš. Aký je dôsledok pre snímky, ktoré na I odkazujú?",
+      "question": "V schéme I B B P je referenčná I-snímka poškodená a nedá sa obnoviť. Čo to znamená pre snímky, ktoré na ňu priamo odkazujú?",
       "answers": [
-        "Zmení sa iba zvuková stopa.",
-        "Na ich zamýšľanú rekonštrukciu chýba obrazová referencia.",
-        "Prehrávajú sa presne rovnako, lebo majú celý obraz samostatne.",
-        "Automaticky sa zmenia na samostatné I-snímky."
+        "Každá závislá snímka sa sama obnoví z vlastných dát.",
+        "Na zamýšľanú rekonštrukciu chýba obrazová referencia.",
+        "Závislé snímky automaticky použijú ľubovoľnú B-snímku.",
+        "Chýbajúcu referenciu nahradí vyšší bitrate pri prehrávaní."
       ],
       "correct": 1,
       "explanation": "Referenčná snímka je pri predikovanom obraze súčasťou informácií potrebných na rekonštrukciu."
@@ -626,9 +626,9 @@
       "question": "Distribučný systém vyžaduje čo najrovnomernejší tok počas celého videa. Ktorý režim zodpovedá požiadavke?",
       "answers": [
         "CBR",
-        "VBR",
-        "Intraframe",
-        "Bezstratová kompresia"
+        "VBR nastavený iba podľa cieľového priemeru",
+        "VBR s veľkou rezervou medzi cieľom a maximom",
+        "Samotná voľba intraframe bez nastavenia dátového toku"
       ],
       "correct": 0,
       "explanation": "CBR sa snaží držať nastavený tok. Ostatné uvedené vlastnosti samy rovnomerný tok neurčujú."
@@ -639,10 +639,10 @@
       "level": 2,
       "question": "Prečo môže rýchly pohyb vyžadovať vyšší bitrate pri porovnateľnej kvalite?",
       "answers": [
-        "Pohyb ovplyvňuje iba zvukový bitrate.",
-        "Medzi snímkami sa mení viac obrazových informácií.",
-        "Pri rýchlom pohybe sa vždy zníži rozlíšenie.",
-        "Pri rýchlom pohybe sa zmení pomer strán."
+        "Rýchly pohyb zvyšuje počet zaznamenaných snímok aj pri pevnom fps.",
+        "Medzi snímkami sa môže meniť viac obrazových informácií.",
+        "Rýchly pohyb zväčšuje rozmery rastra.",
+        "Zmena scény nahradí všetky snímky jednou referenčnou snímkou."
       ],
       "correct": 1,
       "explanation": "Pri rýchlych zmenách býva obraz náročnejší na predikciu a zápis detailov."
@@ -653,10 +653,10 @@
       "level": 2,
       "question": "Prečo môžu vyššie fps pri porovnateľnej kvalite zvýšiť potrebný bitrate?",
       "answers": [
-        "Rozlíšenie sa automaticky zníži.",
-        "Čas medzi snímkami sa predĺži.",
+        "Každá snímka má automaticky viac pixelov.",
+        "Sekunda prehrávania sa predĺži.",
         "Za jednu sekundu treba uložiť viac snímok.",
-        "Za jednu sekundu sa obraz musí vždy zmenšiť."
+        "Pri dvojnásobnom fps sa zmení pomer strán."
       ],
       "correct": 2,
       "explanation": "Vyššia snímková frekvencia spracúva viac snímok za rovnaký čas."
@@ -746,32 +746,32 @@
       "explanation": "1 B = 8 b. Preto 12 × 8 = 96 Mb."
     },
     {
-      "id": "v04-054",
+      "id": "v04-054-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 1,
-      "question": "Limit súboru je 25 MB. Koľko megabitov to je?",
+      "question": "Dva súbory majú dohromady limit 25 MB. Prvý má 80 Mb. Koľko megabitov ostáva pre druhý?",
       "answers": [
-        "100 Mb",
         "200 Mb",
-        "25 Mb",
-        "3,125 Mb"
+        "120 Mb",
+        "80 Mb",
+        "15 Mb"
       ],
       "correct": 1,
-      "explanation": "1 B = 8 b. Preto 25 × 8 = 200 Mb."
+      "explanation": "25 MB je 200 Mb. Po odčítaní 80 Mb ostane 120 Mb."
     },
     {
-      "id": "v04-055",
+      "id": "v04-055-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 1,
-      "question": "Limit súboru je 50 MB. Koľko megabitov to je?",
+      "question": "Limit je 50 MB. Nameral si veľkosť 408 Mb. O koľko megabajtov treba súbor zmenšiť?",
       "answers": [
-        "6,25 Mb",
-        "200 Mb",
-        "400 Mb",
-        "50 Mb"
+        "O 8 MB",
+        "O 0,125 MB",
+        "O 1 MB",
+        "O 50 MB"
       ],
       "correct": 2,
-      "explanation": "1 B = 8 b. Preto 50 × 8 = 400 Mb."
+      "explanation": "408 Mb ÷ 8 = 51 MB. Do limitu chýba zmenšenie o 1 MB."
     },
     {
       "id": "v04-056",
@@ -788,18 +788,18 @@
       "explanation": "Minúta má 60 sekúnd. 1 × 60 + 23 = 83 s."
     },
     {
-      "id": "v04-057",
+      "id": "v04-057-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 1,
-      "question": "Klip trvá 1 min 36 s. Koľko je to sekúnd?",
+      "question": "Klip má 1 min 36 s. Odstrániš 16-sekundový úvod. S akým trvaním budeš počítať pri odhade veľkosti exportu?",
       "answers": [
+        "80 s",
         "96 s",
-        "136 s",
-        "156 s",
-        "36 s"
+        "120 s",
+        "20 s"
       ],
       "correct": 0,
-      "explanation": "Minúta má 60 sekúnd. 1 × 60 + 36 = 96 s."
+      "explanation": "1 min 36 s je 96 s. Po odobratí 16 s ostane 80 s."
     },
     {
       "id": "v04-058",
@@ -816,80 +816,80 @@
       "explanation": "Minúta má 60 sekúnd. 2 × 60 + 25 = 145 s."
     },
     {
-      "id": "v04-059",
+      "id": "v04-059-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 1,
-      "question": "Klip trvá 3 min 24 s. Koľko je to sekúnd?",
+      "question": "Na dĺžku 3 min 24 s ti kolega navrhol zapísať do výpočtu 3,24 min. Ktorý údaj v sekundách je správny?",
       "answers": [
-        "264 s",
-        "24 s",
+        "194,4 s",
+        "324 s",
         "204 s",
-        "324 s"
+        "24 s"
       ],
       "correct": 2,
-      "explanation": "Minúta má 60 sekúnd. 3 × 60 + 24 = 204 s."
+      "explanation": "Pri trvaní 3 min 24 s treba k 3 × 60 sekundám pripočítať 24 sekúnd."
     },
     {
       "id": "v04-060",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 2,
-      "question": "Odovzdávaš krátky klip. Trvá 1 min 15 s a maximálna povolená veľkosť je 60 MB. Aký je najvyšší priemerný bitrate? Zaokrúhli na dve desatinné miesta. Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "Klip trvá 1 min 15 s a limit je 60 MB. Aký najvyšší priemerný bitrate vychádza, ak zanedbáš zvuk a réžiu súboru?",
       "answers": [
         "0,8 Mb/s",
-        "12,8 Mb/s",
-        "3,2 Mb/s",
+        "4,17 Mb/s",
+        "8 Mb/s",
         "6,4 Mb/s"
       ],
       "correct": 3,
       "explanation": "60 MB × 8 = 480 Mb. Dĺžka je 75 s. 480 ÷ 75 = 6,4 Mb/s."
     },
     {
-      "id": "v04-061",
+      "id": "v04-061-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 2,
-      "question": "Pripravuješ export písomnej úlohy. Trvá 1 min 36 s a maximálna povolená veľkosť je 72 MB. Aký je najvyšší priemerný bitrate? Zaokrúhli na dve desatinné miesta. Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "Klip s dĺžkou 1 min 36 s má pri priemere 6 Mb/s veľkosť 72 MB. Klient znížil limit na 54 MB. Aký priemerný tok vyčerpá nový limit pri rovnakej dĺžke a bez ďalšej réžie?",
       "answers": [
+        "4,5 Mb/s",
         "6 Mb/s",
-        "0,75 Mb/s",
-        "12 Mb/s",
-        "3 Mb/s"
+        "3 Mb/s",
+        "8 Mb/s"
       ],
       "correct": 0,
-      "explanation": "72 MB × 8 = 576 Mb. Dĺžka je 96 s. 576 ÷ 96 = 6 Mb/s."
+      "explanation": "54 MB × 8 ÷ 96 s = 4,5 Mb/s. Pri rovnakej dĺžke klesá veľkosť aj bitrate v rovnakom pomere."
     },
     {
       "id": "v04-062",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 2,
-      "question": "Klient požaduje verziu do prílohy. Trvá 1 min 24 s a maximálna povolená veľkosť je 84 MB. Aký je najvyšší priemerný bitrate? Zaokrúhli na dve desatinné miesta. Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "Video do prílohy trvá 1 min 24 s a môže mať najviac 84 MB. Aký najvyšší priemerný bitrate vychádza bez zvuku a réžie súboru?",
       "answers": [
         "4 Mb/s",
         "8 Mb/s",
         "1 Mb/s",
-        "16 Mb/s"
+        "11,2 Mb/s"
       ],
       "correct": 1,
       "explanation": "84 MB × 8 = 672 Mb. Dĺžka je 84 s. 672 ÷ 84 = 8 Mb/s."
     },
     {
-      "id": "v04-063",
+      "id": "v04-063-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 2,
-      "question": "Pripravuješ minútové video. Trvá 1 min a maximálna povolená veľkosť je 42 MB. Aký je najvyšší priemerný bitrate? Zaokrúhli na dve desatinné miesta. Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "Pri priemernom toku 5,6 Mb/s môže mať nemý klip najviac 42 MB. Aká je najdlhšia dĺžka, ak zanedbáš réžiu súboru?",
       "answers": [
-        "11,2 Mb/s",
-        "2,8 Mb/s",
-        "5,6 Mb/s",
-        "0,7 Mb/s"
+        "52 s",
+        "7,5 s",
+        "60 s",
+        "84 s"
       ],
       "correct": 2,
-      "explanation": "42 MB × 8 = 336 Mb. Dĺžka je 60 s. 336 ÷ 60 = 5,6 Mb/s."
+      "explanation": "42 MB × 8 = 336 Mb. Pri 5,6 Mb/s sa celý limit vyčerpá za 336 ÷ 5,6 = 60 s."
     },
     {
       "id": "v04-064",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 2,
-      "question": "Počítaš limit pre ukážku zo zošita. Trvá 1 min 23 s a maximálna povolená veľkosť je 50 MB. Aký je najvyšší priemerný bitrate? Zaokrúhli na dve desatinné miesta. Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "Klip v príklade zo zošita trvá 1 min 23 s a limit je 50 MB. Aký približný celkový priemerný bitrate vychádza z limitu? Výsledok zaokrúhli na dve desatinné miesta.",
       "answers": [
         "0,6 Mb/s",
         "9,64 Mb/s",
@@ -897,77 +897,77 @@
         "4,82 Mb/s"
       ],
       "correct": 3,
-      "explanation": "50 MB × 8 = 400 Mb. Dĺžka je 83 s. 400 ÷ 83 ≈ 4,82 Mb/s. Zaokrúhlený výsledok vyjadruje približnú hranicu."
+      "explanation": "50 × 8 ÷ 83 ≈ 4,8193 Mb/s. Zaokrúhlený výsledok je 4,82 Mb/s. Pri pevnom limite je na nastavenie bezpečnejšie zaokrúhliť nadol."
     },
     {
-      "id": "v04-065",
+      "id": "v04-065-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 2,
-      "question": "Nahrávaš dvojminútové video. Trvá 2 min a maximálna povolená veľkosť je 105 MB. Aký je najvyšší priemerný bitrate? Zaokrúhli na dve desatinné miesta. Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "V náhľade exportu sa pri nemom dvojminútovom klipe zobrazí 7 Mb/s. Limit je 105 MB. Ak zanedbáš réžiu súboru, koľko miesta ostane do limitu?",
       "answers": [
-        "7 Mb/s",
-        "0,88 Mb/s",
-        "14 Mb/s",
-        "3,5 Mb/s"
+        "0 MB",
+        "15 MB",
+        "7 MB",
+        "52,5 MB"
       ],
       "correct": 0,
-      "explanation": "105 MB × 8 = 840 Mb. Dĺžka je 120 s. 840 ÷ 120 = 7 Mb/s."
+      "explanation": "7 × 120 ÷ 8 = 105 MB. V tomto zjednodušenom výpočte vyčerpáš celý limit."
     },
     {
-      "id": "v04-066",
+      "id": "v04-066-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 2,
-      "question": "Exportuješ krátky športový zostrih. Trvá 48 s a maximálna povolená veľkosť je 39 MB. Aký je najvyšší priemerný bitrate? Zaokrúhli na dve desatinné miesta. Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "Športový klip trvá 48 s a klient chce najviac 39 MB. Zvažuješ 6 Mb/s a 6,5 Mb/s. Ktoré nastavenie nechá viac priestoru do limitu a o koľko? Zanedbaj zvuk a réžiu súboru.",
       "answers": [
-        "3,25 Mb/s",
-        "6,5 Mb/s",
-        "0,81 Mb/s",
-        "13 Mb/s"
+        "6,5 Mb/s, ostanú 3 MB.",
+        "6 Mb/s, ostanú 3 MB.",
+        "6 Mb/s, ostane 0,5 MB.",
+        "6,5 Mb/s, ostane 0,5 MB."
       ],
       "correct": 1,
-      "explanation": "39 MB × 8 = 312 Mb. Dĺžka je 48 s. 312 ÷ 48 = 6,5 Mb/s."
+      "explanation": "Pri 6 Mb/s dostaneš 36 MB a pri 6,5 Mb/s presne 39 MB. Rozdiel do limitu pri 6 Mb/s je 3 MB."
     },
     {
-      "id": "v04-067",
+      "id": "v04-067-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 2,
-      "question": "Odovzdávaš zostrih projektu. Trvá 3 min 20 s a maximálna povolená veľkosť je 125 MB. Aký je najvyšší priemerný bitrate? Zaokrúhli na dve desatinné miesta. Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "Video pri 5 Mb/s rátané bez zvuku a réžie trvá 3 min 20 s. O koľko MB klesne veľkosť, ak vystrihneš 40 s a priemer ostane rovnaký?",
       "answers": [
-        "10 Mb/s",
-        "2,5 Mb/s",
-        "5 Mb/s",
-        "0,63 Mb/s"
+        "O 40 MB",
+        "O 5 MB",
+        "O 25 MB",
+        "O 32 MB"
       ],
       "correct": 2,
-      "explanation": "125 MB × 8 = 1000 Mb. Dĺžka je 200 s. 1000 ÷ 200 = 5 Mb/s."
+      "explanation": "Vystrihnutých 40 s zodpovedá 40 × 5 ÷ 8 = 25 MB."
     },
     {
-      "id": "v04-068",
+      "id": "v04-068-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 2,
-      "question": "Pripravuješ ukážku pre učiteľa. Trvá 2 min 8 s a maximálna povolená veľkosť je 104 MB. Aký je najvyšší priemerný bitrate? Zaokrúhli na dve desatinné miesta. Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "Dve verzie klipu majú dĺžku 2 min 8 s. Prvá má priemer 6,5 Mb/s, druhá 5 Mb/s. Koľko MB ušetrí druhá verzia? Zvuk ani réžiu nerátaj.",
       "answers": [
-        "0,81 Mb/s",
-        "13 Mb/s",
-        "3,25 Mb/s",
-        "6,5 Mb/s"
+        "12 MB",
+        "16 MB",
+        "192 MB",
+        "24 MB"
       ],
       "correct": 3,
-      "explanation": "104 MB × 8 = 832 Mb. Dĺžka je 128 s. 832 ÷ 128 = 6,5 Mb/s."
+      "explanation": "Rozdiel je 1,5 Mb/s. Za 128 s je to 192 Mb, čiže 24 MB."
     },
     {
-      "id": "v04-069",
+      "id": "v04-069-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 2,
-      "question": "Odovzdávaš krátku pozvánku. Trvá 1 min 12 s a maximálna povolená veľkosť je 47 MB. Aký je najvyšší priemerný bitrate? Zaokrúhli na dve desatinné miesta. Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "Klip trvá 72 s, limit je 47 MB. Export umožňuje nastaviť celkový priemerný tok po desatinách. Aká je najvyššia použiteľná hodnota v zjednodušenom výpočte?",
       "answers": [
-        "5,22 Mb/s",
-        "0,65 Mb/s",
-        "10,44 Mb/s",
-        "2,61 Mb/s"
+        "5,2 Mb/s",
+        "5,3 Mb/s",
+        "5,1 Mb/s",
+        "5,4 Mb/s"
       ],
       "correct": 0,
-      "explanation": "47 MB × 8 = 376 Mb. Dĺžka je 72 s. 376 ÷ 72 ≈ 5,22 Mb/s. Zaokrúhlený výsledok vyjadruje približnú hranicu."
+      "explanation": "47 × 8 ÷ 72 ≈ 5,222 Mb/s. Hodnota 5,2 Mb/s sa zmestí, 5,3 Mb/s už limit prekročí."
     },
     {
       "id": "v04-070",
@@ -984,18 +984,18 @@
       "explanation": "6 × 70 = 420 Mb. Po prepočte na megabajty je to 420 ÷ 8 = 52,5 MB."
     },
     {
-      "id": "v04-071",
+      "id": "v04-071-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 2,
-      "question": "Export trvá 1 min 52 s a priemerný bitrate má byť 7 Mb/s. Aká bude približná veľkosť súboru? Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "Stosekundový výstup pri priemere 7 Mb/s ešte predĺžiš o 12 s. O koľko MB narastie súbor, keď priemer necháš rovnaký a nerátaš zvuk ani réžiu?",
       "answers": [
-        "49 MB",
-        "196 MB",
-        "98 MB",
-        "784 MB"
+        "12 MB",
+        "84 MB",
+        "10,5 MB",
+        "98 MB"
       ],
       "correct": 2,
-      "explanation": "7 × 112 = 784 Mb. Po prepočte na megabajty je to 784 ÷ 8 = 98 MB."
+      "explanation": "Dvanásť sekúnd pri 7 Mb/s je 84 Mb. Po vydelení ôsmimi vyjde 10,5 MB."
     },
     {
       "id": "v04-072",
@@ -1026,18 +1026,18 @@
       "explanation": "Presná hranica je 50 × 8 ÷ 83 Mb/s, približne 4,819 Mb/s. Najvyššia vyhovujúca možnosť je 4,8 Mb/s."
     },
     {
-      "id": "v04-074",
+      "id": "v04-074-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 3,
-      "question": "Klip trvá 1 min 36 s a môže mať najviac 72 MB. Ktorý ponúkaný priemerný bitrate je najvyšší, pri ktorom limit dodržíš? Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "Limit je 72 MB. Klip trvá 96 s a video chceš exportovať pri 6 Mb/s. Čo treba zohľadniť, ak má výstup aj zvuk?",
       "answers": [
-        "6,5 Mb/s",
-        "6 Mb/s",
-        "5,8 Mb/s",
-        "6,1 Mb/s"
+        "Ponechať 6 Mb/s, lebo zvuková stopa sa do veľkosti nepočíta.",
+        "Znížiť video bitrate, aby sa do limitu zmestila aj zvuková stopa.",
+        "Zvýšiť video bitrate, aby zvuk zaberal menej.",
+        "Ponechať 6 Mb/s a meniť len príponu výsledného súboru."
       ],
       "correct": 1,
-      "explanation": "Presná hranica je 72 × 8 ÷ 96 Mb/s, približne 6 Mb/s. Najvyššia vyhovujúca možnosť je 6 Mb/s."
+      "explanation": "Video pri 6 Mb/s samo vyčerpá 72 MB. Zvuk potrebuje časť z toho istého rozpočtu."
     },
     {
       "id": "v04-075",
@@ -1082,18 +1082,18 @@
       "explanation": "Veľkosť je 5 × 64 ÷ 8 = 40 MB. Oproti limitu 36 MB je to rozdiel 4 MB."
     },
     {
-      "id": "v04-078",
+      "id": "v04-078-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 3,
-      "question": "Klip pri 8 Mb/s trvá 1 min 50 s, limit je 100 MB. Ako dopadne export pri zadanom priemernom toku? Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "Rozpočet je 100 MB. Video trvá 110 s, priemer je 8 Mb/s. Ak ponecháš bitrate, o koľko sekúnd ho musíš skrátiť, aby sa zmestilo bez zvuku a réžie?",
       "answers": [
-        "Presne vyčerpá limit.",
-        "Prekročí limit o 10 MB.",
-        "Má rezervu o 10 MB.",
-        "Prekročí limit o 80 MB."
+        "O 8 s",
+        "O 10 s",
+        "O 12,5 s",
+        "O 20 s"
       ],
       "correct": 1,
-      "explanation": "Veľkosť je 8 × 110 ÷ 8 = 110 MB. Oproti limitu 100 MB je to rozdiel 10 MB."
+      "explanation": "100 MB je 800 Mb. Pri 8 Mb/s sa zmestí 100 s, teda treba odstrániť 10 s."
     },
     {
       "id": "v04-079",
@@ -1110,24 +1110,24 @@
       "explanation": "Veľkosť je 4 × 100 ÷ 8 = 50 MB. Oproti limitu 45 MB je to rozdiel 5 MB."
     },
     {
-      "id": "v04-080",
+      "id": "v04-080-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 3,
-      "question": "Klip pri 4 Mb/s trvá 1 min, limit je 27 MB. Ako dopadne export pri zadanom priemernom toku? Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "Limit je 27 MB. Minútový klip pri 4 Mb/s sa doň bez zvuku a réžie nezmestí. Ktorá ponúkaná úprava zachová dĺžku a vojde do limitu?",
       "answers": [
-        "Má rezervu o 3 MB.",
-        "Prekročí limit o 24 MB.",
-        "Presne vyčerpá limit.",
-        "Prekročí limit o 3 MB."
+        "Znížiť priemer na 3,8 Mb/s.",
+        "Skrátiť klip na 54 s pri 4 Mb/s.",
+        "Zvýšiť priemer na 4,4 Mb/s.",
+        "Znížiť priemer na 3,6 Mb/s."
       ],
       "correct": 3,
-      "explanation": "Veľkosť je 4 × 60 ÷ 8 = 30 MB. Oproti limitu 27 MB je to rozdiel 3 MB."
+      "explanation": "27 × 8 ÷ 60 = 3,6 Mb/s. Skrátenie na 54 s by sa tiež zmestilo, ale mení požadovanú dĺžku."
     },
     {
       "id": "v04-081",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 3,
-      "question": "Tvoj klip trvá 2 min a môže mať 90 MB. Zo zadania má zostať 15 MB voľných. Aký najvyšší priemerný bitrate smieš použiť pre obraz? Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "Klip trvá 2 minúty a limit je 90 MB. Pre obraz môžeš použiť celkový limit znížený o rezervu 15 MB. Aký je najvyšší priemerný video bitrate?",
       "answers": [
         "5 Mb/s",
         "6 Mb/s",
@@ -1138,18 +1138,18 @@
       "explanation": "Pre obraz ostane 90 − 15 = 75 MB. 75 × 8 ÷ 120 = 5 Mb/s."
     },
     {
-      "id": "v04-082",
+      "id": "v04-082-r1",
       "subtopic": "Výpočet podľa limitu súboru",
       "level": 3,
-      "question": "Tvoj klip trvá 1 min 36 s a môže mať 60 MB. Zo zadania má zostať 12 MB voľných. Aký najvyšší priemerný bitrate smieš použiť pre obraz? Zvuk a réžiu kontajnera pri tomto výpočte zanedbaj.",
+      "question": "Z celkového limitu 60 MB si chceš nechať rezervu 12 MB. Video trvá 96 s. Pri exporte obrazu na 4,5 Mb/s koľko MB z plánovanej rezervy už minieš?",
       "answers": [
-        "8 Mb/s",
-        "4 Mb/s",
-        "5 Mb/s",
-        "1 Mb/s"
+        "12 MB",
+        "6 MB",
+        "4 MB",
+        "0 MB"
       ],
       "correct": 1,
-      "explanation": "Pre obraz ostane 60 − 12 = 48 MB. 48 × 8 ÷ 96 = 4 Mb/s."
+      "explanation": "Pre obraz si plánoval 48 MB. Pri 4,5 Mb/s má obraz 4,5 × 96 ÷ 8 = 54 MB, teda minie 6 MB z rezervy."
     },
     {
       "id": "v04-083",
@@ -1183,63 +1183,154 @@
       "id": "v04-085",
       "subtopic": "Výber podľa tabuliek",
       "level": 1,
-      "question": "Výrez SDR 1080p: 24–30 fps → 8 Mb/s, 48–60 fps → 12 Mb/s. Ktorú hodnotu vyhľadáš pre klip 1080p pri 25 fps?",
+      "question": "Ktorá hodnota je odporúčaná pre SDR 1080p pri 25 fps?",
       "answers": [
         "8 Mb/s",
         "12 Mb/s",
         "5 Mb/s",
-        "25 Mb/s"
+        "24 Mb/s"
       ],
       "correct": 0,
-      "explanation": "V riadku SDR 1080p patrí 25 fps do skupiny 24–30 fps."
+      "explanation": "V riadku SDR 1080p patrí 25 fps do skupiny 24–30 fps.",
+      "support": {
+        "headers": [
+          "Obraz a rozlíšenie",
+          "fps",
+          "Odporúčanie YouTube"
+        ],
+        "rows": [
+          [
+            "SDR 720p",
+            "24, 25, 30",
+            "5 Mb/s"
+          ],
+          [
+            "SDR 1080p",
+            "24, 25, 30",
+            "8 Mb/s"
+          ],
+          [
+            "SDR 1080p",
+            "48, 50, 60",
+            "12 Mb/s"
+          ],
+          [
+            "SDR 1440p",
+            "48, 50, 60",
+            "24 Mb/s"
+          ]
+        ]
+      }
     },
     {
       "id": "v04-086",
       "subtopic": "Výber podľa tabuliek",
       "level": 1,
-      "question": "Z výrezu zošita: H.264 patrí k distribúcii, ProRes k postprodukcii, FFV1 k archívu. Ktorý príklad je v skupine produkčných kodekov?",
+      "question": "Ktorý kodek by si podľa tabuľky zvolil na pracovnú kópiu na strih, ak je podpora overená?",
       "answers": [
-        "MP4",
+        "ProRes RAW",
         "ProRes",
         "H.264",
         "FFV1"
       ],
       "correct": 1,
-      "explanation": "Podľa uvedenej tabuľky ProRes slúži ako príklad kodeku používaného pri strihu a postprodukcii."
+      "explanation": "Podľa uvedenej tabuľky ProRes slúži ako príklad kodeku používaného pri strihu a postprodukcii.",
+      "support": {
+        "headers": [
+          "Kodek",
+          "Typické použitie alebo vlastnosť"
+        ],
+        "rows": [
+          [
+            "H.264",
+            "Distribúcia a finálny export"
+          ],
+          [
+            "ProRes",
+            "Pracovné video na strih a postprodukciu"
+          ],
+          [
+            "FFV1",
+            "Bezstratový archív, presná obnova"
+          ],
+          [
+            "ProRes RAW",
+            "Práca s RAW zdrojom"
+          ]
+        ]
+      }
     },
     {
       "id": "v04-087",
       "subtopic": "Výber podľa tabuliek",
       "level": 1,
-      "question": "V prehľade: H.264 – finálny export; FFV1 – bezstratová archivácia; ProRes RAW – úpravy RAW zdroja. Ktorý záznam zodpovedá presnej archivácii?",
+      "question": "Ktorý kodek podľa tabuľky vyhovuje archívu s presnou obnovou dát?",
       "answers": [
         "ProRes RAW",
-        "CBR",
+        "HEVC",
         "FFV1",
         "H.264"
       ],
       "correct": 2,
-      "explanation": "Podľa výrezu je FFV1 bezstratový archivačný kodek."
+      "explanation": "Podľa výrezu je FFV1 bezstratový archivačný kodek.",
+      "support": {
+        "headers": [
+          "Kodek",
+          "Typické použitie alebo vlastnosť"
+        ],
+        "rows": [
+          [
+            "H.264",
+            "Distribúcia a finálny export"
+          ],
+          [
+            "FFV1",
+            "Bezstratový archív, presná obnova"
+          ],
+          [
+            "ProRes RAW",
+            "Úpravy RAW zdroja"
+          ],
+          [
+            "HEVC",
+            "Úsporná distribučná kópia"
+          ]
+        ]
+      }
     },
     {
-      "id": "v04-088",
+      "id": "v04-088-r1",
       "subtopic": "Výber podľa tabuliek",
       "level": 1,
-      "question": "Stĺpec tabuľky je označený 48, 50, 60 fps. Ktorý klip patrí do tohto stĺpca?",
+      "question": "Obe verzie sú SDR a majú rozlíšenie 1080p. Prvá má 30 fps, druhá 50 fps. Ktorá potrebuje iný stĺpec než klip 25 fps?",
       "answers": [
-        "25 fps",
-        "30 fps",
-        "24 fps",
-        "50 fps"
+        "Iba verzia 30 fps",
+        "Obe verzie",
+        "Ani jedna verzia",
+        "Iba verzia 50 fps"
       ],
       "correct": 3,
-      "explanation": "Z uvedených možností je v tomto stĺpci iba 50 fps."
+      "explanation": "Klipy 25 a 30 fps patria do toho istého stĺpca. Hodnota 50 fps je v stĺpci pre vyššie fps.",
+      "support": {
+        "headers": [
+          "Obraz a rozlíšenie",
+          "24, 25, 30 fps",
+          "48, 50, 60 fps"
+        ],
+        "rows": [
+          [
+            "SDR 1080p",
+            "8 Mb/s",
+            "12 Mb/s"
+          ]
+        ]
+      }
     },
     {
       "id": "v04-089",
       "subtopic": "Výber podľa tabuliek",
       "level": 2,
-      "question": "Výrez 1080p: SDR 24–30 fps → 8 Mb/s, SDR 48–60 fps → 12 Mb/s, HDR 24–30 fps → 10 Mb/s, HDR 48–60 fps → 15 Mb/s. Čo vyberieš pre 1080p SDR pri 50 fps?",
+      "question": "Aký video bitrate odporúča tabuľka pre SDR 1080p pri 50 fps?",
       "answers": [
         "12 Mb/s",
         "8 Mb/s",
@@ -1247,13 +1338,42 @@
         "15 Mb/s"
       ],
       "correct": 0,
-      "explanation": "Použi SDR a stĺpec 48–60 fps. Hodnota 15 Mb/s patrí k HDR."
+      "explanation": "Použi SDR a stĺpec 48–60 fps. Hodnota 15 Mb/s patrí k HDR.",
+      "support": {
+        "headers": [
+          "Obraz a rozlíšenie",
+          "fps",
+          "Odporúčanie YouTube"
+        ],
+        "rows": [
+          [
+            "SDR 1080p",
+            "24, 25, 30",
+            "8 Mb/s"
+          ],
+          [
+            "SDR 1080p",
+            "48, 50, 60",
+            "12 Mb/s"
+          ],
+          [
+            "HDR 1080p",
+            "24, 25, 30",
+            "10 Mb/s"
+          ],
+          [
+            "HDR 1080p",
+            "48, 50, 60",
+            "15 Mb/s"
+          ]
+        ]
+      }
     },
     {
       "id": "v04-090",
       "subtopic": "Výber podľa tabuliek",
       "level": 2,
-      "question": "Výrez HDR: 720p pri 24–30 fps → 6,5 Mb/s, 720p pri 48–60 fps → 9,5 Mb/s, 1080p pri 24–30 fps → 10 Mb/s. Čo vyhľadáš pre 720p HDR pri 60 fps?",
+      "question": "Aký video bitrate odporúča tabuľka pre HDR 720p pri 60 fps?",
       "answers": [
         "7,5 Mb/s",
         "9,5 Mb/s",
@@ -1261,13 +1381,42 @@
         "10 Mb/s"
       ],
       "correct": 1,
-      "explanation": "Najprv nájdi rozlíšenie 720p HDR, potom stĺpec s 60 fps."
+      "explanation": "Najprv nájdi rozlíšenie 720p HDR, potom stĺpec s 60 fps.",
+      "support": {
+        "headers": [
+          "Obraz a rozlíšenie",
+          "fps",
+          "Odporúčanie YouTube"
+        ],
+        "rows": [
+          [
+            "SDR 720p",
+            "48, 50, 60",
+            "7,5 Mb/s"
+          ],
+          [
+            "HDR 720p",
+            "24, 25, 30",
+            "6,5 Mb/s"
+          ],
+          [
+            "HDR 720p",
+            "48, 50, 60",
+            "9,5 Mb/s"
+          ],
+          [
+            "HDR 1080p",
+            "24, 25, 30",
+            "10 Mb/s"
+          ]
+        ]
+      }
     },
     {
       "id": "v04-091",
       "subtopic": "Výber podľa tabuliek",
       "level": 2,
-      "question": "Výrez SDR pri 24–30 fps: 720p → 5 Mb/s, 1080p → 8 Mb/s, 1440p → 16 Mb/s. Aká je podľa tabuľky zmena medzi 720p a 1080p pri 30 fps?",
+      "question": "O koľko podľa tabuľky stúpne odporúčaný video bitrate pri prechode z 720p na 1080p, ak oba exporty majú 30 fps?",
       "answers": [
         "Nárast o 11 Mb/s.",
         "Žiadny rozdiel.",
@@ -1275,55 +1424,131 @@
         "Nárast o 8 Mb/s."
       ],
       "correct": 2,
-      "explanation": "V rovnakom stĺpci porovnáš 8 a 5 Mb/s. Rozdiel je 3 Mb/s."
+      "explanation": "V rovnakom stĺpci porovnáš 8 a 5 Mb/s. Rozdiel je 3 Mb/s.",
+      "support": {
+        "headers": [
+          "Obraz a rozlíšenie",
+          "fps",
+          "Odporúčanie YouTube"
+        ],
+        "rows": [
+          [
+            "SDR 720p",
+            "24, 25, 30",
+            "5 Mb/s"
+          ],
+          [
+            "SDR 1080p",
+            "24, 25, 30",
+            "8 Mb/s"
+          ],
+          [
+            "SDR 1440p",
+            "24, 25, 30",
+            "16 Mb/s"
+          ]
+        ]
+      }
     },
     {
       "id": "v04-092",
       "subtopic": "Výber podľa tabuliek",
       "level": 2,
-      "question": "Výrez: H.264 – široká kompatibilita pri distribúcii; HEVC – efektívnejšia kompresia, podpora závisí od zariadenia. Klient potvrdil podporu H.264, pri HEVC ju nevie potvrdiť. Čo zvolíš?",
+      "question": "Klient potvrdil prehrávanie H.264. Podporu HEVC nevie overiť. Čo mu pošleš, ak musí výstup spoľahlivo prehrať?",
       "answers": [
-        "HEVC, lebo je novší a preto funguje na každom zariadení.",
-        "HEVC, lebo prípona MP4 automaticky zaručí jeho podporu.",
-        "FFV1, lebo kompatibilita sa pri archivačnom kodeku nekontroluje.",
-        "H.264, lebo podporu klient overil."
+        "HEVC, lebo úspornejšia kompresia má prednosť pred podporou.",
+        "HEVC, lebo kontajner MP4 zaručí jeho podporu.",
+        "H.264, lebo pri ňom je zaručený menší súbor ako pri HEVC.",
+        "H.264, lebo jeho podporu klient overil."
       ],
       "correct": 3,
-      "explanation": "Pri odovzdaní má prednosť potvrdená podpora. Účinnosť kodeku sama nerozhoduje."
+      "explanation": "Pri odovzdaní má prednosť potvrdená podpora. Účinnosť kodeku sama nerozhoduje.",
+      "support": {
+        "headers": [
+          "Kodek",
+          "Typické použitie alebo vlastnosť"
+        ],
+        "rows": [
+          [
+            "H.264",
+            "Distribúcia, široká podpora"
+          ],
+          [
+            "HEVC",
+            "Efektívnejšia kompresia, podpora závisí od zariadenia"
+          ]
+        ]
+      }
     },
     {
       "id": "v04-093",
       "subtopic": "Výber podľa tabuliek",
       "level": 2,
-      "question": "Výrez: ProRes – strih a výmena medzi programami, spravidla väčšie súbory; H.264 – finálny webový export, široká podpora. Kolega si pýta pracovnú kópiu na ďalšiu postprodukciu. Ktorá voľba sedí s tabuľkou?",
+      "question": "Kolega má materiál ďalej strihať. Jeho program podporuje všetky uvedené možnosti. Ktorú zvolíš podľa účelu?",
       "answers": [
-        "ProRes, keď ho kolegov program podporuje.",
-        "H.264, lebo ide vždy o bezstratový kodek.",
-        "H.264, lebo veľkosť súboru určuje plynulosť strihu.",
-        "ProRes, lebo pri ňom je zaručená najmenšia veľkosť súboru."
+        "ProRes, ako pracovnú kópiu na postprodukciu.",
+        "H.264, pretože výstup sa už nebude upravovať.",
+        "FFV1, pretože zadanie požaduje presný archív.",
+        "ProRes, pretože tabuľka zaručuje najmenší výsledný súbor."
       ],
       "correct": 0,
-      "explanation": "ProRes sa v prehľade uvádza ako produkčný kodek. Podporu treba zosúladiť s nástrojmi kolegu."
+      "explanation": "ProRes sa v prehľade uvádza ako produkčný kodek. Podporu treba zosúladiť s nástrojmi kolegu.",
+      "support": {
+        "headers": [
+          "Kodek",
+          "Typické použitie alebo vlastnosť"
+        ],
+        "rows": [
+          [
+            "ProRes",
+            "Pracovné video na strih a postprodukciu"
+          ],
+          [
+            "H.264",
+            "Finálny webový export, široká podpora"
+          ],
+          [
+            "FFV1",
+            "Bezstratový archív, presná obnova"
+          ]
+        ]
+      }
     },
     {
       "id": "v04-094",
       "subtopic": "Výber podľa tabuliek",
       "level": 2,
-      "question": "Prehľad uvádza FFV1 na uchovanie bez straty a H.264 na bežný finálny export. Potrebuješ malý súbor, ktorý klient prehrá, a podpora H.264 je potvrdená. Ktorý vyberieš?",
+      "question": "Klient chce malú kópiu na prehrávanie a má overenú podporu H.264. Ktorý kodek zvolíš?",
       "answers": [
-        "H.264, lebo zabezpečí presnú obnovu zdroja pri každom nastavení.",
-        "H.264, lebo cieľom je distribučná kópia.",
-        "FFV1, lebo každý archivačný súbor je najmenší.",
-        "FFV1, lebo klient potvrdil podporu H.264."
+        "FFV1, na presné uchovanie zdroja.",
+        "H.264, na bežnú distribučnú kópiu.",
+        "H.264, lebo automaticky zaručuje presnú obnovu dát.",
+        "FFV1, lebo archivačný kodek vždy vytvorí menší súbor."
       ],
       "correct": 1,
-      "explanation": "V tejto situácii využívaš distribučný kodek s potvrdenou podporou a vhodné nastavenie veľkosti."
+      "explanation": "V tejto situácii využívaš distribučný kodek s potvrdenou podporou a vhodné nastavenie veľkosti.",
+      "support": {
+        "headers": [
+          "Kodek",
+          "Typické použitie alebo vlastnosť"
+        ],
+        "rows": [
+          [
+            "FFV1",
+            "Bezstratový archív, presná obnova"
+          ],
+          [
+            "H.264",
+            "Distribúcia a finálny export"
+          ]
+        ]
+      }
     },
     {
       "id": "v04-095",
       "subtopic": "Výber podľa tabuliek",
       "level": 3,
-      "question": "Výrez SDR 1080p: 25 fps → 8 Mb/s, 50 fps → 12 Mb/s. Klip pri 50 fps trvá 80 s a súbor môže mať najviac 100 MB. Bez zvuku a réžie môžeš prevziať odporúčanie pre 50 fps?",
+      "question": "Klip pri 50 fps trvá 80 s a limit je 100 MB. Ak zanedbáš zvuk a réžiu súboru, zmestí sa pri odporúčanom toku?",
       "answers": [
         "Áno, podľa odporúčania má mať každý výstup 8 Mb/s.",
         "Nie, limit povoľuje najviac 1,25 Mb/s.",
@@ -1331,13 +1556,32 @@
         "Áno, 12 Mb/s by dalo 96 MB."
       ],
       "correct": 2,
-      "explanation": "Pri 12 Mb/s je veľkosť 12 × 80 ÷ 8 = 120 MB. Rozpočet je 100 × 8 ÷ 80 = 10 Mb/s."
+      "explanation": "Pri 12 Mb/s je veľkosť 12 × 80 ÷ 8 = 120 MB. Rozpočet je 100 × 8 ÷ 80 = 10 Mb/s.",
+      "support": {
+        "headers": [
+          "Obraz a rozlíšenie",
+          "fps",
+          "Odporúčanie YouTube"
+        ],
+        "rows": [
+          [
+            "SDR 1080p",
+            "25",
+            "8 Mb/s"
+          ],
+          [
+            "SDR 1080p",
+            "50",
+            "12 Mb/s"
+          ]
+        ]
+      }
     },
     {
       "id": "v04-096",
       "subtopic": "Výber podľa tabuliek",
       "level": 3,
-      "question": "Výrez HDR: 1080p/30 fps → 10 Mb/s, 720p/30 fps → 6,5 Mb/s. Klient akceptuje ktorékoľvek z týchto rozlíšení, no pri 80 s povoľuje najviac 80 MB. Ktorý odporúčaný variant sa zmestí bez zvuku a réžie?",
+      "question": "Klient pri 80-sekundovom klipe povoľuje 80 MB a obe rozlíšenia. Ktorý variant sa pri odporúčanom toku zmestí, ak zanedbáš zvuk a réžiu súboru?",
       "answers": [
         "1080p pri 10 Mb/s. Očakávaná veľkosť je 80 MB.",
         "Oba, pretože oba majú 30 fps.",
@@ -1345,13 +1589,32 @@
         "720p pri 6,5 Mb/s. Očakávaná veľkosť je 65 MB."
       ],
       "correct": 3,
-      "explanation": "Pri 80 s vyjde 6,5 × 80 ÷ 8 = 65 MB a pri 10 Mb/s vyjde 100 MB."
+      "explanation": "Pri 80 s vyjde 6,5 × 80 ÷ 8 = 65 MB a pri 10 Mb/s vyjde 100 MB.",
+      "support": {
+        "headers": [
+          "Obraz a rozlíšenie",
+          "fps",
+          "Odporúčanie YouTube"
+        ],
+        "rows": [
+          [
+            "HDR 1080p",
+            "30",
+            "10 Mb/s"
+          ],
+          [
+            "HDR 720p",
+            "30",
+            "6,5 Mb/s"
+          ]
+        ]
+      }
     },
     {
       "id": "v04-097",
       "subtopic": "Výber podľa tabuliek",
       "level": 3,
-      "question": "Výrez SDR: 720p/25 fps → 5 Mb/s, 1080p/25 fps → 8 Mb/s. Exporty trvajú po 120 s. Aký je približný rozdiel veľkosti bez zvuku a réžie?",
+      "question": "Exporty pri odporúčanom toku trvajú po 120 s. Aký je rozdiel ich veľkostí bez zvuku a réžie súboru?",
       "answers": [
         "45 MB",
         "360 MB",
@@ -1359,13 +1622,32 @@
         "37,5 MB"
       ],
       "correct": 0,
-      "explanation": "Rozdiel toku je 3 Mb/s. Za 120 s to znamená 360 Mb, čiže 45 MB."
+      "explanation": "Rozdiel toku je 3 Mb/s. Za 120 s to znamená 360 Mb, čiže 45 MB.",
+      "support": {
+        "headers": [
+          "Obraz a rozlíšenie",
+          "fps",
+          "Odporúčanie YouTube"
+        ],
+        "rows": [
+          [
+            "SDR 720p",
+            "25",
+            "5 Mb/s"
+          ],
+          [
+            "SDR 1080p",
+            "25",
+            "8 Mb/s"
+          ]
+        ]
+      }
     },
     {
       "id": "v04-098",
       "subtopic": "Výber podľa tabuliek",
       "level": 3,
-      "question": "Výrez: H.264 – finálny export, ProRes – pracovný export na strih, FFV1 – bezstratový archív. Ktorá dvojica vyhovuje zadaniu „kópia na ďalší strih a presný archív“ v uvedenom poradí?",
+      "question": "Ktorá dvojica vyhovuje zadaniu „kópia na ďalší strih a presný archív“ v uvedenom poradí?",
       "answers": [
         "ProRes a H.264",
         "ProRes a FFV1",
@@ -1373,27 +1655,66 @@
         "H.264 a ProRes"
       ],
       "correct": 1,
-      "explanation": "Pracovný export a archívačná kópia majú iný účel. V zadanom prehľade tomu zodpovedá ProRes a FFV1."
+      "explanation": "Pracovný export a archívačná kópia majú iný účel. V zadanom prehľade tomu zodpovedá ProRes a FFV1.",
+      "support": {
+        "headers": [
+          "Kodek",
+          "Typické použitie alebo vlastnosť"
+        ],
+        "rows": [
+          [
+            "H.264",
+            "Distribúcia a finálny export"
+          ],
+          [
+            "ProRes",
+            "Pracovné video na strih a postprodukciu"
+          ],
+          [
+            "FFV1",
+            "Bezstratový archív, presná obnova"
+          ]
+        ]
+      }
     },
     {
-      "id": "v04-099",
+      "id": "v04-099-r1",
       "subtopic": "Výber podľa tabuliek",
       "level": 3,
-      "question": "Výrez pre 1080p: SDR pri 25 fps → 8 Mb/s, HDR pri 25 fps → 10 Mb/s. Technik má 1 min klip HDR a limit súboru 75 MB. Prečo nestačí zvoliť nižšiu hodnotu zo stĺpca SDR ako odporúčanie pre tento klip?",
+      "question": "HDR klip pri 25 fps trvá 1 min. Limit je 75 MB. Čo sa stane, ak pre obraz zvolíš odporúčaný bitrate a zanedbáš zvuk a réžiu?",
       "answers": [
-        "Hodnota 10 Mb/s dá iba 60 MB.",
-        "Režim HDR prepneš zvolením 8 Mb/s.",
-        "Tabuľková hodnota pre HDR je 10 Mb/s a zodpovedá rozpočtu 75 MB bez zvuku a réžie.",
-        "HDR aj SDR majú vždy odporúčanie 8 Mb/s."
+        "Minieš 60 MB a ostane 15 MB.",
+        "Minieš 80 MB a prekročíš limit.",
+        "Minieš presne 75 MB.",
+        "Minieš 600 MB a prekročíš limit."
       ],
       "correct": 2,
-      "explanation": "HDR patrí do svojho riadka. 10 × 60 ÷ 8 = 75 MB. Pri skutočnom exporte so zvukom treba zohľadniť aj zvyšné dáta."
+      "explanation": "Pre HDR vyberieš 10 Mb/s. 10 × 60 ÷ 8 = 75 MB, teda v zjednodušenom výpočte presne celý limit.",
+      "support": {
+        "headers": [
+          "Obraz a rozlíšenie",
+          "fps",
+          "Odporúčanie YouTube"
+        ],
+        "rows": [
+          [
+            "SDR 1080p",
+            "25",
+            "8 Mb/s"
+          ],
+          [
+            "HDR 1080p",
+            "25",
+            "10 Mb/s"
+          ]
+        ]
+      }
     },
     {
       "id": "v04-100",
       "subtopic": "Výber podľa tabuliek",
       "level": 3,
-      "question": "Výrez: H.264 – distribúcia; ProRes – strih; FFV1 – archivácia. Projekt potrebuje malý súbor pre klienta, pracovný medzisúbor a bezstratovú kópiu. Ktoré poradie vyberieš, ak je podpora overená?",
+      "question": "Projekt potrebuje postupne kópiu pre klienta na prehrávanie, pracovnú kópiu na strih a bezstratový archív. Ktoré poradie vyberieš, ak je podpora overená?",
       "answers": [
         "ProRes, H.264, FFV1",
         "FFV1, ProRes, H.264",
@@ -1401,7 +1722,27 @@
         "H.264, ProRes, FFV1"
       ],
       "correct": 3,
-      "explanation": "Priraď každý výstup k účelu: distribúcia, strih, archivácia bez straty."
+      "explanation": "Priraď každý výstup k účelu: distribúcia, strih, archivácia bez straty.",
+      "support": {
+        "headers": [
+          "Kodek",
+          "Typické použitie alebo vlastnosť"
+        ],
+        "rows": [
+          [
+            "H.264",
+            "Distribúcia a finálny export"
+          ],
+          [
+            "ProRes",
+            "Pracovné video na strih a postprodukciu"
+          ],
+          [
+            "FFV1",
+            "Bezstratový archív, presná obnova"
+          ]
+        ]
+      }
     }
   ]
 }

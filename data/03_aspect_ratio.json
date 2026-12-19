@@ -1,7 +1,7 @@
 {
   "id": "03",
   "title": "Pomer strán a pixel",
-  "version": "1.0",
+  "version": "1.1",
   "questions": [
     {
       "id": "v03-001",
@@ -108,8 +108,8 @@
       "question": "Čo znamená zápis 1,60 : 1?",
       "answers": [
         "Výška je 1,60-násobkom šírky.",
-        "Šírka má o 1,60 pixela viac.",
         "Šírka je 60 % výšky.",
+        "Šírka je o 160 % väčšia než výška.",
         "Šírka je 1,60-násobkom výšky."
       ],
       "correct": 3,
@@ -191,7 +191,7 @@
       "level": 1,
       "question": "Čo označuje SAR v konvencii pracovného zošita?",
       "answers": [
-        "Veľkosť monitora v palcoch",
+        "Pomer rozmerov premietacej plochy",
         "Pomer šírky a výšky uloženého rastra",
         "Pomer strán zobrazeného obrazu",
         "Pomer šírky a výšky jedného pixela"
@@ -245,12 +245,12 @@
       "id": "v03-018",
       "subtopic": "DAR, SAR, PAR a tvar pixelu",
       "level": 1,
-      "question": "Čo vyjadruje PAR menšie než 1?",
+      "question": "Aký tvar má pixel s PAR menším než 1?",
       "answers": [
-        "Celý obraz sa musí zobraziť na výšku.",
-        "Pixel je užší ako jeho výška.",
-        "Pixel je širší ako jeho výška.",
-        "Pixel je štvorcový."
+        "Je širší než vyšší.",
+        "Je vyšší než širší.",
+        "Je štvorcový.",
+        "Tvar určí až šírka celého rastra."
       ],
       "correct": 1,
       "explanation": "PAR sa týka jedného pixela. Hodnota menšia ako 1 znamená menšiu šírku než výšku."
@@ -261,10 +261,10 @@
       "level": 1,
       "question": "Ktorá dvojica údajov priamo určuje SAR podľa zošita?",
       "answers": [
-        "Šírka pixela a uhlopriečka obrazu",
-        "Pomer zobrazeného obrazu a dĺžka klipu",
+        "Šírka a výška jedného pixela",
+        "Šírka a výška zobrazeného záberu na monitore",
         "Počet uložených pixelov na šírku a na výšku",
-        "Šírka a výška monitora v centimetroch"
+        "Šírka uloženého rastra a šírka monitora"
       ],
       "correct": 2,
       "explanation": "Storage Aspect Ratio vychádza z rozmerov uloženého rastra."
@@ -303,13 +303,13 @@
       "level": 2,
       "question": "Pri správnej interpretácii dvoch klipov majú oba rovnaký DAR. Jeden má štvorcové a druhý obdĺžnikové pixely. Čo z toho vyplýva?",
       "answers": [
-        "Oba klipy musia mať rovnaké rozlíšenie.",
-        "Ich rastre môžu mať odlišné pomery strán.",
-        "Musia mať rovnaký SAR, keďže majú rovnaký DAR.",
-        "Klip s obdĺžnikovými pixelmi má vždy zobrazený obraz na výšku."
+        "Ich rastre musia mať rovnaké rozmery v pixeloch.",
+        "Ich rastre musia mať odlišné pomery strán.",
+        "Ich rastre musia mať rovnaký SAR.",
+        "Obdĺžnikový pixel automaticky vytvorí vertikálny obraz."
       ],
       "correct": 1,
-      "explanation": "Rovnaký DAR sa dá dosiahnuť rôznou kombináciou pomeru rastra a tvaru pixela."
+      "explanation": "Ak je DAR rovnaký, ale PAR odlišný, z rovnice DAR = SAR × PAR vyplýva rozdielny SAR."
     },
     {
       "id": "v03-023",
@@ -354,32 +354,32 @@
       "explanation": "Pomer zapisujeme ako 1080 : 1350. Po vykrátení dostaneme 4 : 5."
     },
     {
-      "id": "v03-026",
+      "id": "v03-026-r1",
       "subtopic": "Výpočet pomeru a rozmerov",
       "level": 1,
-      "question": "Aký najjednoduchší pomer má obraz 1024 × 768 px so štvorcovými pixelmi?",
+      "question": "Ktoré dve rozlíšenia so štvorcovými pixelmi majú rovnaký pomer 4 : 3?",
       "answers": [
-        "5 : 4",
-        "4 : 3",
-        "16 : 9",
-        "3 : 4"
+        "1024 × 768 px a 1280 × 720 px",
+        "1024 × 768 px a 800 × 600 px",
+        "800 × 600 px a 1080 × 1350 px",
+        "768 × 1024 px a 800 × 600 px"
       ],
       "correct": 1,
-      "explanation": "Pomer zapisujeme ako 1024 : 768. Po vykrátení dostaneme 4 : 3."
+      "explanation": "1024 ÷ 768 aj 800 ÷ 600 sa rovnajú 4 ÷ 3. Pri štvorcových pixeloch tento podiel určí pomer zobrazeného obrazu."
     },
     {
-      "id": "v03-027",
+      "id": "v03-027-r1",
       "subtopic": "Výpočet pomeru a rozmerov",
       "level": 1,
-      "question": "Aký najjednoduchší pomer má obraz 1200 × 1200 px so štvorcovými pixelmi?",
+      "question": "Obraz narastie zo 600 × 600 px na 1200 × 1200 px. Pixely v oboch verziách zostanú štvorcové. Čo sa zmení?",
       "answers": [
-        "16 : 9",
-        "4 : 5",
-        "1 : 1",
-        "4 : 3"
+        "Rozlíšenie sa zvýši a pomer sa zmení na 2 : 1.",
+        "Rozlíšenie zostane rovnaké a pomer sa zmení na 2 : 1.",
+        "Rozlíšenie sa zvýši a pomer zostane 1 : 1.",
+        "Pomer zostane 1 : 1 a počet pixelov sa iba zdvojnásobí."
       ],
       "correct": 2,
-      "explanation": "Pomer zapisujeme ako 1200 : 1200. Po vykrátení dostaneme 1 : 1."
+      "explanation": "Oba rozmery sa zväčšia rovnakým násobkom, takže pomer ostane 1 : 1. Celkový počet pixelov pritom vzrastie štvornásobne."
     },
     {
       "id": "v03-028",
@@ -452,10 +452,10 @@
       "explanation": "Pri pomere šírka : výška 4 : 3 vypočítame chýbajúci rozmer: 960 × 3 ÷ 4 = 720 px."
     },
     {
-      "id": "v03-033",
+      "id": "v03-033-r1",
       "subtopic": "Výpočet pomeru a rozmerov",
       "level": 2,
-      "question": "Pripravuješ portrétny raster. Pomer je 4 : 5, pixely sú štvorcové a poznáš šírku 1200 px. Aká má byť výška?",
+      "question": "V šablóne na výšku je pri šírke 1200 px zadaná výška 960 px. So štvorcovými pixelmi má byť výsledok 4 : 5. Aká výška je správna?",
       "answers": [
         "1500 px",
         "960 px",
@@ -463,7 +463,7 @@
         "1920 px"
       ],
       "correct": 0,
-      "explanation": "Pri pomere šírka : výška 4 : 5 vypočítame chýbajúci rozmer: 1200 × 5 ÷ 4 = 1500 px."
+      "explanation": "1200 ÷ 4 × 5 = 1500 px. Raster 1200 × 960 px má opačný pomer, 5 : 4."
     },
     {
       "id": "v03-034",
@@ -494,18 +494,18 @@
       "explanation": "Pri pomere šírka : výška 16 : 9 vypočítame chýbajúci rozmer: 2560 × 9 ÷ 16 = 1440 px."
     },
     {
-      "id": "v03-036",
+      "id": "v03-036-r1",
       "subtopic": "Výpočet pomeru a rozmerov",
       "level": 2,
-      "question": "Chystáš štvorcovú verziu. Pomer je 1 : 1, pixely sú štvorcové a poznáš výšku 960 px. Aká má byť šírka?",
+      "question": "Šablóna 960 × 720 px má štvorcové pixely. Nová verzia má byť štvorcová a výška ostane 720 px. O koľko treba zmenšiť šírku rastra?",
       "answers": [
-        "720 px",
-        "1080 px",
-        "1200 px",
-        "960 px"
+        "O 120 px",
+        "O 180 px",
+        "O 320 px",
+        "O 240 px"
       ],
       "correct": 3,
-      "explanation": "Pri pomere šírka : výška 1 : 1 vypočítame chýbajúci rozmer: 960 × 1 ÷ 1 = 960 px."
+      "explanation": "Pri pomere 1 : 1 potrebuješ šírku 720 px. Rozdiel je 960 − 720 = 240 px."
     },
     {
       "id": "v03-037",
@@ -595,7 +595,7 @@
       "id": "v03-043",
       "subtopic": "Výpočet PAR",
       "level": 1,
-      "question": "Raster má 1920 × 1080 px, DAR je 16 : 9. Aký je PAR celého zadaného rastra? Výsledok zaokrúhli najviac na dve desatinné miesta.",
+      "question": "Raster má 1920 × 1080 px a DAR je 16 : 9. Aký je PAR?",
       "answers": [
         "1,33",
         "0,75",
@@ -606,32 +606,32 @@
       "explanation": "PAR = DAR ÷ SAR = (16 ÷ 9) ÷ (1920 ÷ 1080) = 1,0. Pixel je štvorcový."
     },
     {
-      "id": "v03-044",
+      "id": "v03-044-r1",
       "subtopic": "Výpočet PAR",
       "level": 1,
-      "question": "Raster má 640 × 480 px, DAR je 4 : 3. Aký je PAR celého zadaného rastra? Výsledok zaokrúhli najviac na dve desatinné miesta.",
+      "question": "Klip má raster 640 × 480 px, DAR 4 : 3 a PAR 1. Rovnomerne ho zväčšíš na 1280 × 960 px a PAR v exporte ponecháš. Aký bude DAR?",
       "answers": [
-        "1,33",
-        "0,75",
-        "1,25",
-        "1,0"
+        "8 : 3",
+        "4 : 6",
+        "16 : 9",
+        "4 : 3"
       ],
       "correct": 3,
-      "explanation": "PAR = DAR ÷ SAR = (4 ÷ 3) ÷ (640 ÷ 480) = 1,0. Pixel je štvorcový."
+      "explanation": "Oba rozmery sú dvojnásobné a PAR zostáva 1. Pomer zobrazenia sa nezmení."
     },
     {
-      "id": "v03-045",
+      "id": "v03-045-r1",
       "subtopic": "Výpočet PAR",
       "level": 1,
-      "question": "Raster má 1080 × 1920 px, DAR je 9 : 16. Aký je PAR celého zadaného rastra? Výsledok zaokrúhli najviac na dve desatinné miesta.",
+      "question": "Raster 1080 × 1920 px sa má zobraziť ako 9 : 16. Ktorý údaj potvrdí, že na dosiahnutie cieľového pomeru netreba meniť tvar pixela?",
       "answers": [
-        "1,0",
-        "1,78",
-        "0,56",
-        "0,8"
+        "Uložený raster už má pomer 9 : 16.",
+        "Cieľový obraz má väčšiu výšku než šírku.",
+        "Šírka rastra je 1080 px.",
+        "Výška rastra sa dá vydeliť dvomi."
       ],
       "correct": 0,
-      "explanation": "PAR = DAR ÷ SAR = (9 ÷ 16) ÷ (1080 ÷ 1920) = 1,0. Pixel je štvorcový."
+      "explanation": "Pomer rastra 1080 : 1920 je 9 : 16. Keď sa SAR a DAR rovnajú, PAR je 1."
     },
     {
       "id": "v03-046",
@@ -665,7 +665,7 @@
       "id": "v03-048",
       "subtopic": "Výpočet PAR",
       "level": 2,
-      "question": "Prvý klip. Raster má 1440 × 1080 px, DAR je 16 : 9. Aký je PAR celého zadaného rastra? Výsledok zaokrúhli najviac na dve desatinné miesta.",
+      "question": "Raster má 1440 × 1080 px a celý obraz sa má zobraziť v pomere 16 : 9. Aký PAR potrebuje? Zaokrúhli na dve desatinné miesta.",
       "answers": [
         "1,0",
         "0,75",
@@ -679,7 +679,7 @@
       "id": "v03-049",
       "subtopic": "Výpočet PAR",
       "level": 2,
-      "question": "Školský model výpočtu. Raster má 720 × 576 px, DAR je 4 : 3. Aký je PAR celého zadaného rastra? Výsledok zaokrúhli najviac na dve desatinné miesta.",
+      "question": "V školskom modeli sa celý raster 720 × 576 px zobrazí v pomere 4 : 3. Aký PAR vychádza na dve desatinné miesta?",
       "answers": [
         "1,07",
         "1,09",
@@ -693,7 +693,7 @@
       "id": "v03-050",
       "subtopic": "Výpočet PAR",
       "level": 2,
-      "question": "Školský model širokouhlého obrazu. Raster má 720 × 576 px, DAR je 16 : 9. Aký je PAR celého zadaného rastra? Výsledok zaokrúhli najviac na dve desatinné miesta.",
+      "question": "V školskom modeli sa celý raster 720 × 576 px zobrazí v pomere 16 : 9. Aký PAR vychádza na dve desatinné miesta?",
       "answers": [
         "1,25",
         "1,42",
@@ -707,7 +707,7 @@
       "id": "v03-051",
       "subtopic": "Výpočet PAR",
       "level": 2,
-      "question": "Školský model s celou šírkou 720 px. Raster má 720 × 480 px, DAR je 4 : 3. Aký je PAR celého zadaného rastra? Výsledok zaokrúhli najviac na dve desatinné miesta.",
+      "question": "V školskom modeli sa celý raster 720 × 480 px zobrazí v pomere 4 : 3. Aký PAR vychádza na dve desatinné miesta?",
       "answers": [
         "1,13",
         "1,5",
@@ -718,24 +718,24 @@
       "explanation": "PAR = DAR ÷ SAR = (4 ÷ 3) ÷ (720 ÷ 480) ≈ 0,89. Pixel je užší ako vyšší."
     },
     {
-      "id": "v03-052",
+      "id": "v03-052-r1",
       "subtopic": "Výpočet PAR",
       "level": 2,
-      "question": "Importovaný klip. Raster má 960 × 720 px, DAR je 16 : 9. Aký je PAR celého zadaného rastra? Výsledok zaokrúhli najviac na dve desatinné miesta.",
+      "question": "Klip s rastrom 960 × 720 px sa má zobraziť v pomere 16 : 9. Po importe vyzerajú tváre príliš úzke. Nastavený je PAR 1. Ktoré vysvetlenie sedí?",
       "answers": [
-        "1,0",
-        "0,75",
-        "1,78",
-        "1,33"
+        "Klip potrebuje užšie pixely. PAR 1 ho zobrazuje v pomere 16 : 9.",
+        "PAR 1 je správny. Tvár zúžia pásy pridané po bokoch.",
+        "Klip potrebuje širšie pixely, aby sa zobrazil v pomere 4 : 3.",
+        "Klip potrebuje širšie pixely. PAR 1 ho zobrazuje v pomere 4 : 3."
       ],
       "correct": 3,
-      "explanation": "PAR = DAR ÷ SAR = (16 ÷ 9) ÷ (960 ÷ 720) ≈ 1,33. Pixel je širší ako vyšší."
+      "explanation": "So štvorcovými pixelmi sa raster 960 × 720 px zobrazí ako 4 : 3. Pre DAR 16 : 9 vychádza PAR približne 1,33."
     },
     {
       "id": "v03-053",
       "subtopic": "Výpočet PAR",
       "level": 2,
-      "question": "Výstup má byť štvorcový. Raster má 1024 × 768 px, DAR je 1 : 1. Aký je PAR celého zadaného rastra? Výsledok zaokrúhli najviac na dve desatinné miesta.",
+      "question": "Raster má 1024 × 768 px a celý zobrazený obraz má byť štvorcový. Aký PAR potrebuje?",
       "answers": [
         "0,75",
         "1,33",
@@ -835,9 +835,9 @@
       "level": 1,
       "question": "Čo sa pri oreze stane s časťou obrazu mimo výsledného rámu?",
       "answers": [
-        "Zobrazí sa ako zmenšený obraz v pásoch.",
-        "Presunie sa do stredu rámu.",
-        "Zmení sa na širšie pixely.",
+        "Vo výstupe sa zobrazí v zmenšenej podobe.",
+        "Vo výstupe sa zachová pridaním pásov po bokoch.",
+        "Vo výstupe sa rozloží do menšieho počtu pixelov.",
         "Vo výstupe nebude viditeľná."
       ],
       "correct": 3,
@@ -861,12 +861,12 @@
       "id": "v03-062",
       "subtopic": "Čierne pásy, orez a natiahnutie",
       "level": 1,
-      "question": "Kde budú pásy pri zobrazení celého obrazu 4 : 3 uprostred plochy 16 : 9?",
+      "question": "Kde budú pásy, keď celý obraz 4 : 3 vycentruješ na ploche 16 : 9 a zväčšíš ho rovnomerne na maximum?",
       "answers": [
-        "Vo vnútri každého obrazového riadka",
-        "Po bokoch",
         "Hore a dole",
-        "Na všetkých štyroch stranách aj po prispôsobení výške"
+        "Po bokoch",
+        "Rovnako na všetkých štyroch stranách",
+        "Pásy nevzniknú"
       ],
       "correct": 1,
       "explanation": "Pri rovnakej výške je obraz 4 : 3 užší. Voľný priestor ostáva vľavo a vpravo."
@@ -919,10 +919,10 @@
       "level": 2,
       "question": "Vertikálny klip 9 : 16 má byť celý viditeľný v horizontálnom ráme 16 : 9. Ktoré nastavenie zodpovedá požiadavke?",
       "answers": [
-        "Prispôsobiť šírke a pridať pásy hore a dole.",
-        "Rovnomerne zmenšiť na výšku rámu a nechať voľné boky.",
-        "Prispôsobiť šírke a orezať horný aj dolný okraj.",
-        "Roztiahnuť šírku bez zmeny výšky."
+        "Prispôsobiť záber šírke rámu a nechať voľný vrch aj spodok.",
+        "Prispôsobiť záber výške rámu a nechať voľné boky.",
+        "Prispôsobiť záber šírke rámu a orezať horný aj dolný okraj.",
+        "Roztiahnuť záber iba po šírke tak, aby dosiahol na oba okraje."
       ],
       "correct": 1,
       "explanation": "Pri zachovaní proporcií sa celý vertikálny klip zmestí podľa výšky. Voľná zostáva šírka."
@@ -945,11 +945,11 @@
       "id": "v03-068",
       "subtopic": "Čierne pásy, orez a natiahnutie",
       "level": 2,
-      "question": "Kam sa typicky posunie výrez pri prevode širokého záberu na vertikálny formát, ak je dôležitý človek vpravo?",
+      "question": "Zo širokého záberu robíš vertikálny výrez. Postava napravo je mimo vycentrovaného výrezu. Kam výrez posunieš?",
       "answers": [
-        "Doľava, aby sa zväčšila šírka postavy.",
-        "Hore, aby sa zmenil pomer strán zdroja.",
-        "Výrez sa neposúva, lebo zmena pomeru ho vždy vycentruje na postavu.",
+        "Doľava, aby výrez sledoval pravý okraj zdroja.",
+        "Nahor, aby sa do záberu vošla celá šírka zdroja.",
+        "Výrez ponechať v strede a zúžiť ho ešte viac.",
         "Doprava, aby postava zostala v užšom ráme."
       ],
       "correct": 3,
@@ -959,12 +959,12 @@
       "id": "v03-069",
       "subtopic": "Čierne pásy, orez a natiahnutie",
       "level": 3,
-      "question": "Záber 1920 × 1080 vložíš pri štvorcových pixeloch do rámu 1080 × 1080. Zachováš celý záber aj proporcie a využiješ celú šírku. Kde ostane viac voľnej plochy?",
+      "question": "Záber 1920 × 1080 px so štvorcovými pixelmi zmenšíš na šírku 1080 px a vycentruješ v ráme 1080 × 1080 px. Kde ostane voľná plocha a akú výšku bude mať zmenšený záber?",
       "answers": [
-        "Hore a dole, lebo zmenšený záber bude vysoký približne 608 px.",
-        "Po bokoch, lebo zmenšený záber bude široký približne 608 px.",
-        "Hore aj po bokoch rovnako, lebo rám je štvorcový.",
-        "Voľná plocha nevznikne, lebo oba formáty majú rozmer 1080 px."
+        "Hore a dole, záber bude vysoký približne 608 px.",
+        "Po bokoch, záber bude vysoký približne 608 px.",
+        "Hore a dole, záber bude vysoký približne 472 px.",
+        "Voľná plocha nevznikne, záber bude vysoký 1080 px."
       ],
       "correct": 0,
       "explanation": "Pri šírke 1080 je výška 1080 × 9 ÷ 16 = 607,5 px. Zvyšok rámu ostáva nad a pod obrazom."
@@ -1012,18 +1012,18 @@
       "explanation": "Keď pozadie vyplní voľnú plochu, záber môže zostať celý vo svojich proporciách."
     },
     {
-      "id": "v03-073",
+      "id": "v03-073-r1",
       "subtopic": "Čierne pásy, orez a natiahnutie",
       "level": 3,
-      "question": "Záber má ľudí pri oboch bočných okrajoch. Klient chce z formátu 16 : 9 urobiť 9 : 16. Ktorú požiadavku treba uvoľniť, ak majú ostať obaja viditeľní bez deformácie a bez iného zostrihu?",
+      "question": "Dvaja ľudia stoja pri opačných okrajoch záberu 16 : 9. Klient chce rám 9 : 16 vyplnený iba týmto záberom. Obaja musia ostať viditeľní bez deformácie, bez pohybu výrezu a bez nového zostrihu. Čo musí klient povoliť?",
       "answers": [
-        "Požiadavku vyplniť celý vertikálny rám samotným záberom.",
-        "Požiadavku zachovať oboch ľudí v obraze.",
-        "Požiadavku zachovať pôvodný pomer pixelu pri výpočte.",
-        "Požiadavku vycentrovať horizontálnu os kamery."
+        "Voľnú plochu okolo záberu v novom ráme.",
+        "Zmenšenie záberu na šírku pri súčasnom vyplnení celého rámu iba záberom.",
+        "Orez oboch bočných okrajov až po vyplnenie rámu.",
+        "Natiahnutie záberu vo zvislom smere pri nezmenenej šírke."
       ],
       "correct": 0,
-      "explanation": "Užší výrez by odstránil bočné časti. Celý záber sa dá zachovať v širšej časti rámu s voľným priestorom."
+      "explanation": "Rovnomerne zmenšený záber zachová oboch ľudí. Medzi jeho aktívnym obrazom a okrajmi vertikálneho rámu ostane voľná plocha."
     },
     {
       "id": "v03-074",
@@ -1040,18 +1040,18 @@
       "explanation": "Vypálené pásy sú súčasťou rastra. Najprv treba určiť hranice užitočného obrazu."
     },
     {
-      "id": "v03-075",
+      "id": "v03-075-r1",
       "subtopic": "Zadania od klienta a mobilné formáty",
       "level": 1,
-      "question": "Klient chce štvorcové video so štvorcovými pixelmi a so šírkou 1080 px. Ktorý export spĺňa zadanie?",
+      "question": "Dostaneš štvorcovú šablónu 1080 × 1080 px. Klient potrebuje video 4 : 5 pri rovnakej šírke a štvorcových pixeloch. Čo zmeníš v nastavení rámu?",
       "answers": [
-        "1080 × 1920 px",
-        "1920 × 1080 px",
-        "1080 × 1080 px",
-        "1080 × 1350 px"
+        "Výšku zmenším o 216 px.",
+        "Výšku zväčším o 840 px.",
+        "Výšku zväčším o 270 px.",
+        "Výšku ponechám a zväčším šírku o 270 px."
       ],
       "correct": 2,
-      "explanation": "Pri pomere 1 : 1 musí byť výška rovnaká ako šírka."
+      "explanation": "Potrebná výška je 1080 × 5 ÷ 4 = 1350 px. Oproti 1080 px je vyššia o 270 px."
     },
     {
       "id": "v03-076",
@@ -1068,18 +1068,18 @@
       "explanation": "Pri správnom rozmere je 1080 ÷ 1920 = 9/16."
     },
     {
-      "id": "v03-077",
+      "id": "v03-077-r1",
       "subtopic": "Zadania od klienta a mobilné formáty",
       "level": 1,
-      "question": "Klient chce pri šírke 1080 px portrétnu verziu 4 : 5 so štvorcovými pixelmi. Ktorý raster vyberieš?",
+      "question": "Vertikálny export 1080 × 1920 px treba prispôsobiť na 4 : 5. Zachováš šírku 1080 px aj štvorcové pixely a pracuješ iba orezom na stred. Koľko riadkov odstrániš na každom z dvoch okrajov?",
       "answers": [
-        "1080 × 1350 px",
-        "1350 × 1080 px",
-        "1080 × 1920 px",
-        "1080 × 1440 px"
+        "285 hore a 285 dole",
+        "570 hore a 570 dole",
+        "270 hore a 270 dole",
+        "285 vľavo a 285 vpravo"
       ],
       "correct": 0,
-      "explanation": "Výška je 1080 × 5 ÷ 4 = 1350 px."
+      "explanation": "Pri šírke 1080 px vychádza výška pre 4 : 5 na 1350 px. Rozdiel 570 px rozdelíš na dva orezy po 285 px."
     },
     {
       "id": "v03-078",
@@ -1264,18 +1264,18 @@
       "explanation": "Výšky sú 1350 px a 1920 px. Rozdiel je 1920 − 1350 = 570 px."
     },
     {
-      "id": "v03-091",
+      "id": "v03-091-r1",
       "subtopic": "Zadania od klienta a mobilné formáty",
       "level": 3,
-      "question": "Klient zadal plochu 6 × 1 m, štvorcové pixely a výšku aspoň 720 px. Rozhoduješ medzi návrhmi 4320 × 720 a 6480 × 1080 px. Čo platí?",
+      "question": "Technik potrebuje menšiu verziu rastra 6480 × 1080 px. Má zachovať pomer 6 : 1, štvorcové pixely a znížiť výšku presne o tretinu. Ako sa zmení šírka?",
       "answers": [
-        "Len druhý má dostatočnú výšku.",
-        "Oba sú rovnako veľké, lebo majú rovnaký pomer.",
-        "Oba spĺňajú zadanie a prvý je menší.",
-        "Len prvý má pomer 6 : 1."
+        "Zmenší sa o 360 px.",
+        "Zmenší sa o 1080 px.",
+        "Zmenší sa o 2160 px.",
+        "Zmenší sa o 4320 px."
       ],
       "correct": 2,
-      "explanation": "4320 ÷ 720 aj 6480 ÷ 1080 = 6. Výška 720 spĺňa minimum, preto sú oba návrhy platné."
+      "explanation": "Pri rovnomernom zmenšení o tretinu sa aj šírka zmenší o tretinu. 6480 ÷ 3 = 2160 px."
     },
     {
       "id": "v03-092",
@@ -1323,15 +1323,15 @@
       "id": "v03-095",
       "subtopic": "História ako vysvetlenie",
       "level": 1,
-      "question": "Čo zabrala optická zvuková stopa vedľa obrazu na filmovom páse?",
+      "question": "Ako zavedenie optickej zvukovej stopy vedľa obrazu ovplyvnilo obrazové okienko na páse rovnakej šírky?",
       "answers": [
-        "Časť zvukového kmitočtu",
-        "Priestor medzi objektívom a plátnom",
-        "Časť dostupnej šírky pásu",
-        "Časť trvania každej snímky"
+        "Obraz získal viac šírky.",
+        "Stopa zmenšila iba výšku obrazového okienka.",
+        "Na obraz ostalo menej šírky.",
+        "Pre obraz pribudol priestor mimo filmového pásu."
       ],
       "correct": 2,
-      "explanation": "Zvuková stopa zabrala priestor vedľa obrazového okienka, preto sa pracovalo s jeho šírkou."
+      "explanation": "Zvuková stopa zaberá miesto vedľa obrazu. Pri rovnako širokom páse tak zostane menej miesta na šírku obrazového okienka."
     },
     {
       "id": "v03-096",
@@ -1339,9 +1339,9 @@
       "level": 1,
       "question": "Prečo kiná rozvíjali širokouhlé formáty v čase rozmachu televízie?",
       "answers": [
-        "Aby znížili obraz na veľkosť televízora.",
-        "Aby každý film mohol mať rovnaký pomer ako domáci prijímač.",
-        "Aby zmenili optický zvuk na prekladané snímanie.",
+        "Aby sa kinofilm premietal na plátno s rovnakým pomerom ako dobová televízia.",
+        "Aby každý film potreboval rovnaký priestor na obraze aj zvukovej stope.",
+        "Aby široký film vyplnil dobovú televíznu obrazovku bez úprav.",
         "Aby ponúkli divákovi odlišný zážitok zo širokého obrazu."
       ],
       "correct": 3,
@@ -1367,10 +1367,10 @@
       "level": 1,
       "question": "Ako klasická Cinerama vytvorila široký obraz?",
       "answers": [
-        "Zmenila pomer pixelov jedného televízneho signálu.",
-        "Spojila tri premietané časti obrazu na jednom plátne.",
-        "Tri projektory premietali tú istú snímku do toho istého miesta.",
-        "Orezala z obrazu iba horný a dolný okraj."
+        "Tri projektory prekryli tú istú snímku, aby vytvorili širší záber.",
+        "Tri projektory spájali tri rôzne časti jedného záberu na plátne.",
+        "Jediný projektor opticky roztiahol snímku z jedného pásu.",
+        "Jediný projektor orezal horný a dolný okraj záberu."
       ],
       "correct": 1,
       "explanation": "Tri samostatné časti záberu sa pri projekcii spojili do širokého obrazu."

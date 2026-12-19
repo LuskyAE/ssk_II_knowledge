@@ -1,7 +1,7 @@
 {
   "id": "02",
   "title": "Frame rate a metódy snímania",
-  "version": "1.0",
+  "version": "1.1",
   "questions": [
     {
       "id": "v02-001",
@@ -10,9 +10,9 @@
       "question": "Čo udáva snímková frekvencia?",
       "answers": [
         "Počet snímok za sekundu",
-        "Počet pixelov v snímke",
-        "Dĺžku jednej sekundy záznamu",
-        "Šírku obrazového poľa"
+        "Počet snímok v celom klipe",
+        "Čas expozície jednej snímky",
+        "Počet obrazových riadkov v snímke"
       ],
       "correct": 0,
       "explanation": "Snímková frekvencia počíta snímky v jednotke času. Údaj o pixeloch opisuje rozlíšenie."
@@ -192,9 +192,9 @@
       "question": "Načo sa pri posune filmového pásu na chvíľu preruší svetlo?",
       "answers": [
         "Aby na plátne nebolo vidieť posúvanie pásu.",
-        "Aby sa zvýšil počet zachytených snímok.",
-        "Aby sa zmenil pomer strán obrazu.",
-        "Aby sa film premietal pomalšie."
+        "Aby sa správne načasovala samostatná zvuková stopa.",
+        "Aby sa pohyb zaznamenaný kamerou prehrával pomalšie.",
+        "Aby každá snímka svietila po celý čas svojho zobrazenia."
       ],
       "correct": 0,
       "explanation": "Ak je pás osvetlený počas posunu, na plátne vidno aj posúvajúci sa obraz."
@@ -228,18 +228,18 @@
       "explanation": "Film sa posúva tempom 16 snímok za sekundu. Každá sa osvetlí trikrát."
     },
     {
-      "id": "v02-017",
+      "id": "v02-017-r1",
       "subtopic": "Nemý film a projekcia",
       "level": 1,
-      "question": "Ktorý pojem označuje krátke opakované zosvetlenie plátna pri projekcii?",
+      "question": "Premietaný obraz má správnu rýchlosť, ale plátno viditeľne bliká. Čo môže uzávierka zmeniť bez zmeny rýchlosti filmu?",
       "answers": [
-        "Svetelný záblesk",
-        "Frekvencia záznamu",
-        "Prekladané pole",
-        "Expozícia kamery"
+        "Počet osvetlení tej istej snímky.",
+        "Počet rôznych snímok na páse.",
+        "Čas expozície pri nakrúcaní.",
+        "Tempo posuvu pásu medzi snímkami."
       ],
       "correct": 0,
-      "explanation": "Záblesk je udalosť pri premietaní. Jedna filmová snímka sa môže osvetliť viackrát."
+      "explanation": "Ak projektor jednu snímku osvetlí viackrát, počet zábleskov môže stúpnuť pri rovnakom počte snímok za sekundu."
     },
     {
       "id": "v02-018",
@@ -270,32 +270,32 @@
       "explanation": "Počet zábleskov je počet snímok krát počet osvetlení jednej snímky. 16 × 3 = 48."
     },
     {
-      "id": "v02-020",
+      "id": "v02-020-r1",
       "subtopic": "Nemý film a projekcia",
       "level": 2,
-      "question": "Ako ovplyvní trojnásobné osvetlenie každej snímky počet rôznych snímok pri projekcii 16 fps?",
+      "question": "Projektor premieta stále 16 snímok za sekundu. Každú namiesto raz osvetlí trikrát. Ktorá zmena pomáha obmedziť blikanie?",
       "answers": [
-        "Zostane 16 za sekundu.",
-        "Stúpne na 32 za sekundu.",
-        "Stúpne na 48 za sekundu.",
-        "Klesne približne na 5 za sekundu."
+        "Kratší časový odstup medzi zábleskami.",
+        "Kratší odstup medzi rôznymi snímkami na páse.",
+        "Pomalšie premietanie jednotlivých záberov.",
+        "Pridanie dvoch nových fáz pohybu ku každej snímke."
       ],
       "correct": 0,
-      "explanation": "Uzávierka ukáže tú istú snímku viackrát. Tempo posuvu filmových snímok zostane rovnaké."
+      "explanation": "Opakovaným osvetlením vzniká viac zábleskov za sekundu. Obsah a tempo filmových snímok ostáva rovnaké."
     },
     {
-      "id": "v02-021",
+      "id": "v02-021-r1",
       "subtopic": "Nemý film a projekcia",
       "level": 2,
-      "question": "Čo by divák skôr uvidel, keby sa pás posúval počas osvetlenia?",
+      "question": "Snímkou sa pri posuve pásu pohne aj obraz na plátne. Ktorá chyba projektora to vysvetľuje?",
       "answers": [
-        "Rozmazaný posun obrazu",
-        "Viac detailov pohybu zaznamenaných kamerou",
-        "Menej snímok zapísaných na páse",
-        "Rozdelenie obrazu na televízne polia"
+        "Uzávierka prepustí svetlo počas presunu pásu.",
+        "Uzávierka preruší svetlo počas presunu pásu.",
+        "Projektor osvetlí nehybnú snímku viackrát.",
+        "Projektor premieta pás správnym tempom."
       ],
       "correct": 0,
-      "explanation": "Projektor by počas presunu osvetľoval pohybujúci sa pás. Na plátno by sa premietol aj posun."
+      "explanation": "Svetlo má pri presune pásu zakryť uzávierka. Inak premietne aj pohyb pásu cez obrazové okienko."
     },
     {
       "id": "v02-022",
@@ -326,18 +326,18 @@
       "explanation": "Viac zábleskov možno získať premietnutím tej istej snímky, takže netreba pridať ďalší filmový materiál."
     },
     {
-      "id": "v02-024",
+      "id": "v02-024-r1",
       "subtopic": "Nemý film a projekcia",
       "level": 2,
-      "question": "Čo ovplyvní vnímanie blikania pri dvoch projekciách s rovnakým počtom zábleskov?",
+      "question": "Pri dvoch ukážkach pri 16 fps je pohyb rovnako rýchly. V druhej plátno menej bliká. Ktorá zmena projektora je s tým v súlade?",
       "answers": [
-        "Aj jas a podmienky sledovania",
-        "Len počet metrov filmového pásu",
-        "Len počet rôznych záberov vo filme",
-        "Len názov použitej uzávierky"
+        "Viac osvetlení každej snímky.",
+        "Menej osvetlení každej snímky.",
+        "Rýchlejší posuv pásu pri rovnakom počte osvetlení.",
+        "Pomalší posuv pásu pri rovnakom počte osvetlení."
       ],
       "correct": 0,
-      "explanation": "Záblesky sú iba jeden z faktorov. Pri inom jase a podmienkach môžu byť viac alebo menej nápadné."
+      "explanation": "Pri rovnakej rýchlosti posuvu pásu môže vyššia frekvencia zábleskov znížiť viditeľnosť blikania."
     },
     {
       "id": "v02-025",
@@ -416,9 +416,9 @@
       "question": "Čo pomohla zabezpečiť stabilná rýchlosť pri zvukovom filme?",
       "answers": [
         "Časový súlad obrazu a zvuku",
-        "Rovnaké rozlíšenie každého záberu",
-        "Automatickú zmenu čiernobieleho obrazu na farebný",
-        "Rozdelenie obrazu na dve polia"
+        "Oddelenie zvukovej stopy od obrazu",
+        "Presný formát každej obrazovej snímky",
+        "Viac zábleskov pri rovnakom počte snímok"
       ],
       "correct": 0,
       "explanation": "Rovnomerné časovanie pomáha tomu, aby zvuk ostával zosúladený s obrazom."
@@ -444,9 +444,9 @@
       "question": "Ktorá možnosť popisuje ďalší historický spôsob záznamu synchronizovaného zvuku?",
       "answers": [
         "Samostatná platňa prehrávaná v súlade s projektorom",
-        "Dodatočné osvetlenie tej istej snímky",
-        "Premietanie dvoch odlišných obrazových polí",
-        "Zvýšenie frekvencie osvetlenia plátna"
+        "Druhá platňa prehrávaná len počas prestávok",
+        "Samostatná platňa spustená až po premietnutí záberu",
+        "Samostatná platňa prehrávaná premenlivou rýchlosťou podľa jasu obrazu"
       ],
       "correct": 0,
       "explanation": "Niektoré rané systémy synchronizovali projektor s prehrávačom samostatnej platne."
@@ -480,32 +480,32 @@
       "explanation": "12 ÷ 24 = 1/2 sekundy."
     },
     {
-      "id": "v02-035",
+      "id": "v02-035-r1",
       "subtopic": "Príchod zvuku",
       "level": 2,
-      "question": "Koľko snímok tvorí tretinu sekundy pri 24 fps?",
+      "question": "V sekvencii 24 fps potrebuješ začať pohyb presne o tretinu sekundy po začiatku klipu. O koľko snímok posunieš začiatok pohybu?",
       "answers": [
-        "8",
-        "6",
-        "12",
-        "18"
+        "O 8 snímok",
+        "O 6 snímok",
+        "O 12 snímok",
+        "O 16 snímok"
       ],
       "correct": 0,
-      "explanation": "24 ÷ 3 = 8 snímok."
+      "explanation": "Tretina z 24 snímok je 8 snímok."
     },
     {
-      "id": "v02-036",
+      "id": "v02-036-r1",
       "subtopic": "Príchod zvuku",
       "level": 2,
-      "question": "Koľko snímok treba na štvrtinu sekundy v sekvencii s 24 fps?",
+      "question": "Zvuková značka má v sekvencii 24 fps zaznieť štvrtinu sekundy pred strihom. Kde ju umiestniš?",
       "answers": [
-        "6",
-        "8",
-        "12",
-        "4"
+        "6 snímok pred strih",
+        "6 snímok za strih",
+        "8 snímok pred strih",
+        "4 snímky pred strih"
       ],
       "correct": 0,
-      "explanation": "24 ÷ 4 = 6 snímok."
+      "explanation": "Štvrtina sekundy pri 24 fps je 6 snímok. Značka má byť pred strihom."
     },
     {
       "id": "v02-037",
@@ -541,10 +541,10 @@
       "level": 2,
       "question": "Prečo môže obraz pri nerovnomernom prehrávaní strácať súlad so zvukom na samostatnej platni?",
       "answers": [
-        "Obraz a zvuk prestanú postupovať rovnakým časovým tempom.",
-        "Zvuková platňa začne vytvárať viac zábleskov.",
-        "Zmení sa šírka filmového pásu.",
-        "Obraz sa rozdelí na párne a nepárne riadky."
+        "Obraz a zvuk začnú postupovať rôznym tempom.",
+        "Obraz a zvuk sa rozídu iba vtedy, keď sa jeden z nich spustí neskôr.",
+        "Rovnaká dĺžka záznamov zaručuje súlad počas celého prehrávania.",
+        "Väčší počet zábleskov nahradí chýbajúce snímky na páse."
       ],
       "correct": 0,
       "explanation": "Obe zložky musia postupovať spolu. Pri odlišnom tempe narastá ich časový posun."
@@ -584,9 +584,9 @@
       "question": "Pri projekcii zvukového filmu je nameraných 48 zábleskov za sekundu. Čo ešte treba vedieť, aby sa z toho dala určiť snímková frekvencia?",
       "answers": [
         "Koľkokrát sa osvetlí každá snímka",
-        "Kde na páse je zapísaná optická stopa",
-        "Aká je šírka obrazového okienka",
-        "Koľko zvukových kanálov má stopa"
+        "Ako dlho trvá jeden svetelný záblesk",
+        "Koľko zvukových kanálov sa prehráva",
+        "Aký dlhý je premietaný klip v sekundách"
       ],
       "correct": 0,
       "explanation": "Pri rovnomernom opakovaní určíme fps tak, že počet zábleskov vydelíme počtom osvetlení na snímku."
@@ -613,8 +613,8 @@
       "answers": [
         "Prekladané snímanie",
         "Progresívne snímanie",
-        "Ilúziu pohybu",
-        "Optickú zvukovú stopu"
+        "Obnovenie celého obrazu dvoma zábleskami",
+        "Prehrávanie dvojnásobnou rýchlosťou"
       ],
       "correct": 0,
       "explanation": "Písmeno i označuje interlaced, teda prekladané snímanie."
@@ -681,10 +681,10 @@
       "level": 1,
       "question": "Kde má dnes význam rozpoznať prekladaný materiál?",
       "answers": [
-        "Pri práci so starším videom, napríklad z DVD",
-        "Pri počítaní megapixelov fotografie",
-        "Pri výbere písma titulkov",
-        "Pri meraní hlasitosti filmu"
+        "Pri načítaní staršieho materiálu z DVD",
+        "Pri kontrole modernej 25p nahrávky z mobilu",
+        "Pri vytvorení statického loga na začiatok videa",
+        "Pri zmene Full HD rozlíšenia progresívnej sekvencie"
       ],
       "correct": 0,
       "explanation": "Prekladaný obraz sa stále môže objaviť v staršom videozázname vrátane DVD materiálu."
@@ -693,15 +693,15 @@
       "id": "v02-050",
       "subtopic": "Televízia a elektronické fps",
       "level": 1,
-      "question": "Čo ti pri staršom klipe hovorí informácia o poliach v strihovom programe?",
+      "question": "Čo pri staršom prekladanom klipe označuje nastavenie poradia polí v strihovom programe?",
       "answers": [
-        "Ako je obraz rozdelený pri prekladaní",
-        "Aký formát má zvuková stopa",
-        "Ako dlho trvá celý klip",
-        "Aký jas má monitor"
+        "Ktoré pole sa má spracovať ako prvé.",
+        "Ktorá celá snímka sa má prehrať ako prvá.",
+        "Ktorý obrazový riadok sa má orezať.",
+        "Koľko celých snímok je v klipe za sekundu."
       ],
       "correct": 0,
-      "explanation": "Údaj o poliach pomáha rozpoznať spôsob skladania prekladaného obrazu."
+      "explanation": "Poradie polí určuje, ktoré z dvojice polí sa pri spracovaní prekladaného obrazu berie ako prvé."
     },
     {
       "id": "v02-051",
@@ -749,7 +749,7 @@
       "id": "v02-054",
       "subtopic": "Televízia a elektronické fps",
       "level": 2,
-      "question": "V teoretickom modeli sa prenesie 200 striedavých polí kompletných prekladaných snímok. Koľko snímok spolu tvoria?",
+      "question": "Úsek obsahuje 200 polí. Každé dve po sebe idúce polia tvoria jednu úplnú prekladanú snímku. Koľko snímok tvorí celý úsek?",
       "answers": [
         "100",
         "200",
@@ -765,10 +765,10 @@
       "level": 2,
       "question": "Aký bol dôvod na využitie prekladania v klasickej televízii?",
       "answers": [
-        "Zvýšiť frekvenciu obnovovania obrazu pri obmedzenej šírke pásma.",
-        "Zvýšiť počet pixelov v každom riadku bez zmeny signálu.",
-        "Prenášať farbu bez akýchkoľvek údajov o jase.",
-        "Nahradiť zvukovú stopu druhým obrazovým poľom."
+        "Častejšie obnovovať časti obrazu bez prenosu celej snímky pri každom kroku.",
+        "Prenášať celé snímky dvakrát častejšie pri rovnakom počte prenesených riadkov.",
+        "Zvýšiť rozlíšenie každého poľa pri rovnakom počte riadkov.",
+        "Obmedziť obnovovanie obrazu na jeden časový krok za snímku."
       ],
       "correct": 0,
       "explanation": "Prekladanie umožnilo častejšie vysielať časti obrazu bez prenosu celej snímky pri každom obnovení."
@@ -822,26 +822,26 @@
       "question": "Prečo môžu byť pri bežnom prekladanom zázname časti siluety pohybujúceho sa objektu vo dvoch poliach posunuté?",
       "answers": [
         "Polia zachytávajú objekt v rôznych časových okamihoch.",
-        "Každé pole má odlišný pomer strán.",
-        "Uzávierka projektora premieta vždy dva rôzne filmy.",
-        "Jedno pole prenáša obraz a druhé iba zvuk."
+        "Polia zachytávajú ten istý okamih v dvoch rôznych pomeroch strán.",
+        "Po každom poli sa na signáli mení šírka snímky.",
+        "Obe polia obsahujú tie isté riadky a prehrávač ich opakuje."
       ],
       "correct": 0,
       "explanation": "Objekt sa medzi zachytením prvého a druhého poľa môže posunúť. Polia obsahujú striedavé riadky z dvoch okamihov."
     },
     {
-      "id": "v02-060",
+      "id": "v02-060-r1",
       "subtopic": "Televízia a elektronické fps",
       "level": 2,
-      "question": "Pri kontrole starého klipu vidíš údaj 50i. Ktorý záver môžeš z označenia vyvodiť?",
+      "question": "Premiere Pro uvádza pri staršom klipe 25 snímok za sekundu a zároveň prekladané snímanie. Prečo sa tieto údaje nevylučujú?",
       "answers": [
-        "Je to údaj o časovaní polí v prekladanom obraze.",
-        "Klip má presne 50 celých progresívnych snímok za sekundu.",
-        "Klip je určite čiernobiely.",
-        "Klip musí mať rozlíšenie 50 obrazových riadkov."
+        "25 prekladaných snímok môže tvoriť 50 polí za sekundu.",
+        "Pri prekladaní sa vždy prenáša 25 polí za sekundu.",
+        "Údaj 25 snímok automaticky mení klip na 25p.",
+        "Na jednu prekladanú snímku pripadá jedno pole."
       ],
       "correct": 0,
-      "explanation": "Znak i určuje prekladanie a 50 označuje frekvenciu polí v používanej konvencii. Označenie nehovorí o farbe ani počte riadkov."
+      "explanation": "Dve polia tvoria jednu prekladanú snímku. 25 prekladaných snímok preto môže znamenať 50 polí za sekundu."
     },
     {
       "id": "v02-061",
@@ -872,32 +872,32 @@
       "explanation": "Pole obsahuje približne polovicu riadkov. Pri rovnakej frekvencii krokov úplné snímky prenesú viac riadkov."
     },
     {
-      "id": "v02-063",
+      "id": "v02-063-r1",
       "subtopic": "Televízia a elektronické fps",
       "level": 3,
-      "question": "Pri 50i počítaš všetky polia počas 6 sekúnd a pri 25p všetky celé snímky počas rovnakého času. O koľko viac je polí než celých progresívnych snímok?",
+      "question": "Klip 50i a klip 25p trvajú po 6 sekúnd. V prvom spočítaš dvojice polí a v druhom celé snímky. Aké počty dostaneš?",
       "answers": [
-        "O 150",
-        "O 75",
-        "O 25",
-        "O 300"
+        "150 dvojíc polí a 150 celých snímok.",
+        "300 dvojíc polí a 150 celých snímok.",
+        "150 dvojíc polí a 300 celých snímok.",
+        "75 dvojíc polí a 150 celých snímok."
       ],
       "correct": 0,
-      "explanation": "50i dá 6 × 50 = 300 polí. Pri 25p je to 6 × 25 = 150 snímok. Rozdiel je 150."
+      "explanation": "50i dá 300 polí, teda 150 dvojíc. Klip 25p má za 6 sekúnd 150 celých snímok."
     },
     {
-      "id": "v02-064",
+      "id": "v02-064-r1",
       "subtopic": "Televízia a elektronické fps",
       "level": 3,
-      "question": "Pri obnove archívneho klipu si žiak všimne 50i a povie, že má rovnaké obrazové časovanie ako 50p. Ako mu vysvetlíš rozdiel?",
+      "question": "Pri porovnaní 50i a 50p rovnakej veľkosti chceš mať pre každý z 50 časových okamihov za sekundu celý obraz. Ktorý záznam už tieto celé snímky obsahuje?",
       "answers": [
-        "Pri 50i je 50 časových krokov polí a pri 50p 50 krokov celých snímok.",
-        "Pri 50i je 50 celých snímok a pri 50p 50 polí.",
-        "Pri oboch ide o 50 celých progresívnych snímok.",
-        "Pri 50i sa obraz obnovuje iba pri zmene farby."
+        "Iba 50p",
+        "Iba 50i",
+        "Oba záznamy",
+        "Ani jeden záznam"
       ],
       "correct": 0,
-      "explanation": "Rovnaké číslo sa vzťahuje na odlišnú jednotku. Pole má iba jednu skupinu riadkov, progresívna snímka má celý obraz."
+      "explanation": "Pri 50p pripadá na každý okamih celá snímka. Pri 50i pripadá na každý okamih pole so striedavými riadkami."
     },
     {
       "id": "v02-065",
@@ -976,9 +976,9 @@
       "question": "Čo spracuje farebný prijímač navyše oproti čiernobielemu pri zobrazení toho istého kompatibilného signálu?",
       "answers": [
         "Farebnú informáciu",
-        "Celý druhý obrazový signál bez jasu",
-        "Dodatočných päť snímok za sekundu",
-        "Pôvodný filmový pás"
+        "Výhradne jasovú informáciu",
+        "Iba údaj o počte snímok",
+        "Samostatnú kópiu obrazu s rovnakou jasovou informáciou"
       ],
       "correct": 0,
       "explanation": "Farebný prijímač využije jasovú aj farebnú informáciu."
@@ -1005,25 +1005,25 @@
       "answers": [
         "Mierne klesla.",
         "Mierne stúpla.",
-        "Približne sa zdvojnásobila.",
-        "Klesla na polovicu."
+        "Zostala presne rovnaká.",
+        "Klesla na 25 fps."
       ],
       "correct": 0,
       "explanation": "Zmena z 30 na približne 29,97 fps je malé zníženie pôvodnej hodnoty."
     },
     {
-      "id": "v02-073",
+      "id": "v02-073-r1",
       "subtopic": "Farba",
       "level": 1,
-      "question": "O koľko približne klesla snímková frekvencia pri zavedení farebného NTSC?",
+      "question": "Pri prechode z pôvodného čiernobieleho na farebný NTSC klesla snímková frekvencia. Ktoré tvrdenie o poliach platí?",
       "answers": [
-        "O 0,1 %",
-        "O 1 %",
-        "O 10 %",
-        "O 0,01 %"
+        "Aj frekvencia polí mierne klesla.",
+        "Frekvencia polí ostala presne 60 polí/s.",
+        "Frekvencia polí mierne stúpla.",
+        "Farebný NTSC už polia nepoužíval."
       ],
       "correct": 0,
-      "explanation": "Pokles o približne 0,03 fps z 30 fps je približne jedna tisícina pôvodnej hodnoty."
+      "explanation": "Farebný NTSC ostal prekladaný. Frekvencia sa znížila z 30 na približne 29,97 snímky/s aj zo 60 na približne 59,94 poľa/s."
     },
     {
       "id": "v02-074",
@@ -1059,10 +1059,10 @@
       "level": 2,
       "question": "Pri preberanom NTSC sa po zavedení farby menilo časovanie. Aký bol cieľ tejto úpravy?",
       "answers": [
-        "Obmedziť viditeľné rušenie pri spoločnom prenose obrazu, farby a zvuku.",
-        "Vyrobiť dva nové obrazové riadky v každom poli.",
-        "Zdvojnásobiť rýchlosť premietania farebných filmov.",
-        "Nahradiť jasovú zložku farebnou."
+        "Obmedziť rušenie pri spoločnom prenose jasu, farby a zvuku.",
+        "Zmeniť pomer strán obrazu pri pridaní farby.",
+        "Zvýšiť snímkovú frekvenciu farebného obrazu na 50 fps.",
+        "Vysielať farebnú zložku namiesto jasovej."
       ],
       "correct": 0,
       "explanation": "Úprava časovania pomohla vhodne nastaviť vzťahy nosných a znížiť viditeľné rušenie v obraze."
@@ -1185,10 +1185,10 @@
       "level": 1,
       "question": "V ktorom príklade sa často využíva vysoká snímková frekvencia na zachytenie rýchleho pohybu?",
       "answers": [
-        "Športový prenos",
-        "Skenovanie statickej fotografie",
-        "Zápis poznámok do zošita",
-        "Prepis zvukovej stopy do textu"
+        "Športový prenos s rýchlo letiacou loptou",
+        "Statický záber produktu pre katalóg",
+        "Záber moderátora bez výrazného pohybu",
+        "Animovaná grafika s obrazom, ktorý sa mení iba raz za sekundu"
       ],
       "correct": 0,
       "explanation": "Pri športe sa obraz rýchlo mení a vyššie fps umožní zaznamenať viac okamihov pohybu."
@@ -1278,18 +1278,18 @@
       "explanation": "Pri kratšej expozícii prejde objekt v rámci jednej snímky menšiu vzdialenosť."
     },
     {
-      "id": "v02-092",
+      "id": "v02-092-r1",
       "subtopic": "Vysoký frame rate",
       "level": 2,
-      "question": "Oba klipy trvajú sekundu. A je 24 fps, B je 48 fps. Koľko rôznych snímok navyše sa môže zaznamenať v B?",
+      "question": "Záznam pri 48 fps prehráš pri 24 fps tak, že použiješ každú zdrojovú snímku práve raz. Ako dlho sa prehrá jedna sekunda pôvodnej akcie?",
       "answers": [
-        "24",
-        "48",
-        "12",
-        "72"
+        "2 sekundy",
+        "1 sekundu",
+        "Pol sekundy",
+        "4 sekundy"
       ],
       "correct": 0,
-      "explanation": "Počet snímok za sekundu sa zmení z 24 na 48. Rozdiel je 24 snímok."
+      "explanation": "48 zdrojových snímok pri rýchlosti 24 snímok za sekundu zaberie 2 sekundy."
     },
     {
       "id": "v02-093",
@@ -1326,9 +1326,9 @@
       "question": "Záznam rýchleho pohybu pri 120 fps má stále viditeľné rozmazanie v jednotlivých snímkach. Ktorá informácia pomôže posúdiť jeho príčinu?",
       "answers": [
         "Použitý čas expozície a rýchlosť pohybu objektu",
-        "Len počet snímok celého klipu",
-        "Len rozlíšenie zobrazovacieho monitora",
-        "Len počet zvukových kanálov"
+        "Priemerný počet snímok v celom klipe a jeho rozlíšenie",
+        "Len tempo prehrávania a označenie exportnej sekvencie",
+        "Len dĺžka záberu a jeho cieľová snímková frekvencia"
       ],
       "correct": 0,
       "explanation": "Rozmazanie ovplyvňuje vzdialenosť, ktorú pohybujúci sa objekt prejde počas expozície jednej snímky."
@@ -1379,7 +1379,7 @@
       "id": "v02-099",
       "subtopic": "Vysoký frame rate",
       "level": 3,
-      "question": "Pri prehrávaní športovej ukážky pri 60 fps sa polovica pozícií len zaplní dvojicami tej istej pôvodnej snímky z 30 fps. Koľko rôznych zaznamenaných okamihov zobrazí sekunda tejto ukážky?",
+      "question": "Záznam má 30 fps. Pri výstupe 60 fps sa každá zdrojová snímka zobrazí dvakrát. Koľko pôvodných snímok pripadá na sekundu výstupu?",
       "answers": [
         "30",
         "60",
@@ -1390,18 +1390,18 @@
       "explanation": "Každý okamih z 30 fps záznamu sa zobrazí dvakrát. Počet nových zachytených okamihov sa tým nezvýši."
     },
     {
-      "id": "v02-100",
+      "id": "v02-100-r1",
       "subtopic": "Vysoký frame rate",
       "level": 3,
-      "question": "Máš dve sekundy záznamu pri 120 fps a štyri sekundy pri 60 fps. Čo platí o množstve snímok na kontrolu pri strihu?",
+      "question": "V ukážkovom výpočte rátaš s hranicou 12 rôznych snímok za sekundu. Klip 25 fps spomaľuješ bez vytvárania medzisnímok. Ktorá z ponúknutých rýchlostí je najnižšia, pri ktorej dodržíš túto hranicu?",
       "answers": [
-        "Oba úseky majú 240 snímok.",
-        "Prvý má 120 snímok a druhý 240.",
-        "Prvý má 240 snímok a druhý 120.",
-        "Prvý má 360 snímok a druhý 240."
+        "50 % z pôvodnej rýchlosti",
+        "40 % z pôvodnej rýchlosti",
+        "25 % z pôvodnej rýchlosti",
+        "75 % z pôvodnej rýchlosti"
       ],
       "correct": 0,
-      "explanation": "Počet snímok je čas krát fps. 2 × 120 aj 4 × 60 = 240."
+      "explanation": "Pri 50 % vychádza 25 × 0,5 = 12,5 pôvodnej snímky za sekundu. Štyridsať percent dá 10 a 75 % je vyššia rýchlosť, než treba."
     }
   ]
 }
