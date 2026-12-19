@@ -26,5 +26,12 @@
     "description": "Kodeky, stratová a bezstratová kompresia, GOP a výpočet bitrate pri limite súboru.",
     "file": "04_kompresia.json",
     "count": 100
+  },
+  {
+    "id": "05",
+    "title": "Formáty a kontajnery",
+    "description": "Video a audio kontajnery, kodeky, stopy a výber formátu podľa použitia.",
+    "file": "05_formaty_kontajnery.json",
+    "count": 100
   }
 ]
