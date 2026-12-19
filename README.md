@@ -1,2 +1,2 @@
 # ssk_II_knowledge
-Interaktívna učebná zóna – SSK_II, Teória videa
+Interaktívna učebná zóna – SSK II, Teória videa
