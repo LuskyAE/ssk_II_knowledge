@@ -33,5 +33,12 @@
     "description": "Video a audio kontajnery, kodeky, stopy a výber formátu podľa použitia.",
     "file": "05_formaty_kontajnery.json",
     "count": 100
+  },
+  {
+    "id": "06",
+    "title": "Farebné modely pre video",
+    "description": "RGB, bitová hĺbka, YCbCr a podvzorkovanie farieb v praxi.",
+    "file": "06_farebne_modely.json",
+    "count": 100
   }
 ]
