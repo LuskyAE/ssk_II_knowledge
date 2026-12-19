@@ -33,3 +33,8 @@ fieldset{border:0;margin:20px 0 18px;padding:0}.length-grid{display:grid;grid-te
 #question:focus-visible{outline:2px solid var(--focus);outline-offset:4px;border-radius:2px}
 .question-support tbody th{font-weight:600}
 #review .question-support{margin-top:12px}
+
+#question {
+  font-size: clamp(18px, 3vw, 26px);
+  line-height: 1.25;
+}
