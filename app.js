@@ -10,7 +10,7 @@ const modeById=id=>MODES.find(m=>m.id===id);
 const allTopics=window.SSK_TOPICS||[];
 const params=new URLSearchParams(location.search);
 const requested=params.get('tema');
-const topic=allTopics.find(t=>t.id===requested)||(!requested?allTopics[0]:null);
+const topic=allTopics.find(t=>t.id===requested)||(!requested?allTopics.find(t=>t.id==='02')||allTopics[0]:null);
 const screens=['dashboard','quiz','result','unavailable'];
 const storePrefix='ssk-ii-knowledge-v2-pilot';
 let currentScreen='',category=null,session=[],attempts=[],index=0,selected=false,runFull=false,progress={},masterEarned=false,storageAvailable=true;

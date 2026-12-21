@@ -14,7 +14,7 @@ html=(p/"index.html").read_text(encoding="utf-8")
 html=html.replace('<link rel="stylesheet" href="style.css">','<style>\n'+(p/"style.css").read_text(encoding="utf-8")+'\n</style>')
 html=html.replace('  <script defer src="data/topics.js"></script>\n  <script defer src="app.js"></script>','')
 html=html.replace('</body>','<script>\n'+bundle+'\n'+(p/"app.js").read_text(encoding="utf-8")+'\n</script>\n</body>')
-out=p.parent/"deliverables"/"SSK_II_Knowledge_v2.0_pilot.html"
+out=p.parent/"deliverables"/"SSK_II_Tema_02_pilot.html"
 out.parent.mkdir(exist_ok=True)
 out.write_text(html,encoding="utf-8")
 print(out)
