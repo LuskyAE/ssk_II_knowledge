@@ -372,7 +372,7 @@
     {
       "id": "v2-06-C01",
       "category": "master",
-      "question": "Porovnávaš dva RGB záznamy s rovnakým rozlíšením a fps, bez alfa kanála. Jeden má 8 bitov na kanál, druhý 10 bitov na kanál. Koľkokrát viac možných farebných kombinácií má 10-bitový záznam a o koľko percent narastie teoretický nekomprimovaný objem obrazových dát? Počítaj s plným rozsahom kódov a tesným zápisom bitov.",
+      "question": "RGB záznamy A a B majú rovnakú dĺžku, rozlíšenie a fps, bez alfa kanála. Záznam A má 8 bitov na kanál, záznam B má 10 bitov na kanál. Koľkonásobok možných farebných kombinácií má B oproti A a o koľko percent je teoretický nekomprimovaný objem obrazových dát B väčší než A? Počítaj s plným rozsahom kódov a tesným zápisom bitov.",
       "answers": [
         "64-krát viac kombinácií; o 25 % viac dát.",
         "4-krát viac kombinácií; o 25 % viac dát.",

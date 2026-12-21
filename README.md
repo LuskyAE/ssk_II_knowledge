@@ -1,15 +1,17 @@
-# SSK II Knowledge v2.0.6 – témy 01 až 06
+# SSK II Knowledge v2.0.7 – témy 01 až 07
 
-Spoločný portál, 174 otázok a úloh:
+Spoločný portál, 203 otázok a úloh:
 - 01 Video štandardy: 17 kvíz + 7 prax + 5 MASTER.
 - 02 Frame rate a metódy snímania: 17 kvíz + 7 prax + 5 MASTER.
 - 03 Pomer strán a tvar pixelu: 17 kvíz + 7 prax + 5 MASTER.
 - 04 Kompresia videa: 17 kvíz + 7 prax + 5 MASTER.
 - 05 Video formáty a kontajnery: 17 kvíz + 7 prax + 5 MASTER.
 - 06 Farebné modely a vzorkovanie farieb: 17 kvíz + 7 prax + 5 MASTER.
+- 07 SDR a HDR video: 17 kvíz + 7 prax + 5 MASTER.
 
-Zdrojové JSON tém 01 až 05 sú bitovo identické s verziou v2.0.5.
-Téma 06 je nová, pripravená na učiteľskú kontrolu.
+Téma 07 je nová, pripravená na učiteľskú kontrolu. Z tém 01–06
+boli oproti v2.0.6 upravené štyri otázky (pozri zmeny nižšie);
+všetky ostatné otázky aj ich identifikátory zostávajú zachované.
 
 ## Aktualizácia GitHub Pages
 
@@ -25,9 +27,10 @@ Téma 06 je nová, pripravená na učiteľskú kontrolu.
    - https://luskyae.github.io/ssk_II_knowledge/?tema=04
    - https://luskyae.github.io/ssk_II_knowledge/?tema=05
    - https://luskyae.github.io/ssk_II_knowledge/?tema=06
+   - https://luskyae.github.io/ssk_II_knowledge/?tema=07
 
 Pôvodný topics.json môže v repozitári zostať. Nové rozhranie ho
-enačítava. Build skript vyberá len explicitne povolené kapitoly 01 až 06. Keď pribudne ďalšia skontrolovaná kapitola, pridaj
+enačítava. Build skript vyberá len explicitne povolené kapitoly 01 až 07. Keď pribudne ďalšia skontrolovaná kapitola, pridaj
 ju do zoznamu enabled v build.py a spusti python3 build.py. Nenahrávaj balík,
 ktorý obsahuje len novú tému – vždy generuj spoločný data/topics.js.
 
@@ -35,8 +38,8 @@ ktorý obsahuje len novú tému – vždy generuj spoločný data/topics.js.
 
 - index.html – spoločné rozhranie, výber tém a kategórií.
 - style.css, app.js – štýly a aplikácia.
-- data/01_video_standardy.json, data/02_frame_rate.json, data/03_aspect_ratio.json, data/04_kompresia.json, data/05_formaty_kontajnery.json, data/06_farebne_modely.json – otázky.
-- data/topics.js – spoločný dátový balík obsahujúci všetkých šesť tém.
+- data/01_video_standardy.json, data/02_frame_rate.json, data/03_aspect_ratio.json, data/04_kompresia.json, data/05_formaty_kontajnery.json, data/06_farebne_modely.json, data/07_sdr_hdr.json – otázky.
+- data/topics.js – spoločný dátový balík obsahujúci všetkých sedem tém.
 - build.py – generuje dátový balík a samostatný offline HTML súbor.
 - test_logic.cjs – automatická kontrola aplikačnej logiky.
 - README.md – tento návod.
@@ -160,10 +163,55 @@ Spresnenia:
   textový alternatívny popis.
 - Zdrojové učivo sa neupravovalo.
 
+## Téma 07 – zdroje a obsahová kontrola
+
+Podklady učiteľa: 02_Video.zip, zložka 09_10 HDR Video.
+- SDR a HDR video.pptx a obsahovo zhodné HDR _ SDR VIDEO.pdf, snímky 2–40.
+- Poznamky VII.docx vrátane kontrolného testu a kľúča.
+- HDR video vs SDR (Rec.docx – vysvetlenie pracovného postupu.
+- HDR_Video_vzdelavaci_celok.docx – vzdelávacie ciele a praktický workflow.
+- SDR_HDR_Video-02.jpg až -08.jpg – relevantné listy zošita; list -01
+  obsahuje nesúvisiace učivo o Lumièrovcoch, preto nebol použitý.
+
+Nové otázky majú pole source a vychádzajú zo školského učiva; konkrétne
+situácie v kategóriách prax a MASTER sú nové. Zahrnuté sú SDR/HDR, jasový
+a farebný rozsah, Rec.709, P3, Rec.2020/Rec.2100, PQ a HLG, bitová hĺbka,
+tone mapping, LOG, normalizácia, druhy LUT a čítanie scopes.
+
+Spresnenia:
+- Dynamický rozsah, gamut a bitová hĺbka sú odlišné vlastnosti. Vyššia bitová
+  hĺbka sama osebe nezaručuje HDR. Nepýtame sa na pevnú hodnotu jasu
+  každého HDR displeja ani na percentá gamutu bez uvedenia spôsobu merania.
+- Tone mapping sa používa pri prevode HDR do cieľového rozsahu SDR.
+  Na už správne transformovaný klip ho netreba aplikovať druhýkrát.
+- Technická LUT musí zodpovedať vstupnému profilu a cieľovému priestoru.
+  V konkrétnych zadaniach sa uvažuje školský SDR workflow; reálne editory
+  môžu niektoré transformácie vykonať automaticky.
+- RGB Parade je merací nástroj; korekciu robí editor. Neutrálne plochy
+  sa používajú na diagnostiku farebného nádychu.
+- V podkladoch sú rôzne poradia kontroly WB a saturácie. Neskúša sa preto
+  rigidné poradie týchto dvoch krokov: podstatná je správna interpretácia,
+  technické úpravy jasu a farieb, následný look a opätovná kontrola.
+- Hodnoty na okraji Waveformu samy osebe nezaručujú, že zdroj je nenávratne
+  poškodený. Otázky odlišujú možné skryté detaily a stratu v zdroji.
+- Zdrojové učivo sa neupravovalo.
+
+## Redakčné zmeny starších tém (v2.0.6 → v2.0.7)
+
+- 04/A13: schválené nové znenie s videami A a B a explicitným
+  porovnaním veľkosti súborov; správne je „Dvojnásobná.“
+- 01/B06: jednoznačný smer porovnania počtu pixelov v Full HD a 4K UHD.
+- 02/C04: explicitné označenie kamier A a B a smer porovnania fps.
+- 06/C01: explicitné označenie záznamov A/B, smer porovnania a
+  podmienka rovnakej dĺžky pri výpočte objemu.
+- Redakčná zásada: pri porovnávaní jednoznačne označ oba objekty,
+  ich parametre a smer porovnania. Všetky štyri ID otázok sú zachované,
+  takže existujúci uložený pokrok nie je resetovaný.
+
 ## Kontrola
 
-node test_logic.cjs – úspešne otestovaných všetkých 174 otázok, zobrazenie
-šiestich tém, QR trasy 01 až 06, premiešavanie odpovedí, vyhodnotenie, tréning
+node test_logic.cjs – úspešne otestovaných všetkých 203 otázok, zobrazenie
+siedmich tém, QR trasy 01 až 07, premiešavanie odpovedí, vyhodnotenie, tréning
 chybných odpovedí, MASTER, nezávislý pokrok, reset, neplatné trasy, podporné
 tabuľky, schéma tvaru pixelu a schéma chroma subsamplingu. Výpočty aj závislosti referenčných snímok
 v téme 04 boli overené nezávisle od logiky aplikácie. V téme 05 boli
@@ -171,5 +219,9 @@ nezávisle overené kombinácie kodekov podľa daných podmienok, počet
 potrebných prekódovaní, postupy pri audio kópiách a výpočet bitrate.
 V téme 06 boli nezávisle overené počty kódových kombinácií, priestorových
 vzoriek, bitov na pixel, objem dát, priemerovanie vzoriek a konverzia RGB
-→ YCbCr. Vizuálny test v reálnom prehliadači ešte
-nebol vykonaný (lokálna binárka Chromium nie je dostupná).
+→ YCbCr. Pri téme 07 bola overená zhodnosť zdrojového JSON s dátovým
+balíkom, počet a jedinečnosť otázok, zdrojové odkazy, kľúče odpovedí,
+výpočty v MASTER a integrita ZIP i samostatného HTML. Overený bol
+aj presný rozsah štyroch zmien v témach 01–06. Vizuálny test v reálnom
+prehliadači nebol vykonaný (spúšťací skript Chromium je dostupný,
+ale jeho binárka chýba).

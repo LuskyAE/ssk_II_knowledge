@@ -425,7 +425,7 @@
     {
       "id": "v2-02-C04",
       "category": "master",
-      "question": "Dve kamery snímajú ten istý pohyb z rovnakého miesta. Majú rovnaký čas expozície a kamera B má vyššie fps. Čo z toho vyplýva?",
+      "question": "Kamery A a B snímajú ten istý pohyb z rovnakého miesta s rovnakým časom expozície jednej snímky. Kamera B má vyššiu snímkovú frekvenciu (fps) než kamera A. Čo platí o zázname kamery B oproti A?",
       "answers": [
         "B zachytí viac okamihov za sekundu. Jej snímky budú vždy menej rozmazané.",
         "B zachytí rovnaký počet okamihov za sekundu. Jej snímky budú menej rozmazané.",

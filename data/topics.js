@@ -294,7 +294,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-01-B06",
         "category": "practice",
-        "question": "Porovnávaš záznam Full HD a 4K UHD. Koľkokrát viac pixelov obsahuje jedna snímka 4K UHD?",
+        "question": "Záznam A má rozlíšenie Full HD (1920 × 1080), záznam B má rozlíšenie 4K UHD (3840 × 2160). Aký násobok počtu pixelov jednej snímky záznamu A obsahuje jedna snímka záznamu B?",
         "answers": [
           "Dvakrát.",
           "Trikrát.",
@@ -846,7 +846,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-02-C04",
         "category": "master",
-        "question": "Dve kamery snímajú ten istý pohyb z rovnakého miesta. Majú rovnaký čas expozície a kamera B má vyššie fps. Čo z toho vyplýva?",
+        "question": "Kamery A a B snímajú ten istý pohyb z rovnakého miesta s rovnakým časom expozície jednej snímky. Kamera B má vyššiu snímkovú frekvenciu (fps) než kamera A. Čo platí o zázname kamery B oproti A?",
         "answers": [
           "B zachytí viac okamihov za sekundu. Jej snímky budú vždy menej rozmazané.",
           "B zachytí rovnaký počet okamihov za sekundu. Jej snímky budú menej rozmazané.",
@@ -1573,15 +1573,15 @@ window.SSK_TOPICS = [
       {
         "id": "v2-04-A13",
         "category": "quiz",
-        "question": "Dve videá majú rovnakú dĺžku. Aké bude pri zanedbaní réžie kontajnera video s dvojnásobným priemerným celkovým bitrate?",
+        "question": "Videá A a B majú rovnakú dĺžku. Video B má dvojnásobný priemerný celkový bitrate oproti videu A. Aká bude približná veľkosť súboru B v porovnaní so súborom A?",
         "answers": [
-          "Približne dvojnásobne veľké.",
-          "Približne polovične veľké.",
-          "Rovnako veľké.",
-          "Približne štyrikrát väčšie."
+          "Polovičná.",
+          "Štvornásobná.",
+          "Dvojnásobná.",
+          "Rovnaká."
         ],
-        "correct": 0,
-        "explanation": "Objem uložených dát je priemerný dátový tok krát čas. Pri rovnakej dĺžke teda dvojnásobný celkový bitrate znamená dvojnásobný objem dát.",
+        "correct": 2,
+        "explanation": "Pri rovnakej dĺžke videa znamená dvojnásobný bitrate približne dvojnásobnú veľkosť súboru.",
         "source": "Prezentácia, sn. 33, 36; zošit, s. 3; kvíz V, 3d (B)."
       },
       {
@@ -2870,7 +2870,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-06-C01",
         "category": "master",
-        "question": "Porovnávaš dva RGB záznamy s rovnakým rozlíšením a fps, bez alfa kanála. Jeden má 8 bitov na kanál, druhý 10 bitov na kanál. Koľkokrát viac možných farebných kombinácií má 10-bitový záznam a o koľko percent narastie teoretický nekomprimovaný objem obrazových dát? Počítaj s plným rozsahom kódov a tesným zápisom bitov.",
+        "question": "RGB záznamy A a B majú rovnakú dĺžku, rozlíšenie a fps, bez alfa kanála. Záznam A má 8 bitov na kanál, záznam B má 10 bitov na kanál. Koľkonásobok možných farebných kombinácií má B oproti A a o koľko percent je teoretický nekomprimovaný objem obrazových dát B väčší než A? Počítaj s plným rozsahom kódov a tesným zápisom bitov.",
         "answers": [
           "64-krát viac kombinácií; o 25 % viac dát.",
           "4-krát viac kombinácií; o 25 % viac dát.",
@@ -3037,6 +3037,496 @@ window.SSK_TOPICS = [
             [
               "Cr",
               "0,5R − 0,4187G − 0,0813B + 128"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "title": "SDR a HDR video",
+    "description": "Dynamický rozsah, farebné priestory, LOG, LUT a kontrola obrazu pomocou scopes.",
+    "version": "2.0-pilot.1",
+    "questions": [
+      {
+        "id": "v2-07-A01",
+        "category": "quiz",
+        "question": "Čo znamenajú skratky SDR a HDR vo videu?",
+        "answers": [
+          "SDR = Standard Dynamic Range; HDR = High Dynamic Range.",
+          "SDR = Standard Display Resolution; HDR = High Display Resolution.",
+          "SDR = Standard Data Rate; HDR = High Data Rate.",
+          "SDR = Standard Digital Recording; HDR = High Digital Recording."
+        ],
+        "correct": 0,
+        "explanation": "SDR označuje štandardný dynamický rozsah a HDR vysoký dynamický rozsah. Ide o zobrazenie jasu, nie o počet pixelov alebo dátový tok.",
+        "source": "Prezentácia, sn. 2–5; Poznámky VII, časť 1."
+      },
+      {
+        "id": "v2-07-A02",
+        "category": "quiz",
+        "question": "Čo vo videu vyjadruje dynamický rozsah?",
+        "answers": [
+          "Rozsah snímkových frekvencií, ktoré podporuje kamera.",
+          "Rozsah jasu medzi tmavými a svetlými časťami obrazu.",
+          "Počet pixelov v jednom riadku obrazu.",
+          "Počet farieb, ktoré dokáže zobraziť farebný priestor."
+        ],
+        "correct": 1,
+        "explanation": "Dynamický rozsah súvisí s rozdielom medzi najtmavšími a najsvetlejšími časťami obrazu, v ktorých ešte dokážeme rozlíšiť detaily. Nie je to rozlíšenie ani gamut.",
+        "source": "Prezentácia, sn. 4–5; Poznámky VII, časť 1."
+      },
+      {
+        "id": "v2-07-A03",
+        "category": "quiz",
+        "question": "Ktorý jav označuje clipping v svetlách a ktorý crush v tieňoch?",
+        "answers": [
+          "Clipping je posun odtieňa; crush je zníženie saturácie.",
+          "Clipping je strata detailov v tme; crush je strata detailov v svetlách.",
+          "Clipping je strata detailov v prepálených svetlách; crush je strata detailov v utopených tieňoch.",
+          "Clipping je obrazový šum; crush je nízka snímková frekvencia."
+        ],
+        "correct": 2,
+        "explanation": "Pri clippingu sa rôzne svetlé hodnoty zlejú do jednej krajnej hodnoty. Pri crush sa strácajú rozdiely v tmavých častiach obrazu.",
+        "source": "Prezentácia, sn. 4, 33–34; Poznámky VII, časti 1 a 4.1."
+      },
+      {
+        "id": "v2-07-A04",
+        "category": "quiz",
+        "question": "Aký je rozdiel medzi bežnou technikou HDR fotografie a HDR videom?",
+        "answers": [
+          "Obe techniky sú založené výhradne na zvýšení rozlíšenia.",
+          "HDR fotografia pracuje s vyšším fps; HDR video spája statické obrázky.",
+          "HDR video musí vzniknúť vždy spojením troch fotografií.",
+          "HDR fotografia často spája rôzne expozície; HDR video je pripravené na záznam a zobrazenie vyššieho jasového rozsahu."
+        ],
+        "correct": 3,
+        "explanation": "Pri fotografii sa často kombinujú rôzne expozície do jedného obrázka. HDR video pracuje s vyšším jasovým rozsahom počas pohyblivého záznamu; nemusí sa skladať z viacerých expozícií.",
+        "source": "Prezentácia, sn. 6–8; Poznámky VII, časť 1. Zošit, SDR_HDR_Video-02.jpg."
+      },
+      {
+        "id": "v2-07-A05",
+        "category": "quiz",
+        "question": "Čo vyjadruje gamut (farebný rozsah) videosystému?",
+        "answers": [
+          "Rozsah farieb, ktoré dokáže farebný priestor reprezentovať.",
+          "Počet bitov použitých na zápis jednej farebnej hodnoty.",
+          "Rozsah jasu medzi čiernou a bielou.",
+          "Počet snímok za sekundu."
+        ],
+        "correct": 0,
+        "explanation": "Gamut predstavuje rozsah dostupných farieb, teda veľkosť farebnej palety. Bitová hĺbka určuje jemnosť jej kódovania, dynamický rozsah súvisí s jasom.",
+        "source": "Prezentácia, sn. 13–17; Poznámky VII, časť 2. Zošit, SDR_HDR_Video-02.jpg."
+      },
+      {
+        "id": "v2-07-A06",
+        "category": "quiz",
+        "question": "Ktorý štandard je v učive typickým cieľom klasického SDR videa pre bežné monitory a HDTV?",
+        "answers": [
+          "Rec.2100.",
+          "Rec.709.",
+          "DCI-P3.",
+          "Rec.2020."
+        ],
+        "correct": 1,
+        "explanation": "Rec.709 je bežný štandard pre SDR HDTV video. V školskom pracovnom postupe je cieľom SDR výstup v Rec.709.",
+        "source": "Prezentácia, sn. 4, 14; Poznámky VII, časť 2. Zošit, SDR_HDR_Video-02.jpg."
+      },
+      {
+        "id": "v2-07-A07",
+        "category": "quiz",
+        "question": "Ktoré tvrdenie správne opisuje typické využitie DCI-P3 a Rec.2020?",
+        "answers": [
+          "DCI-P3 je štandard pre zvuk; Rec.2020 je spôsob kompresie obrazu.",
+          "DCI-P3 má užší gamut ako Rec.709; Rec.2020 je určený pre klasické SDR monitory.",
+          "DCI-P3 sa spája najmä s kinom; Rec.2020 je široký gamut pre UHD a základ moderného HDR.",
+          "DCI-P3 a Rec.2020 sú dve označenia tej istej snímkovej frekvencie."
+        ],
+        "correct": 2,
+        "explanation": "DCI-P3 bol vytvorený pre digitálne kino, rozšírený gamut používajú aj moderné displeje. Rec.2020 definuje široký farebný priestor pre UHD a jeho primárne farby využíva aj HDR štandard Rec.2100.",
+        "source": "Prezentácia, sn. 14, 19; Poznámky VII, časť 2. Zošit, SDR_HDR_Video-02.jpg."
+      },
+      {
+        "id": "v2-07-A08",
+        "category": "quiz",
+        "question": "Ako súvisia PQ a HLG so štandardom Rec.2100?",
+        "answers": [
+          "Sú to dve rozlíšenia obrazu.",
+          "Sú to dva kodeky určené výhradne na zvuk.",
+          "Sú to dve číselné hodnoty bitovej hĺbky.",
+          "Sú to dva spôsoby mapovania jasu v HDR videu."
+        ],
+        "correct": 3,
+        "explanation": "Rec.2100 zahŕňa HDR prenosové charakteristiky PQ a HLG. Tieto krivky určujú, ako sa kódované hodnoty interpretujú ako jas, nie rozmery či kodek.",
+        "source": "Prezentácia, sn. 19; Poznámky VII, časť 1–2. Zošit, SDR_HDR_Video-04.jpg."
+      },
+      {
+        "id": "v2-07-A09",
+        "category": "quiz",
+        "question": "Záznam A má 8 bitov na kanál, záznam B má 10 bitov na kanál. Ostatné podmienky sú rovnaké. Aká je výhoda záznamu B oproti A?",
+        "answers": [
+          "Má jemnejšie úrovne hodnôt na kanál a menšie riziko bandingu.",
+          "Má automaticky väčšie rozlíšenie.",
+          "Má vždy širší dynamický rozsah bez ohľadu na spôsob záznamu.",
+          "Má automaticky menší videosúbor."
+        ],
+        "correct": 0,
+        "explanation": "Pri využití všetkých kódov ponúka 8 bitov 256 a 10 bitov 1024 úrovní na kanál. Jemnejšie kroky znižujú riziko viditeľných schodov v prechodoch, samy však nezaručujú HDR.",
+        "source": "Prezentácia, sn. 16–18; Poznámky VII, časť 2. Zošit, SDR_HDR_Video-04.jpg."
+      },
+      {
+        "id": "v2-07-A10",
+        "category": "quiz",
+        "question": "Na čo slúži tone mapping pri prevode HDR videa do SDR?",
+        "answers": [
+          "Na zvýšenie snímkovej frekvencie.",
+          "Na prispôsobenie HDR jasových hodnôt rozsahu SDR s čo najlepším zachovaním detailov.",
+          "Na zmenu zvukového kodeku.",
+          "Na orezanie videa na pomer strán 16 : 9."
+        ],
+        "correct": 1,
+        "explanation": "Tone mapping prispôsobuje široký rozsah jasov cieľu SDR. Pomáha vyhnúť sa nežiaducim prepalom a zachovať prirodzený vzhľad v rámci možností SDR zobrazenia.",
+        "source": "Poznámky VII, časti 1, 2 a 6.1; HDR video vs SDR (Rec.709), časť 3."
+      },
+      {
+        "id": "v2-07-A11",
+        "category": "quiz",
+        "question": "Prečo nespracovaný LOG záznam zvyčajne pôsobí plocho, má nízky kontrast a nevýrazné farby?",
+        "answers": [
+          "Pretože kamera vždy zaznamenala obraz chybne.",
+          "Pretože pri LOG sa obraz ukladá iba čiernobielo.",
+          "Pretože je určený na následnú normalizáciu a korekciu farieb.",
+          "Pretože LOG vždy znižuje rozlíšenie na SD."
+        ],
+        "correct": 2,
+        "explanation": "LOG kóduje jasové hodnoty tak, aby bol záznam vhodný na postprodukciu a zachoval dostupné detaily. Jeho plochý vzhľad pred správnou transformáciou je očakávaný.",
+        "source": "Prezentácia, sn. 20–24; Poznámky VII, časť 3. Zošit, SDR_HDR_Video-05.jpg."
+      },
+      {
+        "id": "v2-07-A12",
+        "category": "quiz",
+        "question": "Čo pri školskom SDR pracovnom postupe znamená normalizácia LOG záznamu?",
+        "answers": [
+          "Pridanie kreatívneho filmového štýlu bez technickej korekcie.",
+          "Odstránenie zvuku zo súboru.",
+          "Zmena rozlíšenia a fps na hodnoty televízneho štandardu.",
+          "Prevod LOG záznamu do pracovného vzhľadu, napríklad Rec.709."
+        ],
+        "correct": 3,
+        "explanation": "Normalizácia pripraví LOG záznam na ďalšie úpravy. Môže sa vykonať vhodnou technickou LUT alebo ekvivalentnou manuálnou transformáciou.",
+        "source": "Prezentácia, sn. 25–26; Poznámky VII, časť 3. Zošit, SDR_HDR_Video-05.jpg."
+      },
+      {
+        "id": "v2-07-A13",
+        "category": "quiz",
+        "question": "Čo je LUT (Look-Up Table) pri spracovaní obrazu?",
+        "answers": [
+          "Preddefinovaný prevod vstupných hodnôt farieb a jasu na výstupné hodnoty.",
+          "Zoznam všetkých obrazových snímok v kontajneri.",
+          "Diagram počtu pixelov v obraze.",
+          "Automatická záruka správnej expozície a vyváženia bielej."
+        ],
+        "correct": 0,
+        "explanation": "LUT mapuje hodnoty obrazu podľa prednastaveného prevodu. Môže slúžiť na technickú transformáciu alebo vytvorenie vzhľadu, no výsledok závisí aj od vstupného záberu.",
+        "source": "Prezentácia, sn. 26–28; Poznámky VII, časť 5. Zošit, SDR_HDR_Video-06.jpg."
+      },
+      {
+        "id": "v2-07-A14",
+        "category": "quiz",
+        "question": "Ktoré priradenie troch typov LUT k ich úlohám je správne?",
+        "answers": [
+          "Normalizačná = filmový charakter; filmová = prevod LOG; kreatívna = meranie jasu.",
+          "Normalizačná = technický prevod; filmová = napodobnenie filmového charakteru; kreatívna = zvolený štýl.",
+          "Normalizačná = meranie saturácie; filmová = export; kreatívna = zvyšovanie fps.",
+          "Normalizačná = farebný nádych; filmová = technická expozícia; kreatívna = oprava každého zlého záznamu."
+        ],
+        "correct": 1,
+        "explanation": "Normalizačná LUT vykonáva technickú transformáciu, filmová napodobňuje charakter filmového materiálu a kreatívna vytvára konkrétny vzhľad. Filmový či kreatívny look sa používa až na technicky pripravený obraz.",
+        "source": "Prezentácia, sn. 29; Poznámky VII, časť 5. Zošit, SDR_HDR_Video-06.jpg."
+      },
+      {
+        "id": "v2-07-A15",
+        "category": "quiz",
+        "question": "Ktorý merací diagram (scope) sa používa primárne na kontrolu rozloženia jasu, prepálených svetiel a utopených tieňov?",
+        "answers": [
+          "Vectorscope.",
+          "RGB Parade.",
+          "Waveform (Luma).",
+          "Graf snímkovej frekvencie."
+        ],
+        "correct": 2,
+        "explanation": "Waveform (Luma) ukazuje úroveň jasu naprieč obrazom. Pomáha kontrolovať svetlá, tiene a riziko clippingu či crush. RGB Parade sleduje jednotlivé farebné kanály, Vectorscope farebnú informáciu.",
+        "source": "Prezentácia, sn. 31–34; Poznámky VII, časť 4.1. Zošit, SDR_HDR_Video-07.jpg."
+      },
+      {
+        "id": "v2-07-A16",
+        "category": "quiz",
+        "question": "Čo zobrazuje Vectorscope?",
+        "answers": [
+          "Rozloženie snímok podľa času a ich veľkosť.",
+          "Samostatne jasové hodnoty červeného, zeleného a modrého kanála.",
+          "Úrovne jasu od čiernej po bielu bez farebnej informácie.",
+          "Odtieň podľa smeru od stredu a saturáciu podľa vzdialenosti od stredu."
+        ],
+        "correct": 3,
+        "explanation": "Vectorscope znázorňuje farby: smer súvisí s odtieňom, vzdialenosť od stredu so sýtosťou. Slúži aj na orientačnú kontrolu pleťových tónov.",
+        "source": "Prezentácia, sn. 35–36; Poznámky VII, časť 4.2. Zošit, SDR_HDR_Video-08.jpg."
+      },
+      {
+        "id": "v2-07-A17",
+        "category": "quiz",
+        "question": "Ktorý scope pomáha pri kontrole vyváženia bielej tým, že zobrazuje samostatne kanály R, G a B?",
+        "answers": [
+          "RGB Parade.",
+          "Waveform (Luma).",
+          "Vectorscope.",
+          "Histogram dátového toku."
+        ],
+        "correct": 0,
+        "explanation": "RGB Parade umožňuje porovnať hodnoty jednotlivých kanálov v neutrálnej oblasti obrazu. Nerovnováha môže signalizovať farebný nádych, ktorý editor koriguje vyvážením bielej. Samotný diagram obraz nemení.",
+        "source": "Prezentácia, sn. 37–38; Poznámky VII, časť 4.3. Zošit, SDR_HDR_Video-06.jpg."
+      },
+      {
+        "id": "v2-07-B01",
+        "category": "practice",
+        "question": "Mobilný HDR klip vyzerá na telefóne prirodzene, ale v SDR projekte Rec.709 je obraz príliš kontrastný. Vieš, že automatický HDR→SDR prevod je vypnutý. Aký prvý krok zvolíš?",
+        "answers": [
+          "Stiahnem iba Exposure, bez kontroly interpretácie HDR.",
+          "Zabezpečím správnu interpretáciu a tone mapping do SDR; potom obraz skontrolujem a doladím.",
+          "Zvýšim kontrast a znížim saturáciu, aby som nahradil tone mapping.",
+          "Aplikujem kreatívnu LUT pre Rec.709 priamo na neprevedený HDR klip."
+        ],
+        "correct": 1,
+        "explanation": "Najskôr treba vyriešiť nesúlad medzi HDR zdrojom a SDR cieľom. Samotné stmavenie obrazu alebo zmena saturácie nemusí správne preložiť HDR jasové hodnoty.",
+        "source": "Prezentácia, sn. 9; Poznámky VII, časť 6.1.",
+        "title": "HDR klip v SDR strižni"
+      },
+      {
+        "id": "v2-07-B02",
+        "category": "practice",
+        "question": "Kamera nahrala LOG záznam. Cieľom je prirodzené SDR video Rec.709 bez výrazného kreatívneho štýlu. Čo urobíš?",
+        "answers": [
+          "Plochý obraz upravím iba zvýšením saturácie, bez prevodu.",
+          "Na LOG klip priamo použijem kreatívnu LUT určenú pre hotové Rec.709 video.",
+          "Použijem transformáciu zodpovedajúcu LOG profilu do Rec.709 a potom vykonám technickú korekciu.",
+          "Najprv prevediem LOG do HDR, hoci cieľom je SDR."
+        ],
+        "correct": 2,
+        "explanation": "LOG nie je hotový vzhľad. Vhodná normalizácia pripraví obraz na technickú korekciu expozície, vyváženia bielej a farieb. Kreatívny look tu nie je potrebný.",
+        "source": "Prezentácia, sn. 20–29; Poznámky VII, časť 3 a 5.",
+        "title": "Plochý obraz z kamery"
+      },
+      {
+        "id": "v2-07-B03",
+        "category": "practice",
+        "question": "Pri SDR videu vidíš na Waveforme veľký súvislý úsek svetlých častí narazený na hornú hranicu. V obraze je obloha jednoliata biela, hoci pôvodná scéna mala oblaky. Čo je najvhodnejší postup?",
+        "answers": [
+          "Zvýšiť saturáciu oblohy bez ohľadu na stav zdrojových dát.",
+          "Znížiť iba celkovú expozíciu exportu s istotou, že všetky detaily sa obnovia.",
+          "Zvýšiť kontrast v svetlách bez kontroly Waveformu.",
+          "Overiť, či ešte existujú detaily v zdroji, a podľa toho upraviť Highlights/Whites."
+        ],
+        "correct": 3,
+        "explanation": "Zobrazenie signalizuje možný clipping svetiel. Ak sú informácie v zdroji ešte prítomné, vhodná úprava ich môže zviditeľniť. Ak boli nenávratne odrezané už pri zázname, dodatočné stmavenie ich nevytvorí.",
+        "source": "Prezentácia, sn. 33–34; Poznámky VII, časť 4.1 a test, otázka 18.",
+        "title": "Prepálená obloha"
+      },
+      {
+        "id": "v2-07-B04",
+        "category": "practice",
+        "question": "Na zábere má byť sivá karta neutrálna. Pri meraní tejto karty je modrý kanál výrazne vyššie než červený a zelený. Ktorá úprava je najvhodnejšia?",
+        "answers": [
+          "Pomocou RGB Parade skontrolujem neutrálnu plochu a upravím vyváženie bielej.",
+          "Pomocou Waveformu zvýšim kontrast bez úpravy farieb.",
+          "Zvýšim snímkovú frekvenciu.",
+          "Zvýšim globálnu saturáciu, aby sivá karta získala sýtejšiu farbu."
+        ],
+        "correct": 0,
+        "explanation": "Vyššia hodnota B na ploche, ktorá má byť neutrálna, poukazuje na modrý nádych. RGB Parade pomôže nádych zmerať a pomocou vyváženia bielej (Temp/Tint) ho môžeš korigovať.",
+        "source": "Prezentácia, sn. 37–38; Poznámky VII, časť 4.3.",
+        "title": "Modrastá sivá karta"
+      },
+      {
+        "id": "v2-07-B05",
+        "category": "practice",
+        "question": "Porovnávaš stav A pred úpravou a stav B po úprave. Na Vectorscope sa farebný mrak v stave B vzdialil od stredu, ale jeho smer sa nezmenil. Ktorá vlastnosť sa pri tejto zmene zvýšila?",
+        "answers": [
+          "Snímková frekvencia.",
+          "Saturácia.",
+          "Rozlíšenie.",
+          "Dĺžka záznamu."
+        ],
+        "correct": 1,
+        "explanation": "Vzdialenosť mraku od stredu súvisí so saturáciou. Rovnaký smer znamená, že sa dominantný odtieň v tomto zjednodušenom porovnaní nezmenil.",
+        "source": "Prezentácia, sn. 35–36; Poznámky VII, test, otázka 12. Zošit, SDR_HDR_Video-08.jpg.",
+        "title": "Sýtosť obrazu"
+      },
+      {
+        "id": "v2-07-B06",
+        "category": "practice",
+        "question": "Nakrúcaš záber s plynulým prechodom na oblohe, ktorý budeš výraznejšie farebne upravovať. Kamera ponúka rovnaký profil, rozlíšenie, fps a porovnateľnú kompresiu pri 8 alebo 10 bitoch na kanál. Ktorá voľba lepšie obmedzí riziko bandingu?",
+        "answers": [
+          "8 bitov na kanál, lebo majú viac kódových úrovní.",
+          "Obe voľby majú rovnaký počet kódových úrovní.",
+          "10 bitov na kanál, lebo má viac kódových úrovní.",
+          "Rozhoduje iba snímková frekvencia, bitová hĺbka nemá vplyv."
+        ],
+        "correct": 2,
+        "explanation": "Pri 10 bitoch je dostupných viac úrovní než pri 8. Plynulé prechody sa dajú reprezentovať jemnejšie, čo dáva väčšiu rezervu pri korekciách.",
+        "source": "Prezentácia, sn. 16–18; Poznámky VII, časť 2. Zošit, SDR_HDR_Video-04.jpg.",
+        "title": "Úprava oblohy"
+      },
+      {
+        "id": "v2-07-B07",
+        "category": "practice",
+        "question": "SDR video je po technickej korekcii v strižni správne, ale na inom prehrávači vyzerá odlišne. Ako zistíš príčinu bez zbytočnej zmeny upraveného obrazu?",
+        "answers": [
+          "Prispôsobím expozíciu a farby jedinému prehrávaču bez ďalšej kontroly.",
+          "Vynútim HDR export, aj keď je cieľ určený pre SDR.",
+          "Zmením iba kodek a predpokladám, že rozdiel v jase zmizne.",
+          "Skontrolujem nastavenia cieľového SDR exportu, scopes a krátky test exportu v rôznych prehrávačoch."
+        ],
+        "correct": 3,
+        "explanation": "Odlišný monitor, prehrávač, interpretácia farebného priestoru alebo nastavenia exportu môžu zmeniť zobrazenie. Najprv preto over výstup a nie automaticky koriguj obraz podľa jediného prehrávača.",
+        "source": "HDR video vs SDR (Rec.709), časť 7; HDR_Video_vzdelavaci_celok.docx, časť 5.",
+        "title": "Iný vzhľad po exporte"
+      },
+      {
+        "id": "v2-07-C01",
+        "category": "master",
+        "question": "V jednom SDR projekte Rec.709 kombinuješ tri klipy uvedené v tabuľke. Automatická správa farieb je vypnutá. Ktorý postup pripraví všetky tri klipy na spoločnú technickú korekciu?",
+        "answers": [
+          "A bez zbytočného prevodu; B správny HDR→SDR prevod; C normalizácia podľa jeho LOG profilu.",
+          "A bez prevodu; B len zníženie expozície a saturácie; C správna normalizácia LOG.",
+          "A správny SDR výstup; B aj C rovnaká technická LUT pre prevod HLG do SDR.",
+          "A bez prevodu; B správny HDR→SDR prevod; C bez normalizácie, iba kreatívna LUT pre Rec.709."
+        ],
+        "correct": 0,
+        "explanation": "Klip A už zodpovedá cieľu SDR Rec.709. HDR klip B treba správne interpretovať a previesť do SDR. LOG klip C potrebuje normalizáciu zodpovedajúcu konkrétnemu záznamovému profilu. Až po príprave všetkých zdrojov nasleduje technická korekcia a prípadný spoločný look.",
+        "source": "Poznámky VII, časti 1–3, 5 a 6; HDR video vs SDR (Rec.709), časť 6; odvodená úloha.",
+        "title": "Tri zdroje, jeden výstup",
+        "support": {
+          "headers": [
+            "Klip",
+            "Zdroj"
+          ],
+          "rows": [
+            [
+              "A",
+              "SDR Rec.709"
+            ],
+            [
+              "B",
+              "HDR HLG / Rec.2100"
+            ],
+            [
+              "C",
+              "LOG (známy profil kamery)"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-07-C02",
+        "category": "master",
+        "question": "Po správnej transformácii LOG klipu do Rec.709 nameriaš stav uvedený v tabuľke. Zdroj ešte obsahuje detaily v svetlách. Klient chce prirodzený obraz bez kreatívneho looku. Ktorý postup rieši všetky zistené problémy?",
+        "answers": [
+          "Upravím svetlá podľa Waveformu a vyváženie bielej podľa RGB Parade; saturáciu už nemusím kontrolovať.",
+          "Upravím svetlá podľa Waveformu, vyváženie bielej podľa RGB Parade a saturáciu podľa Vectorscopu; potom všetky merania znovu skontrolujem.",
+          "Upravím svetlá podľa Waveformu a znížim saturáciu podľa Vectorscopu; modrý nádych nezávisle neriešim.",
+          "Aplikujem ešte jednu normalizačnú LUT, potom upravím iba saturáciu podľa Vectorscopu."
+        ],
+        "correct": 1,
+        "explanation": "Každý scope odhaľuje iný druh problému. Waveform pomôže s rozložením jasu, RGB Parade s farebným nádychom neutrálnej plochy a Vectorscope s nadmernou saturáciou. Po úpravách treba výsledok znova skontrolovať, pretože zásahy sa môžu navzájom ovplyvňovať.",
+        "source": "Prezentácia, sn. 31–40; Poznámky VII, časti 4 a 5; odvodená úloha.",
+        "title": "Diagnostika troch meraní",
+        "support": {
+          "headers": [
+            "Meranie",
+            "Zistenie"
+          ],
+          "rows": [
+            [
+              "Waveform",
+              "Svetlá na hornej hranici"
+            ],
+            [
+              "RGB Parade",
+              "Neutrálna karta má výrazne vyšší B kanál"
+            ],
+            [
+              "Vectorscope",
+              "Saturácia výrazne nad želaným vzhľadom"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-07-C03",
+        "category": "master",
+        "question": "Dostal si dva LOG klipy z rôznych kamier. Zdroj A bol natočený v Sony S-Log3, zdroj B v Panasonic V-Log. Máš dve technické LUT, každú výslovne určenú pre príslušný zdrojový profil a prevod do Rec.709, a jednu kreatívnu LUT pre Rec.709. Ako dosiahneš jednotný vzhľad?",
+        "answers": [
+          "Oba zdroje normalizujem LUT pre S-Log3, odlišnosti dorovnám úpravou expozície a saturácie.",
+          "Na oba zdroje použijem najprv kreatívnu LUT pre Rec.709 a až potom ich príslušné technické LUT.",
+          "Každý zdroj normalizujem jeho technickou LUT, samostatne ho technicky skorigujem a až potom na oba použijem kreatívnu LUT s prípadným doladením.",
+          "Každý zdroj normalizujem správnou technickou LUT a ihneď aplikujem kreatívnu LUT; samostatnú korekciu vynechám, lebo rovnaká kreatívna LUT zjednotí aj expozíciu a vyváženie bielej."
+        ],
+        "correct": 2,
+        "explanation": "LOG profily jednotlivých výrobcov používajú odlišné transformácie. Technická LUT musí zodpovedať vstupnému profilu. Po normalizácii a korekcii oboch záberov do spoločného cieľa je vhodné aplikovať kreatívny vzhľad navrhnutý pre tento cieľ.",
+        "source": "Poznámky VII, časť 3 (príklady LOG profilov) a 5 (typy LUT, workflow); odvodená úloha.",
+        "title": "Dve kamery a spoločný look"
+      },
+      {
+        "id": "v2-07-C04",
+        "category": "master",
+        "question": "V pôvodnom zázname A zostali na oblohe rozdiely jasov, ale v SDR exporte sú zliate. V pôvodnom zázname B sú hodnoty v oblohe nenávratne odrezané už kamerou. V oboch exportoch vyzerá obloha ako biela plocha. Ktoré tvrdenie je správne?",
+        "answers": [
+          "Oba zdroje môžu znovu zobraziť pôvodné detaily, ak sa znížia Highlights už v exportovaných SDR súboroch.",
+          "V A aj B sa pôvodné detaily môžu obnoviť použitím správnej technickej LUT na zdroje.",
+          "V A sa už detaily nedajú zviditeľniť, pretože SDR export je biely, rovnako ako pri B.",
+          "V A sa vhodným spracovaním zdroja môžu dostupné detaily zviditeľniť; v B sa už stratené pôvodné detaily nedajú obnoviť."
+        ],
+        "correct": 3,
+        "explanation": "Rovnaký vzhľad exportu nemusí znamenať rovnaký stav zdrojových dát. Ak sa detaily stratili až nesprávnym prevodom alebo korekciou A, môžu byť v pôvodnom zdroji prítomné. V B boli nenávratne odrezané už pri zázname.",
+        "source": "Poznámky VII, časti 1, 4.1, 5 a test, otázka 18; odvodená úloha.",
+        "title": "Stratené alebo skryté detaily"
+      },
+      {
+        "id": "v2-07-C05",
+        "category": "master",
+        "question": "Porovnávaš dve nahrávky rovnakého trvania, rozlíšenia a fps. A je 8-bit SDR Rec.709, B je 10-bit SDR Rec.709. Obe majú rovnaký priemerný celkový bitrate. Koľkonásobok kódových úrovní na kanál má B oproti A (pri využití všetkých kódov), je B automaticky HDR a aký bude približný pomer veľkostí súborov bez réžie kontajnera?",
+        "answers": [
+          "4-násobok úrovní; B nie je automaticky HDR; veľkosť B je približne rovnaká ako A.",
+          "4-násobok úrovní; B je automaticky HDR; B je približne 4-násobne veľký.",
+          "2-násobok úrovní; B nie je automaticky HDR; veľkosť B je približne polovičná oproti A.",
+          "64-násobok úrovní; B je automaticky HDR; B je približne dvojnásobne veľký."
+        ],
+        "correct": 0,
+        "explanation": "2¹⁰ ÷ 2⁸ = 1024 ÷ 256 = 4 na jeden kanál. Vyššia bitová hĺbka sama osebe nemení SDR na HDR. Pri rovnakej dĺžke a rovnakom priemernom celkovom bitrate sú objemy dát približne rovnaké, bez ohľadu na rozdielnu bitovú hĺbku komprimovaného záznamu.",
+        "source": "Poznámky VII, časti 1–2; prezentácia, sn. 16–19; témy 04 a 06; odvodená úloha.",
+        "title": "Bitová hĺbka, HDR a veľkosť súboru",
+        "support": {
+          "headers": [
+            "Vlastnosť",
+            "Záznam A",
+            "Záznam B"
+          ],
+          "rows": [
+            [
+              "Bitová hĺbka",
+              "8 bitov/kanál",
+              "10 bitov/kanál"
+            ],
+            [
+              "Cieľový štandard",
+              "SDR Rec.709",
+              "SDR Rec.709"
+            ],
+            [
+              "Dĺžka, rozlíšenie, fps, bitrate",
+              "Rovnaké",
+              "Rovnaké"
             ]
           ]
         }

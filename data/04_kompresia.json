@@ -175,15 +175,15 @@
     {
       "id": "v2-04-A13",
       "category": "quiz",
-      "question": "Dve videá majú rovnakú dĺžku. Aké bude pri zanedbaní réžie kontajnera video s dvojnásobným priemerným celkovým bitrate?",
+      "question": "Videá A a B majú rovnakú dĺžku. Video B má dvojnásobný priemerný celkový bitrate oproti videu A. Aká bude približná veľkosť súboru B v porovnaní so súborom A?",
       "answers": [
-        "Približne dvojnásobne veľké.",
-        "Približne polovične veľké.",
-        "Rovnako veľké.",
-        "Približne štyrikrát väčšie."
+        "Polovičná.",
+        "Štvornásobná.",
+        "Dvojnásobná.",
+        "Rovnaká."
       ],
-      "correct": 0,
-      "explanation": "Objem uložených dát je priemerný dátový tok krát čas. Pri rovnakej dĺžke teda dvojnásobný celkový bitrate znamená dvojnásobný objem dát.",
+      "correct": 2,
+      "explanation": "Pri rovnakej dĺžke videa znamená dvojnásobný bitrate približne dvojnásobnú veľkosť súboru.",
       "source": "Prezentácia, sn. 33, 36; zošit, s. 3; kvíz V, 3d (B)."
     },
     {
