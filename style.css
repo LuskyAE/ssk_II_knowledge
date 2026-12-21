@@ -18,3 +18,20 @@ main{flex:1;max-width:1120px;width:100%;margin:auto;padding:39px clamp(16px,4vw,
 @media(max-width:380px){.pilot-label{display:none}.brand-name small{font-size:9px}.mode-copy h3{font-size:19px}.mode-card{gap:9px;padding:12px}.category-pill{font-size:10px}.answer{gap:9px;padding:10px}.answer-mark{width:14px}.letter{width:28px;height:28px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 .category-quiz{--mode:var(--quiz);--mode-bg:var(--quiz-bg)}
+
+/* Spoločný výber tém */
+.topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.topic-card{display:flex;flex-direction:column;min-width:0;gap:12px;padding:clamp(20px,3vw,30px);border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+.topic-card:hover{border-color:var(--practice);transform:translateY(-2px)}
+.topic-card-top,.topic-card-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.topic-number{font-size:12px;font-weight:750;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}
+.topic-total{font-weight:650;font-size:12px;color:var(--muted);text-align:right}
+.topic-card h2{font-size:clamp(24px,3.8vw,33px);letter-spacing:-.045em;line-height:1.13;margin:0}
+.topic-description{color:var(--muted);font-size:15px;margin:0;flex:1}
+.topic-progress{margin:0;color:var(--muted);font-size:13px;font-weight:650}
+.topic-card-bottom{padding-top:14px;border-top:1px solid var(--line)}
+.topic-counts{display:flex;flex-wrap:wrap;gap:6px}
+.topic-counts span{background:var(--mode-bg);color:var(--mode);padding:4px 8px;border-radius:5px;font-weight:650;font-size:11px;white-space:nowrap}
+.topic-card .mode-arrow{flex:none;color:var(--practice)}
+.topic-back{display:inline-block}
+@media(max-width:720px){.topic-grid{grid-template-columns:1fr}}

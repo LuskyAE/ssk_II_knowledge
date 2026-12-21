@@ -418,5 +418,459 @@ window.SSK_TOPICS = [
         "alt": "Projekčná plocha široká 6 m a vysoká 1 m, pomer strán 6 : 1."
       }
     ]
+  },
+  {
+    "id": "02",
+    "title": "Frame rate a metódy snímania",
+    "description": "Snímková frekvencia, filmová projekcia, prekladané snímanie a HFR.",
+    "version": "2.0-pilot.1",
+    "questions": [
+      {
+        "id": "v2-02-A01",
+        "category": "quiz",
+        "question": "Čo udáva snímková frekvencia?",
+        "answers": [
+          "Počet snímok za sekundu",
+          "Počet snímok v celom klipe",
+          "Čas expozície jednej snímky",
+          "Počet obrazových riadkov v snímke"
+        ],
+        "correct": 0,
+        "explanation": "Snímková frekvencia počíta snímky v jednotke času. Údaj o pixeloch opisuje rozlíšenie."
+      },
+      {
+        "id": "v2-02-A02",
+        "category": "quiz",
+        "question": "Ktorý jav si všimneš, keď sa vhodne načasované obrázky bodov javia ako pohybujúce sa?",
+        "answers": [
+          "Blikanie bez pohybu",
+          "Zdanlivý pohyb",
+          "Prekladanie riadkov",
+          "Rozmazanie počas expozície"
+        ],
+        "correct": 1,
+        "explanation": "Vhodná zmena polohy obrazcov medzi snímkami môže vyvolať dojem pohybu."
+      },
+      {
+        "id": "v2-02-A03",
+        "category": "quiz",
+        "question": "Ktorá súčiastka filmového projektora preruší svetlo počas posunu pásu?",
+        "answers": [
+          "Objektív",
+          "Cievka",
+          "Uzávierka",
+          "Zotrvačník"
+        ],
+        "correct": 2,
+        "explanation": "Uzávierka dočasne zakryje svetlo. Objektív premieta snímku, keď je pás v správnej polohe."
+      },
+      {
+        "id": "v2-02-A04",
+        "category": "quiz",
+        "question": "Ako sa používa hodnota 16 fps pri preberaní nemého filmu?",
+        "answers": [
+          "Ako jediná povolená rýchlosť všetkých nemých filmov",
+          "Ako počet zábleskov pri každej projekcii",
+          "Ako pravidlo pre moderné zvukové filmy",
+          "Ako príklad rýchlosti projekcie"
+        ],
+        "correct": 3,
+        "explanation": "Rýchlosť nemých filmov sa líšila. Hodnota 16 fps tu umožňuje vysvetliť činnosť uzávierky."
+      },
+      {
+        "id": "v2-02-A05",
+        "category": "quiz",
+        "question": "Pri 16 fps projektor osvetlí každú snímku trikrát. Koľko zábleskov vytvorí za sekundu?",
+        "answers": [
+          "48",
+          "32",
+          "16",
+          "64"
+        ],
+        "correct": 0,
+        "explanation": "Počet zábleskov je počet snímok krát počet osvetlení jednej snímky. 16 × 3 = 48."
+      },
+      {
+        "id": "v2-02-A06",
+        "category": "quiz",
+        "question": "Aká snímková frekvencia sa ustálila pri 35 mm zvukovom filme?",
+        "answers": [
+          "16 fps",
+          "24 fps",
+          "29,97 fps",
+          "48 fps"
+        ],
+        "correct": 1,
+        "explanation": "Pri 35 mm zvukovom filme sa ustálilo 24 rôznych snímok za sekundu."
+      },
+      {
+        "id": "v2-02-A07",
+        "category": "quiz",
+        "question": "Čo pomohla zabezpečiť stabilná rýchlosť pri zvukovom filme?",
+        "answers": [
+          "Oddelenie zvukovej stopy od obrazu",
+          "Presný formát každej obrazovej snímky",
+          "Časový súlad obrazu a zvuku",
+          "Viac zábleskov pri rovnakom počte snímok"
+        ],
+        "correct": 2,
+        "explanation": "Rovnomerné časovanie pomáha tomu, aby zvuk ostával zosúladený s obrazom."
+      },
+      {
+        "id": "v2-02-A08",
+        "category": "quiz",
+        "question": "Čo znamená p v označení 25p?",
+        "answers": [
+          "Prekladané snímanie",
+          "Párne pole",
+          "Premietaciu uzávierku",
+          "Progresívne snímanie"
+        ],
+        "correct": 3,
+        "explanation": "Písmeno p označuje progressive, teda progresívne snímanie celých snímok."
+      },
+      {
+        "id": "v2-02-A09",
+        "category": "quiz",
+        "question": "Čo obsahuje jedno pole prekladaného obrazu?",
+        "answers": [
+          "Jednu zo skupín striedavých obrazových riadkov",
+          "Všetky riadky celej snímky naraz",
+          "Len farebnú zložku celej snímky",
+          "Ľavú alebo pravú polovicu obrazu"
+        ],
+        "correct": 0,
+        "explanation": "Polia sa striedajú po obrazových riadkoch. Každé pokrýva približne polovicu riadkov."
+      },
+      {
+        "id": "v2-02-A10",
+        "category": "quiz",
+        "question": "Koľko polí za sekundu má signál 50i podľa označenia použitého na hodine?",
+        "answers": [
+          "25",
+          "50",
+          "100",
+          "60"
+        ],
+        "correct": 1,
+        "explanation": "V tejto konvencii číslo 50 vyjadruje frekvenciu polí."
+      },
+      {
+        "id": "v2-02-A11",
+        "category": "quiz",
+        "question": "Koľko prekladaných snímok za sekundu spolu tvorí 50 polí?",
+        "answers": [
+          "50",
+          "100",
+          "25",
+          "12,5"
+        ],
+        "correct": 2,
+        "explanation": "Dve polia tvoria jednu prekladanú snímku. 50 ÷ 2 = 25."
+      },
+      {
+        "id": "v2-02-A12",
+        "category": "quiz",
+        "question": "Čo pri staršom prekladanom klipe označuje nastavenie poradia polí v strihovom programe?",
+        "answers": [
+          "Ktorá celá snímka sa má prehrať ako prvá.",
+          "Ktorý obrazový riadok sa má orezať.",
+          "Koľko celých snímok je v klipe za sekundu.",
+          "Ktoré pole sa má spracovať ako prvé."
+        ],
+        "correct": 3,
+        "explanation": "Poradie polí určuje, ktoré z dvojice polí sa pri spracovaní prekladaného obrazu berie ako prvé."
+      },
+      {
+        "id": "v2-02-A13",
+        "category": "quiz",
+        "question": "Aký bol dôvod na využitie prekladania v klasickej televízii?",
+        "answers": [
+          "Častejšie obnovovať časti obrazu bez prenosu celej snímky pri každom kroku.",
+          "Prenášať celé snímky dvakrát častejšie pri rovnakom počte prenesených riadkov.",
+          "Zvýšiť rozlíšenie každého poľa pri rovnakom počte riadkov.",
+          "Obmedziť obnovovanie obrazu na jeden časový krok za snímku."
+        ],
+        "correct": 0,
+        "explanation": "Prekladanie umožnilo častejšie vysielať časti obrazu bez prenosu celej snímky pri každom obnovení."
+      },
+      {
+        "id": "v2-02-A14",
+        "category": "quiz",
+        "question": "Ktorá dvojica udáva snímkovú frekvenciu pôvodného čiernobieleho NTSC a farebného NTSC v tomto poradí?",
+        "answers": [
+          "Približne 29,97 fps a 30 fps",
+          "30 fps a približne 29,97 fps",
+          "30 fps a 25 fps",
+          "60 fps a približne 59,94 fps"
+        ],
+        "correct": 1,
+        "explanation": "Pôvodný čiernobiely NTSC používal 30 snímok za sekundu. Pri farebnom NTSC je to približne 29,97 snímky za sekundu. Hodnoty 60 a 59,94 vyjadrujú frekvenciu polí."
+      },
+      {
+        "id": "v2-02-A15",
+        "category": "quiz",
+        "question": "Ktorá hodnota patrí k typickému európskemu PAL použitému v zošite?",
+        "answers": [
+          "24 fps",
+          "29,97 fps",
+          "25 fps",
+          "50 prekladaných snímok za sekundu"
+        ],
+        "correct": 2,
+        "explanation": "V tomto systéme je 50 polí/s, ktoré tvoria 25 snímok/s."
+      },
+      {
+        "id": "v2-02-A16",
+        "category": "quiz",
+        "question": "Čo označuje HFR pri videu?",
+        "answers": [
+          "Vyššie priestorové rozlíšenie každej snímky",
+          "Vyššiu hlasitosť zvukovej stopy",
+          "Väčšiu šírku obrazovky",
+          "Vyššiu snímkovú frekvenciu oproti bežnej v danom použití"
+        ],
+        "correct": 3,
+        "explanation": "HFR znamená high frame rate. Hovorí o počte snímok za sekundu v porovnaní s bežnou frekvenciou daného použitia."
+      },
+      {
+        "id": "v2-02-A17",
+        "category": "quiz",
+        "question": "Ktorý parameter priamo opisuje, ako dlho sa pri snímaní zbiera svetlo pre jednu snímku?",
+        "answers": [
+          "Čas expozície",
+          "Pomer strán",
+          "Počet snímok v celom klipe",
+          "Počet riadkov v poli"
+        ],
+        "correct": 0,
+        "explanation": "Čas expozície udáva čas, počas ktorého sa svetlo zaznamenáva v jednej snímke."
+      },
+      {
+        "id": "v2-02-B01",
+        "category": "practice",
+        "question": "Pri skúške filmového projektora vidno na plátne pohyb pásu medzi dvoma snímkami. Ktorá porucha to vysvetľuje?",
+        "answers": [
+          "Uzávierka vynechá druhý záblesk pri stojacom páse.",
+          "Uzávierka prepustí svetlo počas presunu pásu.",
+          "Pás sa pohybuje pomalšie a uzávierka počas posunu svetlo zakrýva.",
+          "Uzávierka na chvíľu zakryje nehybnú snímku."
+        ],
+        "correct": 1,
+        "explanation": "Posun pásu má prebiehať v tme. Keď uzávierka počas posunu prepustí svetlo, na plátno sa premietne aj pohyb pásu.",
+        "title": "Kontrola projektora"
+      },
+      {
+        "id": "v2-02-B02",
+        "category": "practice",
+        "question": "Zvuková značka má v sekvencii 24 fps zaznieť štvrtinu sekundy pred strihom. Kde ju umiestniš?",
+        "answers": [
+          "6 snímok za strih",
+          "8 snímok pred strih",
+          "6 snímok pred strih",
+          "4 snímky pred strih"
+        ],
+        "correct": 2,
+        "explanation": "Štvrtina sekundy pri 24 fps je 6 snímok. Značka má byť pred strihom.",
+        "title": "Príchod zvuku"
+      },
+      {
+        "id": "v2-02-B03",
+        "category": "practice",
+        "question": "V Premiere Pro porovnávaš klipy 25p a 50i. Ako sa líši ich spôsob snímania?",
+        "answers": [
+          "Oba zachytávajú 25 celých progresívnych snímok za sekundu.",
+          "25p zachytáva 25 polí za sekundu, 50i zachytáva 50 celých snímok.",
+          "25p zachytáva 25 celých snímok za sekundu, 50i strieda 25 polí za sekundu.",
+          "25p zachytáva 25 celých snímok za sekundu, 50i strieda 50 polí za sekundu."
+        ],
+        "correct": 3,
+        "explanation": "Pri progresívnom snímaní je jednotkou celá snímka. Pri 50i je to 50 polí tvoriacich 25 prekladaných snímok.",
+        "title": "Televízia a elektronické fps"
+      },
+      {
+        "id": "v2-02-B04",
+        "category": "practice",
+        "question": "Pri kontrole prekladaného záznamu vidíš v dvoch po sebe idúcich poliach loptu na rôznych miestach. Prečo?",
+        "answers": [
+          "Polia zachytili loptu v rôznych časových okamihoch.",
+          "Polia zachytili ten istý okamih a rozdelili obraz na ľavú a pravú polovicu.",
+          "Každé pole má iný pomer strán, preto sa lopta posunula.",
+          "Druhé pole opakuje tie isté riadky aj polohu lopty z prvého."
+        ],
+        "correct": 0,
+        "explanation": "Pri bežnom prekladaní polia vzniknú postupne a obsahujú striedavé riadky. Lopta sa medzi nimi stihne posunúť.",
+        "title": "Lopta v prekladanom zázname",
+        "support": {
+          "headers": [
+            "Pole",
+            "Riadky snímky",
+            "Poloha lopty"
+          ],
+          "rows": [
+            [
+              "1",
+              "1, 3, 5…",
+              "Vľavo od čiary"
+            ],
+            [
+              "2",
+              "2, 4, 6…",
+              "Vpravo od čiary"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-02-B05",
+        "category": "practice",
+        "question": "V archíve kontroluješ popisy dvoch televíznych záznamov. Ktorá dvojica údajov je správna?",
+        "answers": [
+          "Čiernobiely: 30 polí/s. Farebný: približne 59,94 snímky/s.",
+          "Čiernobiely: 30 snímok/s. Farebný: približne 59,94 polí/s.",
+          "Čiernobiely: približne 29,97 snímky/s. Farebný: 60 polí/s.",
+          "Čiernobiely: 60 snímok/s. Farebný: približne 29,97 poľa/s."
+        ],
+        "correct": 1,
+        "explanation": "Pri pôvodnom čiernobielom NTSC tvorí 60 polí 30 snímok za sekundu. Pri farebnom NTSC tvorí približne 59,94 poľa približne 29,97 snímky za sekundu.",
+        "title": "Archívne záznamy NTSC"
+      },
+      {
+        "id": "v2-02-B06",
+        "category": "practice",
+        "question": "Dve kamery snímajú pri rovnakom fps a rovnaký pohyb. Ktorá zmena typicky zmenší pohybové rozmazanie v jednej snímke?",
+        "answers": [
+          "Dlhší čas expozície",
+          "Viac riadkov v obrazovom poli",
+          "Kratší čas expozície",
+          "Väčší pomer šírky k výške"
+        ],
+        "correct": 2,
+        "explanation": "Pri kratšej expozícii prejde objekt v rámci jednej snímky menšiu vzdialenosť.",
+        "title": "Vysoký frame rate"
+      },
+      {
+        "id": "v2-02-B07",
+        "category": "practice",
+        "question": "Záznam pri 48 fps prehráš pri 24 fps tak, že použiješ každú zdrojovú snímku práve raz. Ako dlho sa prehrá jedna sekunda pôvodnej akcie?",
+        "answers": [
+          "1 sekundu",
+          "Pol sekundy",
+          "4 sekundy",
+          "2 sekundy"
+        ],
+        "correct": 3,
+        "explanation": "48 zdrojových snímok pri rýchlosti 24 snímok za sekundu zaberie 2 sekundy.",
+        "title": "Vysoký frame rate"
+      },
+      {
+        "id": "v2-02-C01",
+        "category": "master",
+        "question": "Dva projektory ukazujú film pri rozdielnych fps. Ako sa porovnajú počty zábleskov a rôznych snímok za sekundu?",
+        "answers": [
+          "Oba dajú 48 zábleskov/s. B ukáže viac rôznych snímok.",
+          "Oba dajú 48 zábleskov/s. A ukáže viac rôznych snímok.",
+          "A dá viac zábleskov/s. Oba ukážu rovnaký počet rôznych snímok.",
+          "B dá viac zábleskov/s aj viac rôznych snímok."
+        ],
+        "correct": 0,
+        "explanation": "Pri A je to 16 × 3 = 48 zábleskov za sekundu. Pri B je to 24 × 2 = 48. B však ukáže 24 rôznych snímok za sekundu a A iba 16.",
+        "title": "Dva projektory",
+        "support": {
+          "headers": [
+            "Projektor",
+            "Rôzne snímky za sekundu",
+            "Záblesky na snímku"
+          ],
+          "rows": [
+            [
+              "A",
+              "16",
+              "3"
+            ],
+            [
+              "B",
+              "24",
+              "2"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-02-C02",
+        "category": "master",
+        "question": "Porovnávaš záznam pohybu v 50i a v 25p. Aký je odstup medzi po sebe idúcimi poľami 50i a medzi po sebe idúcimi celými snímkami 25p?",
+        "answers": [
+          "50i: 40 ms. 25p: 20 ms.",
+          "50i: 20 ms. 25p: 40 ms.",
+          "V oboch prípadoch 20 ms.",
+          "V oboch prípadoch 40 ms."
+        ],
+        "correct": 1,
+        "explanation": "Pri 50i je medzi dvoma záznamami polí 1/50 s, teda 20 ms. Pri 25p je medzi celými snímkami 1/25 s, teda 40 ms.",
+        "title": "Časový odstup záznamu"
+      },
+      {
+        "id": "v2-02-C03",
+        "category": "master",
+        "question": "O koľko sa pri zavedení farby približne zmenili frekvencie polí aj snímok NTSC a čo sa stalo s ich pomerom?",
+        "answers": [
+          "Polia klesli o 0,1 % a snímky o 1 %. Pomer ostal 2 : 1.",
+          "Obe klesli približne o 1 %. Pomer ostal 2 : 1.",
+          "Obe klesli približne o 0,1 %. Pomer polí k snímkam ostal 2 : 1.",
+          "Klesla len frekvencia polí. Pomer sa preto zmenil."
+        ],
+        "correct": 2,
+        "explanation": "Pokles snímkovej frekvencie je približne 0,03 ÷ 30 = 0,001, teda 0,1 %. Pri poliach dostaneme 0,06 ÷ 60 = 0,001. Dve polia stále tvoria jednu snímku.",
+        "title": "Zmena časovania NTSC",
+        "support": {
+          "headers": [
+            "Systém",
+            "Snímky za sekundu",
+            "Polia za sekundu"
+          ],
+          "rows": [
+            [
+              "Čiernobiely NTSC",
+              "30",
+              "60"
+            ],
+            [
+              "Farebný NTSC",
+              "≈ 29,97",
+              "≈ 59,94"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-02-C04",
+        "category": "master",
+        "question": "Dve kamery snímajú ten istý pohyb z rovnakého miesta. Majú rovnaký čas expozície a kamera B má vyššie fps. Čo z toho vyplýva?",
+        "answers": [
+          "B zachytí viac okamihov za sekundu. Jej snímky budú vždy menej rozmazané.",
+          "B zachytí rovnaký počet okamihov za sekundu. Jej snímky budú menej rozmazané.",
+          "B zachytí menej okamihov za sekundu. Rozmazanie snímky zostane rovnaké.",
+          "B zachytí viac okamihov za sekundu. Rozmazanie jednej snímky nemusí byť menšie."
+        ],
+        "correct": 3,
+        "explanation": "Vyššie fps skráti odstup medzi snímkami. Rozmazanie v jednej snímke závisí od toho, o koľko sa objekt pohne počas jej expozície.",
+        "title": "Vyššie fps pri rovnakej expozícii"
+      },
+      {
+        "id": "v2-02-C05",
+        "category": "master",
+        "question": "Ktorú frekvenciu snímania zvolíš pre presne polovičnú rýchlosť v sekvencii 25p, ak musíš použiť každú zdrojovú snímku práve raz?",
+        "answers": [
+          "50 fps",
+          "48 fps",
+          "60 fps",
+          "120 fps"
+        ],
+        "correct": 0,
+        "explanation": "Sekunda záznamu pri 50 fps obsahuje 50 snímok. Pri prehratí 25 snímok za sekundu zaberú 2 sekundy, čo dá polovičnú rýchlosť.",
+        "title": "Spomalený záber v strihu"
+      }
+    ]
   }
 ];

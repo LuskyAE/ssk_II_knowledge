@@ -2,7 +2,11 @@
 import json,re
 from pathlib import Path
 p=Path(__file__).resolve().parent
-topics=[json.loads(f.read_text(encoding="utf-8")) for f in sorted((p/"data").glob("*.json"))]
+# Add only reviewed v2 chapters here. Legacy JSON files in the GitHub repo are ignored.
+enabled = ("01_video_standardy.json", "02_frame_rate.json")
+topics=[json.loads((p/"data"/name).read_text(encoding="utf-8")) for name in enabled]
+assert len({t["id"] for t in topics})==len(topics)
+assert all(t["version"].startswith("2.") for t in topics)
 assert topics
 for t in topics:
     assert len({q["id"] for q in t["questions"]})==len(t["questions"])
@@ -14,7 +18,7 @@ html=(p/"index.html").read_text(encoding="utf-8")
 html=html.replace('<link rel="stylesheet" href="style.css">','<style>\n'+(p/"style.css").read_text(encoding="utf-8")+'\n</style>')
 html=html.replace('  <script defer src="data/topics.js"></script>\n  <script defer src="app.js"></script>','')
 html=html.replace('</body>','<script>\n'+bundle+'\n'+(p/"app.js").read_text(encoding="utf-8")+'\n</script>\n</body>')
-out=p.parent/"deliverables"/"SSK_II_Knowledge_v2.0_pilot.html"
+out=p.parent/"deliverables"/"SSK_II_Knowledge_v2.0.2_Temy_01_02.html"
 out.parent.mkdir(exist_ok=True)
 out.write_text(html,encoding="utf-8")
 print(out)

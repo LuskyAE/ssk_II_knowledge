@@ -10,8 +10,8 @@ const modeById=id=>MODES.find(m=>m.id===id);
 const allTopics=window.SSK_TOPICS||[];
 const params=new URLSearchParams(location.search);
 const requested=params.get('tema');
-const topic=allTopics.find(t=>t.id===requested)||(!requested?allTopics[0]:null);
-const screens=['dashboard','quiz','result','unavailable'];
+const topic=allTopics.find(t=>t.id===requested)||null;
+const screens=['portal','dashboard','quiz','result','unavailable'];
 const storePrefix='ssk-ii-knowledge-v2-pilot';
 let currentScreen='',category=null,session=[],attempts=[],index=0,selected=false,runFull=false,progress={},masterEarned=false,storageAvailable=true;
 const storeKey=topic?storePrefix+':topic:'+topic.id:storePrefix;
@@ -35,9 +35,23 @@ function renderDashboard(){const n=topic.questions.length,good=topic.questions.f
  for(const m of MODES){const list=qList(m.id),k=list.filter(q=>progress[q.id]?.last===true).length;const btn=node('button','mode-card category-'+m.id);btn.type='button';btn.dataset.mode=m.id;const icon=node('span','mode-icon');icon.append(svgIcon(m.icon));const copy=node('div','mode-copy');copy.append(node('p','mode-count',list.length+' '+m.unit),node('h3','',m.name),node('p','',m.description));const arrow=node('span','mode-arrow','→');arrow.setAttribute('aria-hidden','true');btn.append(icon,copy,arrow);btn.onclick=()=>launch(m.id,list,true);$('modeCards').append(btn);
  const row=node('div','category-'+m.id),label=node('div','progress-line'),bar=node('div','bar'),fill=node('div');label.append(node('span','',m.short),node('span','',k+' / '+list.length));fill.style.width=k/list.length*100+'%';bar.append(fill);row.append(label,bar);$('progressRows').append(row)}
  const badge=$('masterBadge');badge.classList.toggle('earned',masterEarned);badge.replaceChildren(node('span','',masterEarned?'★':'☆'));const copy=node('div');copy.append(node('b','',masterEarned?'MASTER zvládnutý':'MASTER výzva'),node('small','',masterEarned?'Dosiahol si 5 / 5 v jednom pokuse.':'Získaj všetkých 5 v jednom pokuse.'));badge.append(copy);$('resetProgress').disabled=!seen&&!masterEarned;$('storageNote').textContent=storageAvailable?'Pokrok je uložený iba v tomto prehliadači. Počíta sa posledná odpoveď na každú otázku.':'Prehliadač neumožňuje uložiť pokrok. Výsledky sa zachovajú iba počas tejto návštevy.'}
+function renderPortal(){
+ const cards=$('topicCards');cards.replaceChildren();
+ for(const t of allTopics.filter(validate)){
+  const a=node('a','topic-card');a.setAttribute('href','?tema='+encodeURIComponent(t.id));
+  const top=node('div','topic-card-top');top.append(node('span','topic-number','Téma '+t.id),node('span','topic-total',t.questions.length+' otázok a úloh'));
+  const counts=node('div','topic-counts');for(const mode of MODES){counts.append(node('span','category-'+mode.id,mode.short+' · '+t.questions.filter(q=>q.category===mode.id).length))}
+  const bottom=node('div','topic-card-bottom');bottom.append(counts,node('span','mode-arrow','→'));
+  const saved=read(storePrefix+':topic:'+t.id,{});const correct=t.questions.filter(q=>saved?.progress?.[q.id]?.last===true).length;
+  const progress=node('p','topic-progress',correct?('Môj pokrok: '+correct+' / '+t.questions.length+' správne'):'Zatiaľ bez správnych odpovedí');
+  a.append(top,node('h2','',t.title),node('p','topic-description',t.description||''),progress,bottom);cards.append(a)
+ }
+ if(!cards.children.length){show('unavailable','missingTitle');return}
+ document.title='SSK II Knowledge – Výber témy';show('portal','portalTitle')
+}
 function dashboard(){if(!topic){show('unavailable','missingTitle');return}renderDashboard();show('dashboard','topicTitle')}
 function tryLeave(){if(currentScreen==='quiz'&&attempts.length<session.length&&!confirm('Ukončiť precvičovanie? Doterajšie odpovede zostanú uložené.'))return;dashboard()}
-$('homeButton').onclick=tryLeave;$('exitQuiz').onclick=tryLeave;$('resultBack').onclick=dashboard;$('chooseMode').onclick=dashboard;
+$('homeButton').onclick=()=>{if(currentScreen==='portal')return;if(currentScreen==='quiz'&&attempts.length<session.length&&!confirm('Ukončiť precvičovanie? Doterajšie odpovede zostanú uložené.'))return;location.href='?';};$('exitQuiz').onclick=tryLeave;$('resultBack').onclick=dashboard;$('chooseMode').onclick=dashboard;
 $('resetProgress').onclick=()=>{if(confirm('Naozaj chceš vynulovať pokrok vo všetkých troch kategóriách tejto témy?')){progress={};masterEarned=false;save();renderDashboard()}};
 function launch(id,questions,full){if(!questions.length)return;category=id;runFull=full;session=shuffle(questions).map(q=>({q,opts:shuffle(q.answers.map((text,i)=>({text,i})))}));attempts=[];index=0;selected=false;show('quiz');renderQuestion()}
 function makeSupport(q){const frag=document.createDocumentFragment();if(q.support){const t=node('table','question-support');const cap=node('caption','','Podklad k otázke');t.append(cap);const head=t.createTHead().insertRow();for(const s of q.support.headers){const th=node('th','',s);th.scope='col';head.append(th)}const body=t.createTBody();for(const row of q.support.rows){const tr=body.insertRow();row.forEach((v,i)=>{const c=node(i===0?'th':'td','',v);if(!i)c.scope='row';tr.append(c)})}frag.append(t)}
@@ -54,4 +68,4 @@ $('next').onclick=()=>{if(!selected)return;if(index===session.length-1)finish();
 function finish(){const n=attempts.length,g=attempts.filter(a=>a.ok).length,wrong=attempts.filter(a=>!a.ok);modePill($('resultMode'),category);$('resultPct').textContent=Math.round(g/n*100)+' %';$('resultCount').textContent=g+' / '+n+' správne';$('resultHeadline').textContent=g===n?'Výborne, bez chyby!':g/n>=.8?'Veľmi dobrý výsledok.':'Každá chyba je príležitosť učiť sa.';$('resultMessage').textContent=g===n?'Vráť sa k téme neskôr alebo si vyskúšaj inú kategóriu.':'Pozri si vysvetlenia a zopakuj otázky, ktoré ti robili problém.';$('resultAchievement').hidden=!(category==='master'&&runFull&&g===n);$('repeatWrong').disabled=!wrong.length;$('review').replaceChildren();for(const a of [...wrong,...attempts.filter(a=>a.ok)]){const d=node('details');d.open=!a.ok;const s=node('summary',a.ok?'status-good':'status-bad',(a.ok?'✓ ':'✕ ')+a.q.question);d.append(s,makeSupport(a.q),node('p','','Tvoja odpoveď: '+a.chosen),node('p','','Správna odpoveď: '+a.q.answers[a.q.correct]),node('p','subtle',a.q.explanation));$('review').append(d)}show('result','resultHeading')}
 $('repeatWrong').onclick=()=>launch(category,attempts.filter(a=>!a.ok).map(a=>a.q),false);$('repeatAll').onclick=()=>launch(category,qList(category),true);
 themeInit();
-if(!topic||!validate(topic)){if(topic)$('missingTitle').textContent='Otázky sa nepodarilo načítať';show('unavailable','missingTitle')}else{document.title=topic.title+' – SSK II Knowledge';$('topicCode').textContent='Téma '+topic.id+' · Pracovný zošit';$('topicTitle').replaceChildren(document.createTextNode(topic.title),node('span','','.'));$('topicDescription').textContent='Skontroluj si vedomosti a vyskúšaj, ako ich vieš použiť.';readProgress();dashboard()}
+if(requested===null||requested===''){renderPortal()}else if(!topic||!validate(topic)){if(topic)$('missingTitle').textContent='Otázky sa nepodarilo načítať';show('unavailable','missingTitle')}else{document.title=topic.title+' – SSK II Knowledge';$('topicCode').textContent='Téma '+topic.id+' · Pracovný zošit';$('topicTitle').replaceChildren(document.createTextNode(topic.title),node('span','','.'));$('topicDescription').textContent='Skontroluj si vedomosti a vyskúšaj, ako ich vieš použiť.';readProgress();dashboard()}

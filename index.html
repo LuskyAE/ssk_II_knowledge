@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="SSK II Knowledge – interaktívne precvičovanie učiva Video štandardy.">
-  <title>SSK II Knowledge – Video štandardy</title>
+  <meta name="description" content="SSK II Knowledge – interaktívne precvičovanie teórie videa.">
+  <title>SSK II Knowledge – Výber témy</title>
   <link rel="stylesheet" href="style.css">
   <script defer src="data/topics.js"></script>
   <script defer src="app.js"></script>
@@ -13,12 +13,12 @@
 <body>
 <header class="site-header">
   <div class="header-inner">
-    <button class="brand" id="homeButton" type="button" aria-label="SSK II Knowledge – výber kategórie">
+    <button class="brand" id="homeButton" type="button" aria-label="SSK II Knowledge – všetky témy">
       <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5 20 12 7 19.5Z" fill="currentColor"/></svg></span>
       <span class="brand-name"><b>SSK II</b><small>KNOWLEDGE · TEÓRIA VIDEA</small></span>
     </button>
     <div class="header-actions">
-      <span class="pilot-label">PILOT v2.0</span>
+      <span class="pilot-label">PILOT v2.0.2</span>
       <button id="theme" type="button" class="icon-button" aria-label="Prepnúť tmavý režim" title="Prepnúť farebný režim">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path id="themeIcon" d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z"/></svg>
       </button>
@@ -26,10 +26,19 @@
   </div>
 </header>
 <main id="main">
+  <section id="portal" class="screen" hidden>
+    <div class="intro">
+      <p class="eyebrow"><span class="small-line"></span>SSK II · Druhý ročník</p>
+      <h1 id="portalTitle" tabindex="-1">Teória videa<span>.</span></h1>
+      <p class="lead">Vyber si učivo, ktoré si chceš precvičiť.</p>
+    </div>
+    <div id="topicCards" class="topic-grid"></div>
+  </section>
   <section id="unavailable" class="screen" hidden>
-    <div class="panel"><h1 id="missingTitle">Téma zatiaľ nie je dostupná</h1><p>V pilotnej verzii je dostupná iba kapitola Video štandardy.</p><a class="primary inline-link" href="?tema=01">Otvoriť Video štandardy</a></div>
+    <div class="panel"><h1 id="missingTitle">Téma zatiaľ nie je dostupná</h1><p>Táto téma zatiaľ nie je súčasťou tejto verzie.</p><a class="primary inline-link" href="?">Zobraziť dostupné témy</a></div>
   </section>
   <section id="dashboard" class="screen" hidden>
+    <a class="text-button topic-back" href="?">← Všetky témy</a>
     <div class="intro">
       <p class="eyebrow"><span class="small-line"></span><span id="topicCode">Téma 01 · Pracovný zošit</span></p>
       <h1 id="topicTitle" tabindex="-1">Video štandardy<span>.</span></h1>
@@ -86,6 +95,6 @@
   </section>
   <noscript><div class="panel"><h1>Prehliadač potrebuje JavaScript</h1><p>Povoľ JavaScript a otvor stránku znova.</p></div></noscript>
 </main>
-<footer><span>SSK II Knowledge · v2.0 pilot</span><span>Bez registrácie · Pokrok v zariadení</span></footer>
+<footer><span>SSK II Knowledge · v2.0.2 pilot</span><span>Bez registrácie · Pokrok v zariadení</span></footer>
 </body>
 </html>

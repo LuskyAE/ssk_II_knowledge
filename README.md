@@ -1,32 +1,46 @@
-# SSK II Knowledge v2.0 – pilot 01
-Pracovný prototyp, nie produkčné vydanie. Schválený obsah: Video štandardy, 29 otázok
-(17 Príprava na kvíz, 7 Vedomosti v praxi, 5 MASTER).
+# SSK II Knowledge v2.0.2 – témy 01 a 02
 
-## Rýchle vyskúšanie
-- Samostatný súbor `SSK_II_Knowledge_v2.0_pilot.html` obsahuje celý prototyp. Stiahni ho a otvor priamo v prehliadači (nepoužívaj iba textový náhľad).
-- Zdrojový ZIP rozbaľ do samostatného adresára a otvor `index.html`. Súbory musia zostať v rovnakej štruktúre.
-- Pilot štartuje v kapitole 01. Priame URL `?tema=01` je zachované. Neznáma kapitola zobrazí informáciu o pilotnej dostupnosti.
-- Pokrok sa eviduje podľa poslednej odpovede na každú otázku. MASTER ocenenie sa získa pri 5/5 v jednom kompletnom pokuse, nie opakovaním jednotlivých chýb.
-- Pri vypnutom úložisku sa výsledky uchovajú iba do obnovenia/zatvorenia stránky. Pri otvorení z lokálneho súboru závisí dostupnosť localStorage od prehliadača. Pokrok z v0.1.2 sa nemigruje: pilot používa vlastný oddelený kľúč.
+Aktualizácia pilotu, spoločný portál pre dve témy:
+- 01 Video štandardy: 17 otázok na kvíz, 7 praktických úloh, 5 MASTER.
+- 02 Frame rate a metódy snímania: 17 otázok na kvíz, 7 praktických úloh, 5 MASTER.
 
-## Zdrojový kód
-- `index.html` – rozhranie a obrazovky
-- `style.css` – štýly a responzívny layout, nadväzuje na pôvodnú vizuálnu identitu
-- `app.js` – režimy, premiešavanie otázok i odpovedí, vyhodnotenie, opakovanie, pokrok
-- `data/01_video_standardy.json` – jediný zdroj otázok (ID v2-01-A01 až C05)
-- `data/topics.js` – vygenerovaný balík pre offline prevádzku bez fetch
-- `build.py` – po zmene JSON, CSS alebo JS spusti `python3 build.py`. Vygeneruje dátový JS balík a offline HTML do zložky deliverables vedľa zdrojového priečinka.
-- `test_logic.cjs` – `node test_logic.cjs`: automatický test logiky s minimálnym DOM modelom.
+Znenie otázok zostalo nezmenené: téma 01 je pôvodný pilot; téma 02 je súbor
+prevzatý z aktuálneho GitHub repozitára 21. 12. 2026.
+
+## Aktualizácia GitHub Pages
+
+1. Rozbaľ ZIP. Súbory a priečinok data nahraj **do koreňa existujúceho
+   repozitára**, nie do nového podpriečinka. Nahraj ich spoločne a potvrď
+   prepísanie existujúceho index.html, app.js, style.css a data/topics.js.
+2. Commitni zmeny a počkaj na dokončenie nasadenia Pages.
+3. Skontroluj úvod a priame odkazy:
+   - https://luskyae.github.io/ssk_II_knowledge/
+   - https://luskyae.github.io/ssk_II_knowledge/?tema=01
+   - https://luskyae.github.io/ssk_II_knowledge/?tema=02
+
+Staré súbory JSON pre kapitoly 03–06 a pôvodný topics.json môžu v repozitári
+zostať. Nové rozhranie ich nenačítava. Build skript vyberá len explicitne
+povolené kapitoly 01 a 02. Keď pribudne ďalšia skontrolovaná kapitola, pridaj
+ju do zoznamu enabled v build.py a spusti python3 build.py. Nenahrávaj balík,
+ktorý obsahuje len novú tému – vždy generuj spoločný data/topics.js.
+
+## Súbory
+
+- index.html – spoločné rozhranie, výber tém a kategórií.
+- style.css, app.js – štýly a aplikácia.
+- data/01_video_standardy.json, data/02_frame_rate.json – zdrojové otázky.
+- data/topics.js – spoločný dátový balík obsahujúci obe témy.
+- build.py – generuje dátový balík a samostatný offline HTML súbor.
+- test_logic.cjs – automatická kontrola aplikačnej logiky.
+- README.md – tento návod.
+
+Pokrok sa eviduje podľa poslednej odpovede na otázku. Kľúče localStorage
+z pôvodného pilotu zostali zachované a sú oddelené pre jednotlivé témy.
+Dostupnosť úložiska pri otváraní lokálneho súboru závisí od prehliadača.
 
 ## Kontrola
-Logický test prešiel všetkými 29 otázkami, správnou aj nesprávnou odpoveďou, opakovaním
-chýb, vyhodnotením, získaním MASTER ocenenia, opätovným načítaním pokroku, prepínaním
-témy, odchodom z tréningu, resetom a neplatnou adresou témy.
-Neuskutočnil sa reálny vizuálny test v desktopovom ani mobilnom prehliadači, pretože
-binárka lokálneho Chromium nie je dostupná. Potrebné manuálne overenie.
 
-## Pred publikovaním
-Pôvodný GitHub Pages portál ponechaj nezmenený. ZIP je pripravený na samostatné pilotné
-testovanie, NIE na okamžité prepísanie existujúceho repozitára: obsahuje zatiaľ iba 01.
-Po schválení nového rozhrania a doplnení ďalších kapitol nasadíme produkčnú verziu
-s pôvodnými identifikátormi tém a QR adresami.
+node test_logic.cjs – úspešne otestovaných všetkých 58 otázok, zobrazenie
+oboch tém, QR trasy 01 a 02, premiešavanie odpovedí, vyhodnotenie, tréning
+chybných odpovedí, MASTER, nezávislý pokrok, reset a neplatné trasy.
+Reálny vizuálny test v prehliadači ešte nebol vykonaný.
