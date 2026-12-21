@@ -3,7 +3,7 @@ import json,re
 from pathlib import Path
 p=Path(__file__).resolve().parent
 # Add only reviewed v2 chapters here. Legacy JSON files in the GitHub repo are ignored.
-enabled = ("01_video_standardy.json", "02_frame_rate.json", "03_aspect_ratio.json", "04_kompresia.json", "05_formaty_kontajnery.json", "06_farebne_modely.json", "07_sdr_hdr.json", "08_scenar.json", "09_filmove_zabery.json")
+enabled = ("01_video_standardy.json", "02_frame_rate.json", "03_aspect_ratio.json", "04_kompresia.json", "05_formaty_kontajnery.json", "06_farebne_modely.json", "07_sdr_hdr.json", "08_scenar.json", "09_filmove_zabery.json", "10_techniky_strihu.json")
 topics=[json.loads((p/"data"/name).read_text(encoding="utf-8")) for name in enabled]
 assert len({t["id"] for t in topics})==len(topics)
 assert all(t["version"].startswith("2.") for t in topics)
@@ -20,7 +20,7 @@ html=(p/"index.html").read_text(encoding="utf-8")
 html=html.replace('<link rel="stylesheet" href="style.css">','<style>\n'+(p/"style.css").read_text(encoding="utf-8")+'\n</style>')
 html=html.replace('  <script defer src="data/topics.js"></script>\n  <script defer src="app.js"></script>','')
 html=html.replace('</body>','<script>\n'+bundle+'\n'+(p/"app.js").read_text(encoding="utf-8")+'\n</script>\n</body>')
-out=p.parent/"deliverables"/"SSK_II_Knowledge_v2.0.9_Temy_01_09.html"
+out=p.parent/"deliverables"/"SSK_II_Knowledge_v2.0.10_Temy_01_10.html"
 out.parent.mkdir(exist_ok=True)
 out.write_text(html,encoding="utf-8")
 print(out)

@@ -1,0 +1,455 @@
+{
+  "id": "10",
+  "title": "Techniky strihu",
+  "description": "Princípy strihu, strihová skladba, strih o podobnosti, odbočenia, krížový a paralelný strih, Jump Cut, Smash Cut, Invisible Cut, J-Cut a L-Cut.",
+  "version": "2.0-pilot.1",
+  "questions": [
+    {
+      "id": "v2-10-A01",
+      "category": "quiz",
+      "question": "Čo označuje pojem strihová skladba?",
+      "answers": [
+        "Usporiadanie záberov do logickej následnosti s ohľadom na filmový priestor a čas.",
+        "Nastavenie rovnakej dĺžky všetkých záberov pred natáčaním.",
+        "Výber veľkosti záberu a objektívu bez ohľadu na následné zábery.",
+        "Úpravu zvukovej hlasitosti jednotlivých scén."
+      ],
+      "correct": 0,
+      "explanation": "Strihová skladba určuje, ako sú zábery usporiadané a ako spolu vytvárajú zrozumiteľný dej. Poradie pritom môže ovplyvniť význam záberov.",
+      "source": "Prezentácia, sn. 5, 16–18; zošit, TypesOfEditing-01.jpg."
+    },
+    {
+      "id": "v2-10-A02",
+      "category": "quiz",
+      "question": "Čo podľa Murchových princípov strihu patrí medzi tri najdôležitejšie hľadiská, v poradí od najvyššej priority?",
+      "answers": [
+        "Príbeh, 3D priestor akcie, emócia.",
+        "Emócia, príbeh, rytmus.",
+        "Rytmus, ohnisko záujmu, príbeh.",
+        "2D priestor na plátne, emócia, rytmus."
+      ],
+      "correct": 1,
+      "explanation": "Murch dáva prednosť emócii, potom príbehu a rytmu. Zvyšné tri princípy sú ohnisko záujmu, 2D priestor na plátne a 3D priestor akcie. Ide o tvorivé vodidlá, nie o povinný matematický vzorec.",
+      "source": "Prezentácia, sn. 7–12; zošit, TypesOfEditing-01.jpg."
+    },
+    {
+      "id": "v2-10-A03",
+      "category": "quiz",
+      "question": "Čo strihač kontroluje pri princípe rytmu?",
+      "answers": [
+        "Najmä polohu objektov v reálnom priestore scény.",
+        "Najmä to, na ktorú stranu obrazu sa divák pozerá.",
+        "Dĺžku záberov a tempo strihov vzhľadom na emóciu a dej scény.",
+        "Najmä konzistentnosť smeru pohybu na obrazovke."
+      ],
+      "correct": 2,
+      "explanation": "Rytmus vzniká aj dĺžkou záberov a načasovaním strihov. Tempo má podporovať konkrétnu scénu, jej emóciu a príbeh. Ostatné možnosti opisujú priestor alebo ohnisko záujmu.",
+      "source": "Prezentácia, sn. 11–15; zošit, TypesOfEditing-01.jpg."
+    },
+    {
+      "id": "v2-10-A04",
+      "category": "quiz",
+      "question": "Ktorá otázka najlepšie vystihuje princíp ohniska záujmu (Eye Trace)?",
+      "answers": [
+        "Sedia postavy na rovnakom mieste v miestnosti?",
+        "Posúva táto scéna príbeh ďalej?",
+        "Zodpovedá tempo strihov tempu scény?",
+        "Kam sa divák pozerá tesne pred strihom a kam ho vedie nasledujúci záber?"
+      ],
+      "correct": 3,
+      "explanation": "Eye Trace zohľadňuje miesto na obrazovke, na ktoré sa sústreďuje pozornosť diváka, a jej prechod po strihu. Nejde priamo o fyzické rozmiestnenie postáv.",
+      "source": "Prezentácia, sn. 10–15; zošit, TypesOfEditing-01.jpg."
+    },
+    {
+      "id": "v2-10-A05",
+      "category": "quiz",
+      "question": "Ktoré priradenie správne vystihuje rozdiel medzi 2D priestorom na plátne a 3D priestorom akcie?",
+      "answers": [
+        "2D: smer pohybu na obrazovke; 3D: fyzické rozmiestnenie postáv a predmetov v scéne.",
+        "2D: skutočná vzdialenosť postáv; 3D: smer pohybu na obrazovke.",
+        "2D: dĺžka záberov; 3D: tempo hudby.",
+        "2D: emócia diváka; 3D: poloha jeho pohľadu na obrazovke."
+      ],
+      "correct": 0,
+      "explanation": "2D princíp sleduje zrozumiteľnú kompozíciu, smer pohybu a orientáciu na plátne. 3D princíp sleduje fyzické priestorové vzťahy vo svete scény.",
+      "source": "Prezentácia, sn. 13–15; zošit, TypesOfEditing-01.jpg."
+    },
+    {
+      "id": "v2-10-A06",
+      "category": "quiz",
+      "question": "Obraz záberu A sa okamžite nahradí obrazom záberu B bez prelínania alebo prechodu cez tmu. Ako sa nazýva základný spôsob ich spojenia?",
+      "answers": [
+        "Prelínačka.",
+        "Priamy strih (Cut).",
+        "Zatmievačka.",
+        "Roztmievačka."
+      ],
+      "correct": 1,
+      "explanation": "Pri priamom strihu nasleduje nový obraz bez postupného prechodu. Takto možno realizovať aj ďalšie techniky, ktoré strih rozlišujú podľa jeho účelu alebo obsahu.",
+      "source": "Prezentácia, sn. 19; zošit, TypesOfEditing-01.jpg."
+    },
+    {
+      "id": "v2-10-A07",
+      "category": "quiz",
+      "question": "Čo je základom grafickej podobnosti pri strihu o podobnosti (Graphic Match Cut)?",
+      "answers": [
+        "Rovnaká dĺžka dvoch záberov.",
+        "Zobrazenie dvoch akcií prebiehajúcich súčasne na rôznych miestach.",
+        "Podobný vizuálny tvar, kompozícia alebo obrazový prvok v oboch záberoch.",
+        "Predĺženie zvuku prvého záberu pod druhý obraz."
+      ],
+      "correct": 2,
+      "explanation": "Grafický Match Cut spája zábery na základe rozpoznateľnej obrazovej podobnosti. Zábery pritom nemusia zachytávať rovnaký predmet ani rovnaké miesto.",
+      "source": "Prezentácia, sn. 20–23; zošit, TypesOfEditing-01.jpg."
+    },
+    {
+      "id": "v2-10-A08",
+      "category": "quiz",
+      "question": "Ktoré priradenie zodpovedá druhom strihu o podobnosti podľa učiva?",
+      "answers": [
+        "Cutting on Action – podobnosť zvukov; Audio Match Cut – podobnosť pohybu.",
+        "Cutting on Action – grafická podobnosť; Audio Match Cut – zmena smeru pohľadu.",
+        "Cutting on Action – časový skok v zábere; Audio Match Cut – prechod cez tmu.",
+        "Cutting on Action – nadviazanie pohybu medzi zábermi; Audio Match Cut – podobnosť zvukov."
+      ],
+      "correct": 3,
+      "explanation": "Prezentácia rozlišuje grafickú, pohybovú a zvukovú podobnosť. Pri Cutting on Action môže jeden pohyb prirodzene pokračovať z iného uhla; pri Audio Match Cut zábery spája zvuková podobnosť.",
+      "source": "Prezentácia, sn. 20–23; zošit, TypesOfEditing-01.jpg."
+    },
+    {
+      "id": "v2-10-A09",
+      "category": "quiz",
+      "question": "Čím je typický odbočujúci záber (Cut Away) z hľadiska strihovej skladby?",
+      "answers": [
+        "Hlavná akcia sa dočasne preruší doplnkovým záberom a potom sa k nej obraz vráti.",
+        "Dva rôzne obrazy sa postupne prekrývajú.",
+        "Medzi dvoma zábermi sa zachová podobný tvar objektu.",
+        "Zvuk nasledujúceho záberu začne pred zmenou obrazu."
+      ],
+      "correct": 0,
+      "explanation": "Cut Away je odbočenie od hlavného záberu a návrat k nemu. Môže ukázať reakciu, súvisiaci detail, spomienku alebo doplniť informáciu.",
+      "source": "Prezentácia, sn. 24–25; zošit, TypesOfEditing-01.jpg."
+    },
+    {
+      "id": "v2-10-A10",
+      "category": "quiz",
+      "question": "Čo označuje doplnkový záber (Insert Shot) podľa učiva, ak posudzujeme jeho obsah a účel?",
+      "answers": [
+        "Záber, ktorého hlavnou vlastnosťou je dlhší čas bez strihu.",
+        "Záber detailu, ktorý dopĺňa informáciu alebo zvýrazňuje emóciu.",
+        "Záber inej akcie, ktorý musí prebiehať v rovnakom čase.",
+        "Záber, ktorého zvuk musí začať pred jeho obrazom."
+      ],
+      "correct": 1,
+      "explanation": "Insert Shot upriamuje pozornosť na detail s informačnou alebo emocionálnou funkciou. Takýto záber sa môže použiť aj ako odbočenie v hlavnej akcii, preto jeho obsah a použitie v skladbe rozlišujeme.",
+      "source": "Prezentácia, sn. 24–26; zošit, TypesOfEditing-01.jpg."
+    },
+    {
+      "id": "v2-10-A11",
+      "category": "quiz",
+      "question": "Podľa rozlíšenia v našom učive: aký je typický rozdiel medzi krížovým strihom (Cross Cut) a paralelným strihom (Parallel Editing)?",
+      "answers": [
+        "Cross Cut spája iba zvuky; Parallel Editing iba obrazy.",
+        "Cross Cut sa používa pri jednej akcii; Parallel Editing vyžaduje rovnaký záber.",
+        "Cross Cut strieda súčasne prebiehajúce akcie na rôznych miestach; Parallel Editing môže spájať tematicky súvisiace akcie aj z odlišných časov.",
+        "Cross Cut vždy spomaľuje dej; Parallel Editing ho vždy zrýchľuje."
+      ],
+      "correct": 2,
+      "explanation": "Podľa školského rozdelenia je pri Cross Cut dôležitá súčasnosť akcií na odlišných miestach. Parallel Editing môže vyjadrovať tematickú súvislosť aj bez súčasnosti. V praxi sa tieto názvy niekedy používajú aj širšie.",
+      "source": "Prezentácia, sn. 27; zošit, TypesOfEditing-02.jpg."
+    },
+    {
+      "id": "v2-10-A12",
+      "category": "quiz",
+      "question": "Aký účinok charakterizuje zámerný skokový strih (Jump Cut)?",
+      "answers": [
+        "Vytvára plynulé pokračovanie pohybu bez viditeľného preskočenia.",
+        "Prepája dve scény výlučne na základe podobnosti zvuku.",
+        "Zakryje spoj tak, aby pôsobil ako jediný neprerušený záber.",
+        "Viditeľne preskočí čas alebo fázu akcie a upozorní na zmenu obrazu."
+      ],
+      "correct": 3,
+      "explanation": "Jump Cut môže vytvoriť nápadné preskočenie počas akcie a skrátiť jej trvanie. Môže byť nechcenou chybou, ale aj zámerným prostriedkom na vytvorenie energie alebo štýlu.",
+      "source": "Prezentácia, sn. 30–33; zošit, TypesOfEditing-02.jpg."
+    },
+    {
+      "id": "v2-10-A13",
+      "category": "quiz",
+      "question": "Čím sa vyznačuje úderný strih (Smash Cut) z hľadiska zamýšľaného účinku?",
+      "answers": [
+        "Prudkou zmenou obrazu alebo situácie, ktorá má diváka prekvapiť či vytvoriť výrazný kontrast.",
+        "Ukrytím spoja medzi dvoma zábermi tak, aby nebol viditeľný.",
+        "Nadviazaním rovnakého pohybu z ďalšieho uhla bez skoku.",
+        "Predĺžením zvuku pôvodného záberu pod nový obraz."
+      ],
+      "correct": 0,
+      "explanation": "Smash Cut využíva zámerne prudké spojenie, často pre kontrast, prekvapenie, humor alebo silnú emóciu. Nie každý priamy strih je úderným strihom.",
+      "source": "Prezentácia, sn. 39–41; zošit, TypesOfEditing-02.jpg."
+    },
+    {
+      "id": "v2-10-A14",
+      "category": "quiz",
+      "question": "Ktorý cieľ sa sleduje pri neviditeľnom strihu (Invisible Cut)?",
+      "answers": [
+        "Divák má vidieť preskočenie času v priebehu akcie.",
+        "Spoj záberov má pôsobiť tak, akoby k samotnému strihu nedošlo.",
+        "Divák má vnímať čo najprudší kontrast dvoch situácií.",
+        "Zvuk ďalšej scény musí vždy začínať skôr ako jej obraz."
+      ],
+      "correct": 1,
+      "explanation": "Invisible Cut zakrýva samotný spoj, napríklad vhodným prepojením podobných obrazov alebo počas rýchleho pohybu kamery (Whip Pan). Cieľom je dojem neprerušeného záberu.",
+      "source": "Prezentácia, sn. 44–45; zošit, TypesOfEditing-02.jpg."
+    },
+    {
+      "id": "v2-10-A15",
+      "category": "quiz",
+      "question": "Ktorá situácia opisuje L-strih (L-Cut)?",
+      "answers": [
+        "Obraz aj zvuk sa zmenia v rovnakom okamihu.",
+        "Zvuk záberu B už počujeme, ale ešte vidíme záber A.",
+        "Už vidíme záber B, ale stále počujeme zvuk záberu A.",
+        "Zvuk oboch záberov je počas prechodu úplne stíšený."
+      ],
+      "correct": 2,
+      "explanation": "Pri L-Cut sa najprv zmení obraz a až potom zvuk. Zvuk pôvodného záberu A teda pokračuje pod novým obrazom B.",
+      "source": "Prezentácia, sn. 46–47; zošit, TypesOfEditing-02.jpg."
+    },
+    {
+      "id": "v2-10-A16",
+      "category": "quiz",
+      "question": "Ktorá situácia opisuje J-strih (J-Cut)?",
+      "answers": [
+        "Zvuk záberu A pokračuje po zmene obrazu na záber B.",
+        "Zvuk aj obraz záberu B sa začnú súčasne.",
+        "Zmena záberu sa zakryje pohybom kamery.",
+        "Zvuk záberu B sa začne ešte počas obrazu záberu A."
+      ],
+      "correct": 3,
+      "explanation": "Pri J-Cut sa najprv zmení zvuk a potom obraz. Divák teda nasledujúcu situáciu počuje skôr, než ju uvidí. J a L strih sa odlišujú poradím prechodu obrazu a zvuku.",
+      "source": "Prezentácia, sn. 46–49; zošit, TypesOfEditing-02.jpg."
+    },
+    {
+      "id": "v2-10-A17",
+      "category": "quiz",
+      "question": "Ktoré tvrdenie o používaní filmových strihových techník je správne?",
+      "answers": [
+        "Strih môže byť zámerne viditeľný, ak to pomáha zamýšľanému účinku scény.",
+        "Každý viditeľný spoj záberov je bez výnimky chybou.",
+        "Na každý spoj musí byť použitá presne jedna strihová technika.",
+        "Úspešný strih musí mať vždy rovnaké tempo."
+      ],
+      "correct": 0,
+      "explanation": "Plynulý a nenápadný strih je častým cieľom, nie absolútnym pravidlom. Jump Cut alebo Smash Cut môžu na strih zámerne upozorniť a pomôcť výrazu filmu. Techniky možno kombinovať.",
+      "source": "Prezentácia, sn. 8–12, 18, 30–33, 39–41, 50; zošit, TypesOfEditing-02.jpg."
+    },
+    {
+      "id": "v2-10-B01",
+      "category": "practice",
+      "question": "Strihač má tri zábery: 1 – žiak stojí sám na zastávke po odchode autobusu; 2 – autobus sa vzďaľuje; 3 – dvere autobusu sa zatvoria tesne pred prichádzajúcim žiakom. Ktoré poradie najjasnejšie ukáže príčinu jeho situácie pred jej následkom, bez návratu v čase?",
+      "answers": [
+        "1 – 3 – 2.",
+        "3 – 2 – 1.",
+        "2 – 1 – 3.",
+        "3 – 1 – 2."
+      ],
+      "correct": 1,
+      "explanation": "Poradie 3 – 2 – 1 ukáže najprv zatvorenie dverí, potom odchod autobusu a až nakoniec žiaka, ktorý na zastávke ostal. Príčina predchádza následku a udalosti sú usporiadané chronologicky.",
+      "source": "Prezentácia, sn. 5, 10, 16–17; zošit, TypesOfEditing-01.jpg."
+    },
+    {
+      "id": "v2-10-B02",
+      "category": "practice",
+      "question": "V dokumente sa z detailu okrúhleho ciferníka prejde priamym strihom na rovnako veľké kruhové okno. Oba kruhy sú na rovnakom mieste v obraze. Cieľom je využiť ich vizuálnu podobnosť. Ktorú techniku strihač používa?",
+      "answers": [
+        "Audio Match Cut.",
+        "Jump Cut.",
+        "Grafický Match Cut.",
+        "Cross Cut."
+      ],
+      "correct": 2,
+      "explanation": "Ciferník a okno spája podobný tvar aj jeho umiestnenie v obraze. Ide o grafickú podobnosť, nie o podobnosť zvuku, časový skok ani striedanie dvoch akcií.",
+      "source": "Prezentácia, sn. 20–23; zošit, TypesOfEditing-01.jpg."
+    },
+    {
+      "id": "v2-10-B03",
+      "category": "practice",
+      "question": "Postava začne otvárať dvere v celku. Strih je urobený uprostred toho istého pohybu a v detaile ruka plynulo dokončí otvorenie. Žiadna fáza pohybu sa nevynechá ani nezopakuje. Ktorá technika je tu použitá na nadviazanie pohybu?",
+      "answers": [
+        "Jump Cut.",
+        "Smash Cut.",
+        "Audio Match Cut.",
+        "Cutting on Action."
+      ],
+      "correct": 3,
+      "explanation": "Cutting on Action spája dva pohľady v priebehu toho istého pohybu. V zadaní nie je viditeľný časový skok, takže nejde o Jump Cut.",
+      "source": "Prezentácia, sn. 20–23, 30–33; zošit, TypesOfEditing-01.jpg."
+    },
+    {
+      "id": "v2-10-B04",
+      "category": "practice",
+      "question": "Počas rozhovoru strihač na chvíľu ukáže reakciu poslucháča a potom sa vráti k hovoriacemu. Ako označíme túto postupnosť hlavný záber – odbočenie – návrat?",
+      "answers": [
+        "Cut Away.",
+        "Cross Cut.",
+        "Jump Cut.",
+        "Smash Cut."
+      ],
+      "correct": 0,
+      "explanation": "Odbočujúci záber (Cut Away) na chvíľu odvedie pozornosť od hlavného záberu a doplní jeho obsah alebo emóciu. Potom sa k hlavnému záberu vraciame.",
+      "source": "Prezentácia, sn. 24–26; zošit, TypesOfEditing-01.jpg."
+    },
+    {
+      "id": "v2-10-B05",
+      "category": "practice",
+      "question": "Podľa školského rozdelenia priraď techniky: I. súčasne prebiehajúci beh dvoch tímov na odlišných miestach sa strieda; II. film strieda zábery tréningu žiaka v roku 2024 a tréningu jeho otca v roku 1994, aby ukázal podobný prístup k športu.",
+      "answers": [
+        "I. Parallel Editing; II. Cross Cut.",
+        "I. Cross Cut; II. Parallel Editing.",
+        "I. Jump Cut; II. Cross Cut.",
+        "I. Cut Away; II. Invisible Cut."
+      ],
+      "correct": 1,
+      "explanation": "V I. ide o súčasné akcie na rozdielnych miestach, teda Cross Cut podľa učiva. V II. zábery spája téma napriek rôznym časom; ide o Parallel Editing.",
+      "source": "Prezentácia, sn. 27–28; zošit, TypesOfEditing-02.jpg."
+    },
+    {
+      "id": "v2-10-B06",
+      "category": "practice",
+      "question": "Na schéme sú dva príklady prechodu zo záberu A na záber B. Ktoré priradenie je správne?",
+      "answers": [
+        "Príklad I: L-Cut; príklad II: J-Cut.",
+        "Oba príklady: L-Cut.",
+        "Príklad I: J-Cut; príklad II: L-Cut.",
+        "Oba príklady: J-Cut."
+      ],
+      "correct": 2,
+      "explanation": "V I. sa zvuk B začne skôr než obraz B: J-Cut. V II. sa obraz B začne skôr než zvuk B, teda pôvodný zvuk A pokračuje pod novým obrazom: L-Cut.",
+      "source": "Prezentácia, sn. 46–49; zošit, TypesOfEditing-02.jpg.",
+      "visual": "edit-split",
+      "alt": "Príklad I: obraz A od 0 do 6 s, B od 6 do 10 s; zvuk A od 0 do 4 s, B od 4 do 10 s. Príklad II: obraz A od 0 do 4 s, B od 4 do 10 s; zvuk A od 0 do 6 s, B od 6 do 10 s."
+    },
+    {
+      "id": "v2-10-B07",
+      "category": "practice",
+      "question": "V prvej časti klipu moderátor plynulo rozpráva, no strihač vynechá pauzy; jeho poloha sa v rovnakom rámovaní viditeľne mení skokom. V druhej časti dva zábery spojí počas rýchleho pohybu kamery tak, aby spoj nebolo vidieť. Ktoré techniky použil?",
+      "answers": [
+        "Prvá: Smash Cut; druhá: Jump Cut.",
+        "Prvá: Invisible Cut; druhá: Smash Cut.",
+        "Prvá: Cross Cut; druhá: Cutting on Action.",
+        "Prvá: Jump Cut; druhá: Invisible Cut."
+      ],
+      "correct": 3,
+      "explanation": "V prvej časti viditeľne preskočí čas v pokračujúcej činnosti (Jump Cut). V druhej je cieľom zakryť spoj rýchlym pohybom kamery (Invisible Cut).",
+      "source": "Prezentácia, sn. 30–33, 44–45; zošit, TypesOfEditing-02.jpg."
+    },
+    {
+      "id": "v2-10-C01",
+      "category": "master",
+      "question": "Režisér chce, aby divák cítil ľútosť a správne pochopil rozhodnutie postavy. Strihač vyberá zo štyroch verzií. Ktorá najlepšie rešpektuje poradie Murchových princípov podľa zistení v tabuľke?",
+      "answers": [
+        "Verzia A.",
+        "Verzia B.",
+        "Verzia C.",
+        "Verzia D."
+      ],
+      "correct": 0,
+      "explanation": "Verzia A podporuje všetky tri najvyššie priority: emóciu, príbeh aj rytmus. Menšia zmena ohniska záujmu je v zadaní menej závažná než strata želanej emócie, nepochopenie príbehu alebo nesúlad rytmu.",
+      "source": "Prezentácia, sn. 7–15; zošit, TypesOfEditing-01.jpg.",
+      "support": {
+        "headers": [
+          "Verzia",
+          "Emócia",
+          "Príbeh",
+          "Rytmus",
+          "Ohnisko záujmu"
+        ],
+        "rows": [
+          [
+            "A",
+            "Podporená",
+            "Zrozumiteľný",
+            "Súladný",
+            "Menší posun"
+          ],
+          [
+            "B",
+            "Oslabená",
+            "Zrozumiteľný",
+            "Súladný",
+            "Plynulé"
+          ],
+          [
+            "C",
+            "Podporená",
+            "Nejasný",
+            "Súladný",
+            "Plynulé"
+          ],
+          [
+            "D",
+            "Podporená",
+            "Zrozumiteľný",
+            "Nesúladný",
+            "Plynulé"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "v2-10-C02",
+      "category": "master",
+      "question": "Pri prechode I sa obraz A zmení na B v čase 12,0 s, ale zvuk B vystrieda zvuk A už v čase 10,5 s. Pri prechode II sa obraz B zmení na C v čase 20,0 s a zvuk C vystrieda zvuk B až v čase 21,25 s. Akú techniku a aký časový rozdiel medzi strihom obrazu a zvuku má každý prechod?",
+      "answers": [
+        "I. L-Cut, 1,5 s; II. J-Cut, 1,25 s.",
+        "I. J-Cut, 1,5 s; II. L-Cut, 1,25 s.",
+        "I. J-Cut, 1,25 s; II. L-Cut, 1,5 s.",
+        "I. L-Cut, 1,25 s; II. J-Cut, 1,5 s."
+      ],
+      "correct": 1,
+      "explanation": "I: zvuk B sa začne pred obrazom B, preto J-Cut; 12,0 − 10,5 = 1,5 s. II: obraz C predbehne jeho zvuk, preto L-Cut; 21,25 − 20,0 = 1,25 s.",
+      "source": "Prezentácia, sn. 46–50; zošit, TypesOfEditing-02.jpg."
+    },
+    {
+      "id": "v2-10-C03",
+      "category": "master",
+      "question": "Reklama má spojiť záber lopty so záberom rovnako umiestneného kruhového loga výlučne na základe grafickej podobnosti. Zároveň sa má zvukový motív reklamy ozvať o 0,7 s skôr, než sa logo objaví. Ktorá kombinácia splní obe požiadavky?",
+      "answers": [
+        "Cutting on Action + L-Cut.",
+        "Grafický Match Cut + L-Cut.",
+        "Grafický Match Cut + J-Cut.",
+        "Audio Match Cut + J-Cut."
+      ],
+      "correct": 2,
+      "explanation": "Grafický Match Cut spája podobné kruhové tvary. J-Cut zabezpečí, že zvuk novej scény predbehne jej obraz. Ide o dve rôzne hľadiská strihu, ktoré možno kombinovať.",
+      "source": "Prezentácia, sn. 20–23, 46–50; zošit, TypesOfEditing-02.jpg."
+    },
+    {
+      "id": "v2-10-C04",
+      "category": "master",
+      "question": "Dokument má dve strihové sekvencie. I. strieda súčasné čakanie dvoch finalistov v rôznych miestnostiach; v jednom z ich záberov sa navyše viditeľne vynechá niekoľko sekúnd čakania pri rovnakom rámovaní. II. porovnáva ich prípravu v dvoch odlišných rokoch podľa spoločnej témy. Ktoré priradenie zodpovedá školskému rozdeleniu?",
+      "answers": [
+        "I. Parallel Editing + Invisible Cut; II. Cross Cut.",
+        "I. Cross Cut + Cutting on Action; II. Parallel Editing.",
+        "I. Jump Cut iba; II. Cross Cut.",
+        "I. Cross Cut + Jump Cut; II. Parallel Editing."
+      ],
+      "correct": 3,
+      "explanation": "V I. striedanie súčasných akcií na rôznych miestach tvorí Cross Cut a viditeľná časová skratka v jednom zábere je Jump Cut. V II. sa spájajú tematicky príbuzné akcie z rôznych rokov – Parallel Editing.",
+      "source": "Prezentácia, sn. 27–33; zošit, TypesOfEditing-02.jpg."
+    },
+    {
+      "id": "v2-10-C05",
+      "category": "master",
+      "question": "Pri dokončovaní filmu má strihač dosiahnuť tri rôzne účinky: I. počas dialógu ukázať krátku reakciu a vrátiť sa k hlavnému záberu; II. skryť spoj dvoch záberov počas rýchleho pohybu kamery; III. po pokojnom obraze náhle ukázať rozbúrené more pre prekvapivý kontrast. Ktoré techniky má zvoliť pre jednotlivé účinky?",
+      "answers": [
+        "I. Cut Away; II. Invisible Cut; III. Smash Cut.",
+        "I. Cut Away; II. Jump Cut; III. Invisible Cut.",
+        "I. Cross Cut; II. Invisible Cut; III. Jump Cut.",
+        "I. Cutting on Action; II. Smash Cut; III. Cut Away."
+      ],
+      "correct": 0,
+      "explanation": "I: dočasné odbočenie s návratom je Cut Away. II: zakrytie spoja je Invisible Cut. III: zámerná prudká zmena pre kontrast je Smash Cut. Otázka posudzuje zamýšľaný účinok, nie iba mechanický typ prechodu.",
+      "source": "Prezentácia, sn. 24–26, 39–45, 50; zošit, TypesOfEditing-02.jpg."
+    }
+  ]
+}

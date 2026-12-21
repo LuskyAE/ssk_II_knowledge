@@ -86,3 +86,17 @@ main{flex:1;max-width:1120px;width:100%;margin:auto;padding:39px clamp(16px,4vw,
 .shot-axis-camera.cam-a{left:20%;top:79%}.shot-axis-camera.cam-b{left:20%;top:21%}
 .shot-axis-camera.cam-c{left:80%;top:79%}.shot-axis-camera.cam-d{left:80%;top:21%}
 .shot-axis-camera.cam-k{left:50%;top:83%;background:#273c53}
+
+
+/* Téma 10 – obraz a zvuk na spoločnej časovej osi. */
+.edit-split-diagram{display:grid;gap:14px;max-width:440px;margin:auto}
+.edit-example{display:grid;grid-template-columns:52px minmax(0,1fr);gap:6px;align-items:center}
+.edit-example-title{grid-column:1/-1;font-size:14px;text-align:left}
+.edit-axis-label,.edit-track-label{font-size:12px;text-align:right;padding-right:3px}
+.edit-axis{position:relative;height:20px}
+.edit-tick{position:absolute;top:0;font-size:11px;white-space:nowrap}
+.tick-0{left:0}.tick-4{left:40%;transform:translateX(-50%)}.tick-6{left:60%;transform:translateX(-50%)}.tick-10{right:0}
+.edit-track{display:flex;height:30px;overflow:hidden;border:1px solid #536a7c;border-radius:4px}
+.edit-segment{display:grid;place-items:center;min-width:0;font-size:12px;font-weight:800;color:#fff}
+.edit-a{background:#355d85;border-right:2px solid #fff}.edit-b{background:#137667;flex:1}
+.edit-track.cut-4 .edit-a{width:40%}.edit-track.cut-6 .edit-a{width:60%}
