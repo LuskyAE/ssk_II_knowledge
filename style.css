@@ -43,4 +43,4 @@ main{flex:1;max-width:1120px;width:100%;margin:auto;padding:39px clamp(16px,4vw,
 .pixel-form-0{aspect-ratio:1/1}
 .pixel-form-1{aspect-ratio:1.55/1}
 .pixel-form-2{aspect-ratio:.63/1}
-@media(min-width:950px){.topic-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
