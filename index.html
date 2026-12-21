@@ -1,81 +1,91 @@
 <!doctype html>
 <html lang="sk">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="color-scheme" content="light dark">
-<meta name="description" content="Interaktívne precvičovanie učiva SSK II – teória videa.">
-<title>SSK II Knowledge — Teória videa</title>
-<link rel="stylesheet" href="style.css?v=0.1.2">
-<script src="app.js?v=0.1.2" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="SSK II Knowledge – interaktívne precvičovanie učiva Video štandardy.">
+  <title>SSK II Knowledge – Video štandardy</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data/topics.js"></script>
+  <script defer src="app.js"></script>
 </head>
 <body>
-<header class="site-header"><div class="header-inner">
-<a class="brand" href="./" id="homeLink"><span class="brand-icon" aria-hidden="true">▶</span><span><b>SSK II</b><small>KNOWLEDGE • TEÓRIA VIDEA</small></span></a>
-<button id="theme" class="icon-button" type="button" aria-label="Prepnúť farebný režim" title="Prepnúť farebný režim">◐</button>
-</div></header>
+<header class="site-header">
+  <div class="header-inner">
+    <button class="brand" id="homeButton" type="button" aria-label="SSK II Knowledge – výber kategórie">
+      <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5 20 12 7 19.5Z" fill="currentColor"/></svg></span>
+      <span class="brand-name"><b>SSK II</b><small>KNOWLEDGE · TEÓRIA VIDEA</small></span>
+    </button>
+    <div class="header-actions">
+      <span class="pilot-label">PILOT v2.0</span>
+      <button id="theme" type="button" class="icon-button" aria-label="Prepnúť tmavý režim" title="Prepnúť farebný režim">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path id="themeIcon" d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
 <main id="main">
-<section id="loading" class="panel" role="status">Načítavam otázky…</section>
-<section id="error" class="panel hidden" role="alert"></section>
-<section id="home" class="hidden">
-<div class="intro"><p class="eyebrow">Pracovný zošit · SSK II</p><h1>TEÓRIA VIDEA.</h1><p class="lead">Vyber si tému a precvičuj učivo vlastným tempom.</p></div>
-<div id="topics" class="topic-grid"></div>
-</section>
-<section id="setup" class="hidden">
-<button id="backHome" class="text-button">← Všetky témy</button>
-<div class="intro"><p class="eyebrow" id="topicCode"></p><h1 id="topicTitle"></h1><p id="topicDesc" class="lead"></p></div>
-<div class="setup-grid">
-<div class="panel">
-<h2>Začni tréning</h2><p class="subtle">Vyber si počet otázok. Odpovede aj otázky sa premiešajú pri každom tréningu.</p>
-<fieldset id="lengthGroup"><legend class="sr-only">Počet otázok</legend><div class="length-grid">
-<button class="length selected" type="button" data-count="10"><b>10</b><small>Rýchly</small></button>
-<button class="length" type="button" data-count="20"><b>20</b><small>Bežný</small></button>
-<button class="length" type="button" data-count="40"><b>40</b><small>Hĺbkový</small></button>
-<button class="length" type="button" data-count="all"><b id="allCount">100</b><small>Celá téma</small></button>
-</div></fieldset>
-<label for="focus">Zameranie</label><select id="focus"><option value="all">Všetky podtémy</option></select>
-<p class="tiny" id="focusNote"></p>
-<label for="mode">Režim</label><select id="mode">
-<option value="practice">Učenie – vysvetlenie ihneď</option>
-<option value="adaptive">Cielený tréning – prednosť majú chyby a nové otázky</option>
-<option value="exam">Sebatest – vyhodnotenie na konci</option>
-</select>
-<button class="primary wide" id="start">Spustiť tréning <span aria-hidden="true">→</span></button>
-<button class="secondary wide" id="retrySaved">Precvičiť nezvládnuté otázky</button>
-<p class="tiny" id="retryNote"></p>
-</div>
-<aside class="panel progress-panel"><h2>Môj pokrok</h2><p class="subtle">Výsledky sú uložené iba v tomto prehliadači.</p>
-<div class="metrics" id="metrics"></div><div class="bar" id="overallBar" aria-hidden="true"><div></div></div>
-<h3>Podtémy</h3><div id="subtopics"></div>
-<p class="tiny">Za aktuálne zvládnutú sa považuje otázka, pri ktorej bola posledná odpoveď správna. Dlhodobé osvojenie si over aj neskôr.</p>
-<button class="text-button danger-text" id="resetProgress">Vymazať pokrok tejto témy</button>
-</aside>
-</div>
-</section>
-<section id="quiz" class="hidden">
-<div class="quiz-top"><button class="text-button" id="quit">← Ukončiť tréning</button><span id="quizMode" class="pill"></span></div>
-<div class="quiz-meta"><span id="counter"></span><span id="score"></span></div>
-<div class="bar"><div id="quizBar"></div></div>
-<article class="panel quiz-panel">
-<p id="qMeta" class="eyebrow"></p>
-<h1 id="question" tabindex="-1"></h1>
-<div id="answers" class="answers" role="group" aria-label="Možnosti odpovede"></div>
-<div id="feedback" aria-live="polite"></div>
-<div class="quiz-actions"><button class="primary hidden" id="next">Ďalšia otázka →</button></div>
-</article>
-<p class="tiny quiz-tip">Pri učení si najprv skús odpoveď vybaviť z pamäti a až potom ju vyber.</p>
-</section>
-<section id="result" class="hidden">
-<p class="eyebrow" id="resultTitle"></p><h1>Tréning dokončený.</h1>
-<div class="panel result-summary">
-<div class="result-score"><strong id="percent"></strong><p id="resultCount"></p></div>
-<div><h2 id="resultHeadline"></h2><p id="resultMessage"></p><div id="resultActions" class="result-actions"><button class="primary" id="repeatWrong">Zopakovať chyby</button><button class="secondary" id="repeat">Nový tréning</button><button class="text-button" id="changeSettings">← Nastavenie témy</button></div></div>
-</div>
-<div class="panel result-detail"><h2>Prehľad odpovedí</h2><div id="review"></div></div>
-</section>
-<noscript><p>Pre interaktívny tréning povoľ JavaScript v prehliadači.</p></noscript>
+  <section id="unavailable" class="screen" hidden>
+    <div class="panel"><h1 id="missingTitle">Téma zatiaľ nie je dostupná</h1><p>V pilotnej verzii je dostupná iba kapitola Video štandardy.</p><a class="primary inline-link" href="?tema=01">Otvoriť Video štandardy</a></div>
+  </section>
+  <section id="dashboard" class="screen" hidden>
+    <div class="intro">
+      <p class="eyebrow"><span class="small-line"></span><span id="topicCode">Téma 01 · Pracovný zošit</span></p>
+      <h1 id="topicTitle" tabindex="-1">Video štandardy<span>.</span></h1>
+      <p class="lead" id="topicDescription">Skontroluj si vedomosti a vyskúšaj, ako ich vieš použiť.</p>
+    </div>
+    <div class="dashboard-grid">
+      <div>
+        <h2 class="section-title">Vyber si spôsob precvičovania</h2>
+        <div id="modeCards" class="mode-list"></div>
+      </div>
+      <aside class="panel progress-panel" aria-label="Môj pokrok">
+        <div class="progress-heading"><h2>Môj pokrok</h2><span class="progress-icon" aria-hidden="true">↗</span></div>
+        <div class="total-progress">
+          <div class="progress-ring" id="overallRing" style="--pct:0%"><div><strong id="overallPct">0%</strong><small>správne</small></div></div>
+          <div><p class="total-number" id="overallCount">0 / 29</p><p class="subtle small" id="attemptedCount">Zatiaľ bez odpovedí.</p></div>
+        </div>
+        <div id="progressRows" class="progress-rows"></div>
+        <div id="masterBadge" class="master-badge"><span aria-hidden="true">☆</span><div><b>MASTER výzva</b><small>Získaj 5 z 5 v jednom pokuse.</small></div></div>
+        <p id="storageNote" class="tiny">Pokrok je uložený iba v tomto prehliadači. Počíta sa posledná odpoveď na každú otázku.</p>
+        <button id="resetProgress" type="button" class="text-button reset">Vynulovať pokrok</button>
+      </aside>
+    </div>
+  </section>
+  <section id="quiz" class="screen narrow" hidden>
+    <div class="quiz-top">
+      <button id="exitQuiz" type="button" class="text-button">← Výber kategórie</button>
+      <span id="modeLabel" class="category-pill">Príprava na kvíz</span>
+    </div>
+    <div class="quiz-meta">
+      <span id="counter">Otázka 1 z 17</span><span id="score">Správne 0</span>
+    </div>
+    <div class="bar quiz-bar" id="quizProgress" role="progressbar" aria-label="Zodpovedané otázky" aria-valuemin="0" aria-valuemax="17" aria-valuenow="0"><div></div></div>
+    <article class="panel question-panel">
+      <div class="question-header"><p id="questionRef" class="eyebrow"></p></div>
+      <h1 id="question" tabindex="-1"></h1>
+      <div id="support"></div>
+      <div id="answers" class="answers" role="group" aria-label="Možnosti odpovede"></div>
+      <div id="feedback" aria-live="polite"></div>
+      <div class="quiz-actions">
+        <button id="next" type="button" class="primary" hidden>Ďalšia otázka →</button>
+      </div>
+    </article>
+    <p class="tiny quiz-tip">Najprv skús odpoveď vyriešiť sám. Potom si prečítaj vysvetlenie.</p>
+  </section>
+  <section id="result" class="screen narrow" hidden>
+    <div class="quiz-top"><button id="resultBack" type="button" class="text-button">← Výber kategórie</button><span id="resultMode" class="category-pill"></span></div>
+    <div class="intro result-intro"><p class="eyebrow">Vyhodnotenie</p><h1 id="resultHeading" tabindex="-1">Hotovo!</h1></div>
+    <div class="panel result-summary">
+      <div class="result-score"><strong id="resultPct">0 %</strong><p id="resultCount">0 / 0 správne</p></div>
+      <div class="result-info"><h2 id="resultHeadline"></h2><p id="resultMessage" class="subtle"></p><div id="resultAchievement" class="achievement" hidden>★ MASTER zvládnutý – 5 / 5</div>
+      <div class="result-actions"><button id="repeatWrong" type="button" class="primary">Zopakovať chyby</button><button id="repeatAll" type="button" class="secondary">Znovu celá kategória</button><button id="chooseMode" type="button" class="text-button">Vybrať inú kategóriu</button></div></div>
+    </div>
+    <section class="panel review-panel"><h2>Prehľad odpovedí</h2><p class="small subtle">Rozbaľ si otázku a pozri vysvetlenie.</p><div id="review"></div></section>
+  </section>
+  <noscript><div class="panel"><h1>Prehliadač potrebuje JavaScript</h1><p>Povoľ JavaScript a otvor stránku znova.</p></div></noscript>
 </main>
-<footer><span>SSK II Knowledge <small>v0.1.2</small></span><span id="privacy">Bez registrácie · Pokrok v zariadení</span></footer>
-</body></html>
+<footer><span>SSK II Knowledge · v2.0 pilot</span><span>Bez registrácie · Pokrok v zariadení</span></footer>
+</body>
+</html>
