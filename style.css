@@ -124,3 +124,9 @@ main{flex:1;max-width:1120px;width:100%;margin:auto;padding:39px clamp(16px,4vw,
 .ku-phone::after{content:'';position:absolute;inset:0;background:linear-gradient(45deg,transparent 47%,#d1e3e7 48% 50%,transparent 51%),linear-gradient(112deg,transparent 49%,#d1e3e7 50% 52%,transparent 53%)}
 .ku-arrow{font-size:clamp(16px,4vw,25px);text-align:center;align-self:center;transform:translateY(-10px)}
 .ku-shot-label{font-size:12px;line-height:1.35;margin-top:5px;overflow-wrap:anywhere}
+
+
+/* Téma 12 – názorná Bayerova mozaika s redundantným farebným a textovým označením. */
+.bayer-mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;max-width:230px;margin:auto;padding:5px;border:1px solid var(--line);border-radius:5px;background:#1a2934}
+.bayer-cell{aspect-ratio:1;display:grid;place-items:center;font-size:clamp(16px,5vw,24px);font-weight:800;border-radius:3px;color:#fff;text-shadow:0 1px 2px #172432}
+.bayer-r{background:#a62e3d}.bayer-g{background:#247544}.bayer-b{background:#305eae}

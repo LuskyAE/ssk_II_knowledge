@@ -5484,5 +5484,489 @@ window.SSK_TOPICS = [
         }
       }
     ]
+  },
+  {
+    "id": "12",
+    "title": "Kamery",
+    "description": "Typy kamier a médií, objektívy, snímače, Bayerov filter, A/D prevodník, DSP a digitalizácia signálu.",
+    "version": "2.0-pilot.1",
+    "questions": [
+      {
+        "id": "v2-12-A01",
+        "category": "quiz",
+        "question": "Ktoré priradenie správne rozlišuje spôsoby záznamu videa podľa školského rozdelenia?",
+        "answers": [
+          "VHS – analógový; DV a SD – digitálny; bez lokálneho úložiska – možný prenos na prijímač.",
+          "VHS a DV – analógový; SD – digitálny; bez lokálneho úložiska – možný prenos na prijímač.",
+          "VHS – digitálny; DV – analógový; SD – digitálny; bez lokálneho úložiska – možný prenos na prijímač.",
+          "VHS – analógový; DV a SD – digitálny; bez lokálneho úložiska – prenos videa nie je možný."
+        ],
+        "correct": 0,
+        "explanation": "VHS je analógový formát, DV je digitálny formát zaznamenávaný aj na pásku. SD karta je digitálne pamäťové médium. Kamera bez lokálneho úložiska môže signál prenášať na iné zariadenie; nie každá bezpečnostná kamera je bez úložiska.",
+        "source": "Prezentácia Kamera.pptx, sn. 2–3. Zošit, Cameras-01.jpg."
+      },
+      {
+        "id": "v2-12-A02",
+        "category": "quiz",
+        "question": "Čo označuje kategória prosumer (pro-spotrebiteľská kamera) v školskom rozdelení?",
+        "answers": [
+          "Spotrebiteľskú kameru navrhnutú najmä na jednoduché automatické ovládanie.",
+          "Kameru medzi spotrebiteľskou a profesionálnou triedou, s pokročilejším manuálnym ovládaním a často externými zvukovými vstupmi.",
+          "Výlučne špecializovanú štúdiovú kameru pre televízne vysielanie.",
+          "Kameru definovanú len tým, že má veľký snímač a vymeniteľný objektív."
+        ],
+        "correct": 1,
+        "explanation": "Prosumer je prechodná kategória medzi spotrebiteľskou a profesionálnou technikou. Typické sú pokročilejšie možnosti nastavenia obrazu a zvuku. Presná výbava závisí od modelu, nie od pevnej cenovej hranice.",
+        "source": "Prezentácia Kamera.pptx, sn. 4–10. Zošit, Cameras-02.jpg."
+      },
+      {
+        "id": "v2-12-A03",
+        "category": "quiz",
+        "question": "Čím sa vyznačuje DSLR (digitálna zrkadlovka) schopná zaznamenávať video?",
+        "answers": [
+          "Digitálny fotoaparát bez zrkadlového mechanizmu (bezzrkadlovku).",
+          "Videokameru, ktorej určujúcou vlastnosťou sú tri snímače CCD.",
+          "Digitálny zrkadlový fotoaparát s funkciou snímania videa a typicky vymeniteľným objektívom.",
+          "Filmovú kameru určenú výhradne na záznam na filmový pás."
+        ],
+        "correct": 2,
+        "explanation": "DSLR je digitálna zrkadlovka. Pri modeloch podporujúcich video môže využívať vymeniteľné objektívy a obrazový snímač vhodný aj na filmovanie; konkrétne zvukové vstupy a video funkcie závisia od modelu. Filmová, prosumer a profesionálna kamera sa posudzujú podľa potrieb a výbavy.",
+        "source": "Prezentácia Kamera.pptx, sn. 4, 9–10. Zošit, Cameras-02.jpg."
+      },
+      {
+        "id": "v2-12-A04",
+        "category": "quiz",
+        "question": "Čo ovplyvní zmena ohniskovej vzdialenosti pri bežnom optickom zoome, ak poloha kamery a veľkosť snímača zostanú rovnaké?",
+        "answers": [
+          "Počet bitov použitých na digitalizáciu jednej vzorky.",
+          "Typ pamäťového média kamery.",
+          "Počet farebných snímačov v kamere.",
+          "Zorný uhol a veľkosť zobrazenia objektov: dlhšie ohnisko poskytuje užší uhol."
+        ],
+        "correct": 3,
+        "explanation": "Ohnisková vzdialenosť je optická vlastnosť objektívu vyjadrovaná v mm. Pri rovnakej veľkosti snímača a polohe kamery kratšie ohnisko zachytí širší výsek scény a dlhšie ohnisko užší. Nejde o jednoduchú fyzickú vzdialenosť medzi okrajom objektívu a snímačom.",
+        "source": "Prezentácia Kamera.pptx, sn. 15–17, 25–26."
+      },
+      {
+        "id": "v2-12-A05",
+        "category": "quiz",
+        "question": "Ktorý rozdiel medzi prime a zoom objektívom platí podľa ich konštrukcie?",
+        "answers": [
+          "Prime má pevnú ohniskovú vzdialenosť; zoom umožňuje ohniskovú vzdialenosť meniť.",
+          "Prime má vždy pevnú clonu; zoom má vždy nemennú ohniskovú vzdialenosť.",
+          "Prime nemožno z kamery odmontovať; zoom je vždy vymeniteľný.",
+          "Prime je vždy širokouhlý; zoom je vždy teleobjektív."
+        ],
+        "correct": 0,
+        "explanation": "Prime označuje objektív s pevnou ohniskovou vzdialenosťou. Zoom má premenlivú ohniskovú vzdialenosť, napr. 24–70 mm. To, či je objektív vymeniteľný alebo akú má svetelnosť, sú samostatné vlastnosti.",
+        "source": "Prezentácia Kamera.pptx, sn. 21–22."
+      },
+      {
+        "id": "v2-12-A06",
+        "category": "quiz",
+        "question": "Čo sa pri nezmenenom objektíve, ohnisku, vzdialenosti zaostrenia, čase expozície a ISO typicky stane, ak zmeníme clonu z f/8 na f/2,8?",
+        "answers": [
+          "Na snímač dopadne menej svetla a hĺbka ostrosti sa zmenší.",
+          "Na snímač dopadne viac svetla a hĺbka ostrosti sa zmenší.",
+          "Na snímač dopadne viac svetla a hĺbka ostrosti sa zväčší.",
+          "Na snímač dopadne rovnaké množstvo svetla a zorný uhol sa zúži."
+        ],
+        "correct": 1,
+        "explanation": "Menšie clonové číslo znamená väčší relatívny otvor clony. Pri uvedených nezmenených podmienkach prepúšťa viac svetla a spravidla vytvára menšiu hĺbku ostrosti. Samotná clona nemení ohniskovú vzdialenosť.",
+        "source": "Prezentácia Kamera.pptx, sn. 18–23."
+      },
+      {
+        "id": "v2-12-A07",
+        "category": "quiz",
+        "question": "Aký je rozdiel medzi F-stop a T-stop pri filmových objektívoch?",
+        "answers": [
+          "F-stop meria ohniskovú vzdialenosť; T-stop meria počet snímok za sekundu.",
+          "F-stop zahŕňa straty svetla v objektíve; T-stop vyjadruje iba geometrický otvor.",
+          "F-stop vyjadruje pomer ohniska k účinnému priemeru otvoru; T-stop zohľadňuje aj skutočnú priepustnosť svetla objektívom.",
+          "F-stop a T-stop musia mať pri každom objektíve rovnakú číselnú hodnotu."
+        ],
+        "correct": 2,
+        "explanation": "F-stop je geometrické clonové číslo, vypočítané z ohniskovej vzdialenosti a priemeru vstupnej pupily (účinného otvoru). T-stop zohľadňuje aj svetelné straty v optike, preto pomáha pri zladení expozície viacerých filmových objektívov. Dva objektívy s rovnakým F-stop môžu mať odlišný T-stop.",
+        "source": "Prezentácia Kamera.pptx, sn. 18–20."
+      },
+      {
+        "id": "v2-12-A08",
+        "category": "quiz",
+        "question": "Aká je základná úloha obrazového snímača (sensor) kamery?",
+        "answers": [
+          "Ukladať digitálny obraz na záznamové médium.",
+          "Meniť ohniskovú vzdialenosť a otvárať clonu.",
+          "Kódovať hodnoty zo vzoriek do binárnej reprezentácie.",
+          "Premieňať dopadajúce svetlo na elektrický signál pomocou fotoelektrického javu."
+        ],
+        "correct": 3,
+        "explanation": "Svetlocitlivé miesta snímača pri absorpcii svetla vytvárajú elektrický náboj. Z neho elektronika získa signál o množstve zachyteného svetla. Až ďalšie obvody zabezpečia digitalizáciu a spracovanie obrazu.",
+        "source": "Prezentácia Kamera.pptx, sn. 37–38. Zošit, Cameras-03.jpg."
+      },
+      {
+        "id": "v2-12-A09",
+        "category": "quiz",
+        "question": "Ktoré tvrdenie o CCD a CMOS snímačoch je správne?",
+        "answers": [
+          "Obe technológie premieňajú svetlo na elektrický signál; líšia sa najmä spôsobom čítania a spracovania signálu.",
+          "CCD sníma svetlo, CMOS zaznamenáva iba digitálny zvuk.",
+          "Každý CCD má vždy vyššiu kvalitu obrazu než akýkoľvek CMOS.",
+          "Každý CMOS musí pri pohybe vytvárať deformovaný obraz bez ohľadu na spôsob snímania."
+        ],
+        "correct": 0,
+        "explanation": "CCD aj CMOS sú technológie obrazových snímačov. Rozdiely zahŕňajú architektúru a spôsob čítania náboja či signálu. Kvalita a spotreba sa líšia podľa konkrétnej konštrukcie; deformáciu pohybu spôsobuje najmä postupné snímanie riadkov (rolling shutter), nie samotný názov CMOS.",
+        "source": "Prezentácia Kamera.pptx, sn. 39–42. Zošit, Cameras-03.jpg."
+      },
+      {
+        "id": "v2-12-A10",
+        "category": "quiz",
+        "question": "Prečo sa pred bežný jednočipový snímač umiestňuje Bayerov farebný filter?",
+        "answers": [
+          "Aby každý svetlocitlivý bod súčasne priamo zmeral všetky tri zložky RGB.",
+          "Aby jednotlivé svetlocitlivé body zachytávali intenzitu svetla vo vybranej farebnej zložke a procesor mohol vypočítať farebný obraz.",
+          "Aby sa znásobila kapacita pamäťovej karty.",
+          "Aby sa analógový signál bez prevodníka zmenil na binárny kód."
+        ],
+        "correct": 1,
+        "explanation": "Bayerova mozaika rozdeľuje dopadajúce svetlo na vzorky R, G a B v pravidelnom vzore. Demosaicing dopočíta chýbajúce farebné zložky pre obrazové body z nameraných hodnôt susedných miest.",
+        "source": "Prezentácia Kamera.pptx, sn. 43–44, 54–55. Zošit, Cameras-03.jpg."
+      },
+      {
+        "id": "v2-12-A11",
+        "category": "quiz",
+        "question": "Ako sa v tradičnej trojčipovej 3CCD kamere získava farebný obraz?",
+        "answers": [
+          "Všetky snímače majú rovnaký Bayerov filter, ich výstupy sa priemerujú.",
+          "Každý CCD zachytí rovnaký čiernobiely obraz a procesor k nemu priradí tri farby.",
+          "Optický hranol rozdeľuje svetlo na červenú, zelenú a modrú zložku, pre každú je určený samostatný snímač.",
+          "Jediný CCD meria tri farebné zložky cez postupne menené filtre, ďalšie dva záznam zálohujú."
+        ],
+        "correct": 2,
+        "explanation": "Trojčipový optický blok rozdelí svetlo na R, G a B. Každý snímač zachytáva svoju zložku; pri presnom vzájomnom zarovnaní možno získať tri vzorky na zodpovedajúce obrazové miesto bez Bayerovej interpolácie farieb.",
+        "source": "Prezentácia Kamera.pptx, sn. 52–53. Zošit, Cameras-04.jpg."
+      },
+      {
+        "id": "v2-12-A12",
+        "category": "quiz",
+        "question": "Aká je základná úloha A/D prevodníka (ADC) v kamere?",
+        "answers": [
+          "Opticky rozdeliť svetlo na farebné zložky RGB.",
+          "Upraviť kompozíciu, ohniskovú vzdialenosť a hĺbku ostrosti.",
+          "Vypočítať iba vyváženie bielej z už digitálneho obrazu.",
+          "Previesť analógový elektrický signál zo snímača do digitálnych číselných hodnôt."
+        ],
+        "correct": 3,
+        "explanation": "ADC (Analog-to-Digital Converter) vzorkuje a kvantuje analógový signál a poskytuje jeho digitálnu reprezentáciu. V kamere môže byť integrovaný priamo v snímači; jeho funkcia sa tým nemení.",
+        "source": "Prezentácia Kamera.pptx, sn. 54, 58–59, 66–70. Zošit, Cameras-04.jpg."
+      },
+      {
+        "id": "v2-12-A13",
+        "category": "quiz",
+        "question": "Čo patrí medzi typické úlohy obrazového procesora (DSP) pri spracovaní už digitalizovaných obrazových dát?",
+        "answers": [
+          "Demosaicing, vyváženie bielej, redukcia šumu a úprava ostrosti.",
+          "Fyzické zachytenie fotónov a vytváranie elektrického náboja.",
+          "Mechanické otváranie clony a optické rozdelenie svetla hranolom.",
+          "Meranie iba vzdialenosti medzi objektívom a snímačom."
+        ],
+        "correct": 0,
+        "explanation": "Obrazový procesor počíta a upravuje digitálny obraz. Medzi jeho spracovateľské funkcie môže patriť demosaicing, vyváženie bielej, redukcia šumu, úprava kontrastu a ostrosti či kompresia.",
+        "source": "Prezentácia Kamera.pptx, sn. 54–55. Zošit, Cameras-04.jpg."
+      },
+      {
+        "id": "v2-12-A14",
+        "category": "quiz",
+        "question": "Ktorá vlastnosť najlepšie rozlišuje analógový signál a digitálnu reprezentáciu signálu?",
+        "answers": [
+          "Analógový signál obsahuje iba 0 a 1, digitálny môže mať ľubovoľnú hodnotu amplitúdy.",
+          "Analógový signál môže v danom rozsahu nadobúdať spojité hodnoty; digitálny je zastúpený postupnosťou diskrétnych kódov.",
+          "Analógový signál nemôže obsahovať šum; digitálny obsahuje iba šum.",
+          "Digitálny signál nemôže reprezentovať obraz ani zvuk."
+        ],
+        "correct": 1,
+        "explanation": "Analógová veličina môže mať spojité hodnoty. Digitálna reprezentácia používa konečnú množinu číselných kódov; pri prevode analógového signálu sa preto zavádza kvantizačná chyba. Analógový aj digitálny systém môžu byť ovplyvnené šumom.",
+        "source": "Prezentácia Kamera.pptx, sn. 60–65. Zošit, Cameras-05.jpg."
+      },
+      {
+        "id": "v2-12-A15",
+        "category": "quiz",
+        "question": "Aký je rozdiel medzi deterministickým a stochastickým signálom v školskom rozdelení?",
+        "answers": [
+          "Deterministický má vždy väčšiu amplitúdu; stochastický má menšiu.",
+          "Deterministický je vždy analógový; stochastický je vždy digitálny.",
+          "Deterministický má priebeh určený pravidlom alebo modelom; stochastický obsahuje náhodnú zložku.",
+          "Deterministický je iba obraz; stochastický je výlučne zvuk."
+        ],
+        "correct": 2,
+        "explanation": "Deterministický priebeh možno pri zadanom modeli určiť, napríklad ideálnu sínusovku s danými parametrami. Stochastický signál je charakterizovaný náhodnosťou; príkladom môže byť náhodný šum. Toto rozdelenie nezávisí od toho, či je signál reprezentovaný analógovo alebo digitálne.",
+        "source": "Prezentácia Kamera.pptx, sn. 60–62. Zošit, Cameras-04.jpg."
+      },
+      {
+        "id": "v2-12-A16",
+        "category": "quiz",
+        "question": "V akom poradí prebiehajú tri základné kroky digitalizácie analógového signálu pri PCM?",
+        "answers": [
+          "Kvantovanie → kódovanie → vzorkovanie.",
+          "Kódovanie → vzorkovanie → kvantovanie.",
+          "Vzorkovanie → kódovanie → kvantovanie.",
+          "Vzorkovanie → kvantovanie → kódovanie."
+        ],
+        "correct": 3,
+        "explanation": "Najprv odoberieme vzorky signálu v diskrétnych okamihoch, následne ich priradíme ku kvantizačným úrovniam a napokon jednotlivé úrovne zapíšeme ako digitálne kódy.",
+        "source": "Prezentácia Kamera.pptx, sn. 66–70. Zošit, Cameras-05.jpg."
+      },
+      {
+        "id": "v2-12-A17",
+        "category": "quiz",
+        "question": "Čo sa pri rovnakom vstupnom rozsahu a ideálnom rovnomernom kvantovaní dosiahne zvýšením bitovej hĺbky ADC z 8 na 10 bitov na vzorku?",
+        "answers": [
+          "Počet kódov vzrastie z 256 na 1 024, čím možno hodnoty amplitúdy rozlíšiť jemnejšie.",
+          "Počet kódov vzrastie z 8 na 10 a zvýši sa frame rate.",
+          "Počet kódov klesne z 1 024 na 256.",
+          "Počet kódov zostane rovnaký, pretože bitová hĺbka určuje len čas vzorkovania."
+        ],
+        "correct": 0,
+        "explanation": "Pri n bitoch možno zapísať 2ⁿ rôznych kódov: 2⁸ = 256 a 2¹⁰ = 1 024. Pri rovnakom rozsahu vyšší počet úrovní zjemňuje kvantovanie, ale sám o sebe nezvyšuje počet vzoriek za sekundu ani nezaručuje vyššiu reálnu kvalitu.",
+        "source": "Prezentácia Kamera.pptx, sn. 69–70. Zošit, Cameras-06.jpg."
+      },
+      {
+        "id": "v2-12-B01",
+        "category": "practice",
+        "question": "Škola potrebuje kameru na živý prenos podujatia, pri ktorom sa budú synchronizovať viaceré kamery. Vyžaduje externý zvukový vstup XLR, časový kód (timecode) a lokálny záznam na SD kartu. Všetky štyri kamery v tabuľke umožňujú živý prenos. Ktorá z nich spĺňa všetky tri požiadavky?",
+        "answers": [
+          "Kamera A.",
+          "Kamera B.",
+          "Kamera C.",
+          "Kamera D."
+        ],
+        "correct": 1,
+        "explanation": "Kamera B má XLR aj timecode a podporuje lokálny záznam na SD. Iné uvedené modely nespĺňajú aspoň jednu podmienku. Pri výbere rozhoduje skutočná výbava, nie iba názov kategórie alebo cena.",
+        "source": "Prezentácia Kamera.pptx, sn. 3–10. Zošit, Cameras-02.jpg.",
+        "support": {
+          "headers": [
+            "Kamera",
+            "XLR",
+            "Timecode",
+            "Lokálny záznam SD"
+          ],
+          "rows": [
+            [
+              "A – prosumer",
+              "Áno",
+              "Nie",
+              "Áno"
+            ],
+            [
+              "B – profesionálna",
+              "Áno",
+              "Áno",
+              "Áno"
+            ],
+            [
+              "C – filmová",
+              "Nie",
+              "Áno",
+              "Áno"
+            ],
+            [
+              "D – prenosová",
+              "Áno",
+              "Áno",
+              "Nie"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-12-B02",
+        "category": "practice",
+        "question": "Kameraman stojí v malej miestnosti a nemôže ustúpiť dozadu. Má tú istú kameru s tromi bežnými neanamorfickými objektívmi 18 mm, 50 mm a 135 mm. Ktorý vyberie na zachytenie čo najväčšej časti miestnosti pri rovnakej polohe kamery?",
+        "answers": [
+          "135 mm, pretože najdlhšie ohnisko zachytí najširší uhol.",
+          "50 mm, pretože pevné ohnisko vždy zachytí najširšiu scénu.",
+          "18 mm, pretože najkratšie ohnisko poskytne najširší zorný uhol.",
+          "Všetky tri zachytia rovnaký výsek miestnosti."
+        ],
+        "correct": 2,
+        "explanation": "Pri rovnakom formáte snímača a polohe kamery poskytne 18 mm najširší zorný uhol. 50 mm poskytne užší výsek a 135 mm je vhodnejší na väčšie zobrazenie vzdialeného detailu.",
+        "source": "Prezentácia Kamera.pptx, sn. 16, 23, 25–26."
+      },
+      {
+        "id": "v2-12-B03",
+        "category": "practice",
+        "question": "Dva filmové objektívy majú rovnaké clonové číslo f/2,8, ale objektív A má T3,0 a objektív B T3,5. Pri rovnakej scéne, snímači, ISO, čase expozície a porovnateľnej obrazovej oblasti, ktorý prepustí viac svetla?",
+        "answers": [
+          "Objektív B, pretože má vyššiu hodnotu T.",
+          "Oba rovnako, pretože majú rovnakú hodnotu f.",
+          "Z hodnoty T sa priepustnosť svetla nedá porovnať.",
+          "Objektív A, pretože nižšia hodnota T znamená vyššiu svetelnosť."
+        ],
+        "correct": 3,
+        "explanation": "T-stop zahŕňa aj straty svetla v objektíve. Pri rovnakom ostatnom nastavení nižšia hodnota T znamená viac svetla na snímači. Dva objektívy pri f/2,8 preto nemusia mať totožnú expozíciu.",
+        "source": "Prezentácia Kamera.pptx, sn. 18–20."
+      },
+      {
+        "id": "v2-12-B04",
+        "category": "practice",
+        "question": "Na obrázku je model 4 × 4 svetlocitlivých miest s Bayerovým filtrom. Koľko miest meria zelenú (G), červenú (R) a modrú (B) zložku?",
+        "answers": [
+          "G = 8, R = 4, B = 4.",
+          "G = 4, R = 8, B = 4.",
+          "G = 4, R = 4, B = 8.",
+          "G = 16, R = 16, B = 16."
+        ],
+        "correct": 0,
+        "explanation": "Základná Bayerova bunka 2 × 2 obsahuje dve zelené, jednu červenú a jednu modrú vzorku. V mriežke 4 × 4 sú štyri takéto bunky: 8 G, 4 R a 4 B. Každé miesto priamo sníma jednu filtrovanú zložku.",
+        "source": "Prezentácia Kamera.pptx, sn. 43–44. Zošit, Cameras-03.jpg.",
+        "visual": "bayer-mosaic",
+        "alt": "Mriežka 4 × 4. Riadok 1: R G R G. Riadok 2: G B G B. Riadok 3: R G R G. Riadok 4: G B G B."
+      },
+      {
+        "id": "v2-12-B05",
+        "category": "practice",
+        "question": "Pri natáčaní jemne vzorovanej košele vznikajú na obraze neželané farebné vlny, ktoré na látke v skutočnosti nie sú. Ktorá úprava môže potlačiť tento moiré efekt ešte pred snímaním a aký je jej typický kompromis?",
+        "answers": [
+          "Vyšší frame rate; zvýši hĺbku ostrosti.",
+          "Optický low-pass filter (OLPF); potláča veľmi jemné detaily a môže mierne znížiť ostrosť.",
+          "T-stop; zvýši počet zelených prvkov v Bayerovej mozaike.",
+          "Zmena z SD karty na SSD; zmenší šum optiky."
+        ],
+        "correct": 1,
+        "explanation": "Moiré vzniká pri nevhodnom snímaní jemného opakujúceho sa vzoru. Optický dolnopriepustný filter obmedzí najvyššie priestorové frekvencie, čím môže znížiť aliasing a moiré za cenu jemného zmäkčenia obrazu. Iné usporiadanie farebného filtra (napr. X-Trans) môže tiež znížiť riziko moiré.",
+        "source": "Prezentácia Kamera.pptx, sn. 46–50. Zošit, Cameras-03.jpg."
+      },
+      {
+        "id": "v2-12-B06",
+        "category": "practice",
+        "question": "Filmár chce použiť objektív, ktorý pri zázname opticky stláča obraz v horizontálnom smere. Pri zobrazení sa potom obraz vodorovne rozšíri na správne proporcie. Ktorý typ objektívu sa takto používa?",
+        "answers": [
+          "Bežný sférický širokouhlý objektív.",
+          "Bežný sférický teleobjektív.",
+          "Anamorfický objektív.",
+          "Každý prime objektív nezávisle od konštrukcie."
+        ],
+        "correct": 2,
+        "explanation": "Anamorfický objektív pri snímaní komprimuje obraz pozdĺž jednej osi, typicky vodorovne. Pri zobrazení treba obraz zodpovedajúcim faktorom rozšíriť (de-squeeze). Výsledný pomer strán závisí aj od použitého formátu snímača a následného orezu.",
+        "source": "Prezentácia Kamera.pptx, sn. 24."
+      },
+      {
+        "id": "v2-12-B07",
+        "category": "practice",
+        "question": "V modelovej digitalizácii analógového signálu sa pri pravidelných časových intervaloch namerajú hodnoty 1,2 V; 2,7 V; 3,1 V. Pri kvantovaní sa každá vzorka zaokrúhli na najbližšiu povolenú úroveň 0, 1, 2 alebo 3 V. Aké úrovne vzniknú pred binárnym kódovaním?",
+        "answers": [
+          "1,2 V; 2,7 V; 3,1 V.",
+          "2 V; 2 V; 3 V.",
+          "0 V; 2 V; 0 V.",
+          "1 V; 3 V; 3 V."
+        ],
+        "correct": 3,
+        "explanation": "Každá vzorka sa priradí k najbližšej dostupnej kvantizačnej úrovni: 1,2 → 1; 2,7 → 3; 3,1 → 3. Kvantovanie mení hodnoty amplitúdy, nie okamihy odberu vzoriek.",
+        "source": "Prezentácia Kamera.pptx, sn. 66–70. Zošit, Cameras-05.jpg."
+      },
+      {
+        "id": "v2-12-C01",
+        "category": "master",
+        "question": "Filmár musí bez výmeny objektívu nakrútiť záber pri ohniskách 24 mm aj 70 mm. Zároveň chce na oboch ohniskách nastaviť T2,8 kvôli rovnakému množstvu svetla pri ostatných rovnakých podmienkach. Ktorý objektív z tabuľky spĺňa obe požiadavky?",
+        "answers": [
+          "Objektív A.",
+          "Objektív B.",
+          "Objektív C.",
+          "Objektív D."
+        ],
+        "correct": 0,
+        "explanation": "Objektív A pokrýva 24 aj 70 mm a jeho maximálny otvor zodpovedá T2,8 v celom rozsahu. B nemôže dosiahnuť 70 mm, C na 70 mm neumožňuje T2,8 a D nedosiahne 24 mm. Nižšie T znamená väčšiu svetelnosť; údaj v tabuľke označuje najmenšie dostupné T pri danom ohnisku.",
+        "source": "Prezentácia Kamera.pptx, sn. 16, 18–22.",
+        "support": {
+          "headers": [
+            "Objektív",
+            "Rozsah ohnísk",
+            "Najmenšie T pri 24 mm",
+            "Najmenšie T pri 70 mm"
+          ],
+          "rows": [
+            [
+              "A",
+              "24–70 mm",
+              "T2,8",
+              "T2,8"
+            ],
+            [
+              "B",
+              "24–50 mm",
+              "T2,0",
+              "Nedostupné"
+            ],
+            [
+              "C",
+              "24–70 mm",
+              "T2,8",
+              "T4,0"
+            ],
+            [
+              "D",
+              "35–85 mm",
+              "Nedostupné",
+              "T2,0"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-12-C02",
+        "category": "master",
+        "question": "Dve modelové kamery majú 2 000 × 1 000 svetlocitlivých miest na každom snímači. Kamera I má jeden Bayerov snímač, kamera II tri presne zarovnané snímače R, G a B. Každé svetlocitlivé miesto poskytne jednu 10-bitovú vzorku. Aký je objem priamo nameraných dát na jednu snímku bez kompresie, hlavičiek, výplne a demosaicingu?",
+        "answers": [
+          "I. 60 Mbit; II. 20 Mbit.",
+          "I. 20 Mbit; II. 60 Mbit.",
+          "I. 60 Mbit; II. 60 Mbit.",
+          "I. 2 Mbit; II. 6 Mbit."
+        ],
+        "correct": 1,
+        "explanation": "Jeden snímač má 2 000 × 1 000 = 2 milióny vzoriek. Kamera I: 2 000 000 × 10 = 20 000 000 bitov (20 Mbit). Kamera II: tri snímače, teda 6 miliónov vzoriek × 10 = 60 Mbit. Počítame len priamo namerané vzorky, nie neskorší RGB obraz alebo samostatné súbory.",
+        "source": "Prezentácia Kamera.pptx, sn. 43–44, 52–53, 69–70. Zošit, Cameras-03.jpg."
+      },
+      {
+        "id": "v2-12-C03",
+        "category": "master",
+        "question": "Modelový A/D prevodník má 3 bity a osem povolených úrovní 0 až 7 V. Najprv zaokrúhli každú vzorku na najbližšiu celú úroveň, potom zapíše číslo úrovne ako trojbitové binárne číslo (0 = 000, 7 = 111). Aké kódy vzniknú pre postupne namerané vzorky 0,3 V; 2,6 V; 4,2 V; 6,8 V?",
+        "answers": [
+          "000 – 010 – 100 – 110.",
+          "000 – 011 – 101 – 111.",
+          "000 – 011 – 100 – 111.",
+          "001 – 011 – 100 – 110."
+        ],
+        "correct": 2,
+        "explanation": "Vzorky sa kvantujú na 0, 3, 4 a 7 V. Binárne kódy sú 000, 011, 100 a 111. Zadanie používa jednoznačnú modelovú tabuľku, pri ktorej sa žiadna vzorka nenachádza presne medzi dvoma úrovňami.",
+        "source": "Prezentácia Kamera.pptx, sn. 66–70. Zošit, Cameras-06.jpg."
+      },
+      {
+        "id": "v2-12-C04",
+        "category": "master",
+        "question": "Modelová kamera uloží anamorfický obraz vo formáte 1 440 × 1 080 so štvorcovými pixelmi. Pri zobrazení sa vodorovný rozmer rozšíri presne 2-krát, zvislý ostane rovnaký. Následne sa má obraz symetricky orezať iba zľava a sprava na pomer 2,40 : 1, pri výške 1 080 px. Ktorý postup je správny?",
+        "answers": [
+          "Po rozšírení 1 440 × 2 160; potom odstrániť 144 px z každej strany.",
+          "Po rozšírení 2 880 × 1 080; potom ponechať 2 880 × 1 080 bez orezu.",
+          "Po rozšírení 2 592 × 1 080; potom odstrániť 288 px z každej strany.",
+          "Po rozšírení 2 880 × 1 080; potom odstrániť 144 px z každej strany."
+        ],
+        "correct": 3,
+        "explanation": "Vodorovné rozšírenie dá 2 880 × 1 080. Pre výsledný pomer 2,40 : 1 je šírka 2,40 × 1 080 = 2 592 px. Odstrániť treba 2 880 − 2 592 = 288 px, teda 144 px zľava aj sprava. Ide o zadaný výstupný raster, nie nové priamo namerané detaily.",
+        "source": "Prezentácia Kamera.pptx, sn. 24; súvislosť s témou 03 – pomer strán."
+      },
+      {
+        "id": "v2-12-C05",
+        "category": "master",
+        "question": "Pri testovaní kamier sa objavia dve nezávislé chyby. I: pri rýchlom pohybe sa zvislé tyče nakláňajú, pretože riadky snímača sú exponované postupne v rôznych okamihoch. II: pri statickej jemnej látke vznikajú farebné vlny; po vložení vhodného optického filtra ich intenzita klesne. Ktoré dve opatrenia riešia uvedené príčiny priamo?",
+        "answers": [
+          "I: snímač s global shutter (súčasná expozícia riadkov); II: vhodný optický low-pass filter.",
+          "I: vyššia bitová hĺbka ADC; II: objektív s dlhším ohniskom.",
+          "I: optický low-pass filter; II: global shutter.",
+          "I: iný kontajner videa; II: SD karta s vyššou kapacitou."
+        ],
+        "correct": 0,
+        "explanation": "V I. časový posun expozície riadkov spôsobuje rolling-shutter deformáciu; global shutter odstráni tento rozdiel načasovania. V II. ide o moiré pri jemnom vzore, ktoré môže optický low-pass filter obmedziť. Vyššia bitová hĺbka, kontajner či médium tieto príčiny priamo neriešia.",
+        "source": "Prezentácia Kamera.pptx, sn. 42, 46–50. Zošit, Cameras-03.jpg."
+      }
+    ]
   }
 ];

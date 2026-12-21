@@ -1,6 +1,6 @@
-# SSK II Knowledge v2.0.11 – témy 01 až 11
+# SSK II Knowledge v2.0.12 – témy 01 až 12
 
-Spoločný portál, 319 otázok a úloh:
+Spoločný portál, 348 otázok a úloh:
 - 01 Video štandardy: 17 kvíz + 7 prax + 5 MASTER.
 - 02 Frame rate a metódy snímania: 17 kvíz + 7 prax + 5 MASTER.
 - 03 Pomer strán a tvar pixelu: 17 kvíz + 7 prax + 5 MASTER.
@@ -12,9 +12,10 @@ Spoločný portál, 319 otázok a úloh:
 - 09 Filmové zábery: 17 kvíz + 7 prax + 5 MASTER.
 - 10 Techniky strihu: 17 kvíz + 7 prax + 5 MASTER.
 - 11 Filmová montáž: 17 kvíz + 7 prax + 5 MASTER.
+- 12 Kamery: 17 kvíz + 7 prax + 5 MASTER.
 
-Téma 11 je nová, pripravená na učiteľskú kontrolu. Všetky zdrojové JSON
-tém 01 až 10 sú bitovo identické s verziou 2.0.10. Zachované sú aj
+Téma 12 je nová, pripravená na učiteľskú kontrolu. Všetky zdrojové JSON
+tém 01 až 11 sú bitovo identické s verziou 2.0.11. Zachované sú aj
 identifikátory existujúcich otázok a lokálny pokrok.
 
 ## Aktualizácia GitHub Pages
@@ -36,9 +37,10 @@ identifikátory existujúcich otázok a lokálny pokrok.
    - https://luskyae.github.io/ssk_II_knowledge/?tema=09
    - https://luskyae.github.io/ssk_II_knowledge/?tema=10
    - https://luskyae.github.io/ssk_II_knowledge/?tema=11
+   - https://luskyae.github.io/ssk_II_knowledge/?tema=12
 
 Pôvodný topics.json môže v repozitári zostať. Nové rozhranie ho
-enačítava. Build skript vyberá len explicitne povolené kapitoly 01 až 11. Keď pribudne ďalšia skontrolovaná kapitola, pridaj
+enačítava. Build skript vyberá len explicitne povolené kapitoly 01 až 12. Keď pribudne ďalšia skontrolovaná kapitola, pridaj
 ju do zoznamu enabled v build.py a spusti python3 build.py. Nenahrávaj balík,
 ktorý obsahuje len novú tému – vždy generuj spoločný data/topics.js.
 
@@ -46,8 +48,8 @@ ktorý obsahuje len novú tému – vždy generuj spoločný data/topics.js.
 
 - index.html – spoločné rozhranie, výber tém a kategórií.
 - style.css, app.js – štýly a aplikácia.
-- data/01_video_standardy.json, data/02_frame_rate.json, data/03_aspect_ratio.json, data/04_kompresia.json, data/05_formaty_kontajnery.json, data/06_farebne_modely.json, data/07_sdr_hdr.json, data/08_scenar.json, data/09_filmove_zabery.json, data/10_techniky_strihu.json, data/11_filmova_montaz.json – otázky.
-- data/topics.js – spoločný dátový balík obsahujúci všetkých jedenásť tém.
+- data/01_video_standardy.json, data/02_frame_rate.json, data/03_aspect_ratio.json, data/04_kompresia.json, data/05_formaty_kontajnery.json, data/06_farebne_modely.json, data/07_sdr_hdr.json, data/08_scenar.json, data/09_filmove_zabery.json, data/10_techniky_strihu.json, data/11_filmova_montaz.json, data/12_kamery.json – otázky.
+- data/topics.js – spoločný dátový balík obsahujúci všetkých dvanásť tém.
 - build.py – generuje dátový balík a samostatný offline HTML súbor.
 - test_logic.cjs – automatická kontrola aplikačnej logiky.
 - README.md – tento návod.
@@ -375,10 +377,88 @@ Doplnkové odborné overenie:
 - M. Smith: The Kuleshov Fallacy (Oxford University Press).
   https://blog.oup.com/2018/06/the-kuleshov-fallacy/
 
+## Téma 12 – zdroje a obsahová kontrola
+
+Podklady učiteľa: 02_Video.zip, zložka 19 Kamery.
+- Kamera.pptx, snímky 2–70.
+- Cameras-01.jpg až Cameras-06.jpg, pracovný zošit.
+- V zložke nie je samostatný školský kvíz.
+
+Všetkých 29 otázok odkazuje na konkrétne snímky alebo stránky zošita
+prostredníctvom poľa source. Pokryté sú hlavné skupiny učiva (média,
+typy kamier, optika, snímače, obrazový procesor, ADC a digitalizácia).
+Prax aj MASTER používajú konkrétne modelové zadania, nie požiadavku
+poznať aktuálne ceny či konkrétne komerčné modely. Otázky na filmárske
+preferencie a presné obľúbené ohniská režisérov, menej rozpracované
+alternatívne snímače a okrajové historické špecifikácie nie sú zaradené.
+
+Redakčné a didaktické spresnenia:
+- Analógový vs. digitálny záznam je rozdelenie podľa spôsobu záznamu,
+  nie podľa toho, či médium vyzerá ako páska. Aj páska DV je digitálna.
+  Prenos bez lokálneho úložiska neznamená, že každý stream nemá záznam.
+- Ceny, veľkosti snímačov a výbava tried kamier nie sú pevné hranice.
+  Pri výbere sa vychádza z explicitne zadaných funkcií. DSLR a
+  bezzrkadlovka nie sú totožné; fixná ohnisková vzdialenosť neznamená
+  nevymeniteľný objektív.
+- Ohnisková vzdialenosť je optická veličina, nie fyzická vzdialenosť
+  od okraja objektívu k snímaču. Pri porovnaní ohnísk sa nemení
+  veľkosť snímača ani poloha kamery. Efekt clony sa viaže na rovnaké
+  ohnisko, vzdialenosť zaostrenia a ostatné podmienky.
+- F-stop vyjadruje geometrické clonové číslo, T-stop zohľadňuje aj
+  skutočné svetelné straty. Nehodnotíme všeobecné tvrdenie, že každý
+  zoom musí mať väčšie straty než každý prime.
+- Anamorfický objektív opticky stláča obraz. Po de-squeeze závisí
+  pomer strán od pôvodného rastra, faktora a orezu. Pomer 2,39 : 1
+  nie je univerzálny; MASTER uvádza presný model 2,40 : 1.
+- CCD a CMOS sa nehodnotia podľa zastaraných absolútnych tvrdení
+  zo snímky 42 (pevný násobok spotreby či univerzálna kvalita).
+  Rolling shutter môže spôsobiť deformáciu pri pohybe; CMOS
+  môže využívať aj global shutter. Pri výbere sú funkcie zadané.
+- Jeden Bayerov svetlocitlivý bod meria jednu filtrovanú zložku,
+  DSP dopočítava zvyšné farby. Pri modelovej ideálne zarovnanej
+  3-čipovej kamere sú k dispozícii tri priame vzorky na miesto.
+  Nevyvodzujeme univerzálnu kvalitu obrazu ani RGB/YUV formát výstupu.
+- Optický low-pass filter tlmí vysoké priestorové frekvencie a
+  môže potláčať moiré za cenu zmäkčenia detailov. X-Trans je odlišné
+  usporiadanie farebného filtra, nie záruka úplnej absencie moiré.
+- ADC môže byť súčasťou snímača. Jeho úloha sa odlišuje od následného
+  spracovania obrazu v DSP; nepredpokladáme, že výstup ADC je priamo
+  jasová hodnota Y. Pri PCM uvádzame vzorkovanie, kvantovanie a kódovanie.
+  Vzorkovanie diskretizuje čas, kvantovanie amplitúdu, kódovanie
+  zapisuje úrovne. Modelové kvantovanie má explicitné úrovne a pravidlo.
+- Počet možných kódov pri n bitoch je 2^n. Vyššia bitová hĺbka sama
+  o sebe nezvyšuje frekvenciu vzorkovania a nezaručuje reálnu kvalitu.
+- Pri výpočtoch surových dát je Mbit desiatkový milión bitov.
+  Ide len o priamo namerané vzorky bez kompresie alebo výplne.
+- Bayerova schéma je originálny, offline podklad s písmenami R/G/B
+  a textovou alternatívou. Pôvodný učebný materiál nebol menený.
+
+Doplnkové odborné overenie:
+- Nikon: Understanding Focal Length.
+  https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-focal-length
+- Nikon: Understanding Maximum Aperture.
+  https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-maximum-aperture
+- Sony: What is a T-stop, or Transmission stop?
+  https://www.sony.com/electronics/support/articles/00347434
+- ARRI: Anamorphic De-squeeze White Paper.
+  https://www.arri.com/resource/blob/178026/228c1a0523ed25947174567833cd8fb4/anamorphic-de-squeeze-white-paper-data.pdf
+- Basler: Electronic Shutter Types.
+  https://docs.baslerweb.com/electronic-shutter-types
+- Hamamatsu: A visual guide to CCD vs. EM-CCD vs. CMOS.
+  https://camera.hamamatsu.com/eu/en/learn/technical_information/thechnical_guide/visual_guide.html
+- Basler: Handling Missing Pixel Values Caused By Debayering.
+  https://docs.baslerweb.com/knowledge/handling-missing-pixel-values-caused-by-debayering
+- JVC: 4KCAM White Paper (3-sensor/prism architecture).
+  https://www.jvc.com/content/dam/jvc/usa/pro/professional-video/documents/brochures/pdf/JVC_4KCAM_WhitePaper.pdf
+- Fujifilm: X-Trans CMOS.
+  https://www.fujifilm-x.com/en-gb/products/x-trans-cmos/
+- Analog Devices: Chapter 20 – Analog to Digital Conversion.
+  https://wiki.analog.com/university/courses/electronics/text/chapter-20
+
 ## Kontrola
 
-node test_logic.cjs – úspešne otestovaných všetkých 319 otázok, zobrazenie
-jedenástich tém, QR trasy 01 až 11, premiešavanie odpovedí, vyhodnotenie, tréning
+node test_logic.cjs – úspešne otestovaných všetkých 348 otázok, zobrazenie
+dvanástich tém, QR trasy 01 až 12, premiešavanie odpovedí, vyhodnotenie, tréning
 chybných odpovedí, MASTER, nezávislý pokrok, reset, neplatné trasy, podporné
 tabuľky, schéma tvaru pixelu a schéma chroma subsamplingu. Výpočty aj závislosti referenčných snímok
 v téme 04 boli overené nezávisle od logiky aplikácie. V téme 05 boli
@@ -402,6 +482,9 @@ HTML aj ZIP. Prvých deväť zdrojových JSON je bitovo identických s v2.0.9.
 V téme 11 boli overené štruktúra schémy, časové a snímkové výpočty,
 jedinečné riešenie plánu nadvýrazovej montáže, úplnosť otázok a
 integrita HTML aj ZIP. Prvých desať zdrojových JSON je bitovo identických
-s v2.0.10. Vizuálny test v reálnom
+s v2.0.10. V téme 12 boli overené štruktúra Bayerovej schémy,
+jedinečné riešenia výberu kamery a objektívu, výpočty kvantovania, kódovania,
+objemu dát a anamorfického orezu, ako aj integrita HTML a ZIP. Prvých
+jedenásť zdrojových JSON je bitovo identických s v2.0.11. Vizuálny test v reálnom
 prehliadači nebol vykonaný (spúšťací skript Chromium je dostupný,
 ale jeho binárka chýba).
