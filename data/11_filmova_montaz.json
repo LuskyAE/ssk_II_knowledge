@@ -1,0 +1,470 @@
+{
+  "id": "11",
+  "title": "Filmová montáž",
+  "description": "Vznik sovietskej filmovej montáže, Kulešovov efekt, kreatívna geografia a päť typov montáže podľa Ejzenštejna.",
+  "version": "2.0-pilot.1",
+  "questions": [
+    {
+      "id": "v2-11-A01",
+      "category": "quiz",
+      "question": "Prečo boľševická vláda po roku 1917 pripisovala filmu veľký význam?",
+      "answers": [
+        "Film mohol sprostredkovať politické posolstvá širokému publiku aj bez potreby rozsiahleho čítania.",
+        "Film slúžil najmä na súkromné archivovanie rodinných udalostí.",
+        "Film mal nahradiť odborné vzdelávanie filmárov.",
+        "Film bol určený predovšetkým na prezentáciu technických vlastností kamier."
+      ],
+      "correct": 0,
+      "explanation": "Film bol dôležitým masovým komunikačným médiom. Obrazový príbeh mohol sprístupniť politické posolstvá aj ľuďom s obmedzenou gramotnosťou. Vtedajšie využitie filmu na propagandu je historický kontext, nie schvaľovanie propagandy.",
+      "source": "Prezentácia, sn. 2–4; zošit, FilmMontage-01.jpg."
+    },
+    {
+      "id": "v2-11-A02",
+      "category": "quiz",
+      "question": "V ktorom roku vznikla v Moskve štátna filmová škola, z ktorej sa neskôr vyvinul VGIK?",
+      "answers": [
+        "1905.",
+        "1919.",
+        "1929.",
+        "1939."
+      ],
+      "correct": 1,
+      "explanation": "Štátna škola kinematografie v Moskve bola založená v roku 1919. Stala sa dôležitým centrom filmového vzdelávania a experimentovania s montážou.",
+      "source": "Prezentácia, sn. 4; zošit, FilmMontage-01.jpg. Overenie: https://vgik.info/stages-history/."
+    },
+    {
+      "id": "v2-11-A03",
+      "category": "quiz",
+      "question": "Ktoré dielo amerického režiséra D. W. Griffitha sa podľa učiva stalo významným predmetom skúmania strihovej skladby v Rusku?",
+      "answers": [
+        "Bojová loď Potemkin (Battleship Potemkin).",
+        "Cesta na Mesiac (A Trip to the Moon).",
+        "Intolerancia (Intolerance).",
+        "Upír Nosferatu (Nosferatu)."
+      ],
+      "correct": 2,
+      "explanation": "Griffithova Intolerancia z roku 1916 využívala zložitú strihovú skladbu viacerých príbehov. Kulešov a jeho spolupracovníci skúmali možnosti usporiadania záberov a vplyv ich spojenia na diváka.",
+      "source": "Prezentácia, sn. 5–7; zošit, FilmMontage-01.jpg. Overenie: Kuleshov and Pudovkin Introduce Montage to Filmmaking, EBSCO Research Starters."
+    },
+    {
+      "id": "v2-11-A04",
+      "category": "quiz",
+      "question": "Čo bolo dôležitým predmetom experimentov v Kulešovovej filmovej dielni (Kuleshov Workshop)?",
+      "answers": [
+        "Meranie rozdielu medzi analógovým a digitálnym záznamom.",
+        "Porovnávanie filmov výlučne podľa dĺžky celého diela.",
+        "Zdokonaľovanie samostatných záberov bez skúmania ich následnosti.",
+        "Skúmanie toho, ako rôzne spojenia a poradie záberov menia význam a účinok filmu."
+      ],
+      "correct": 3,
+      "explanation": "Kulešovova dielňa skúmala filmový strih ako tvorivý nástroj. Zábery sa mohli preskupiť do odlišných sekvencií, čím sa menil kontext a význam, ktorý im divák pripisoval.",
+      "source": "Prezentácia, sn. 6–10; zošit, FilmMontage-01.jpg."
+    },
+    {
+      "id": "v2-11-A05",
+      "category": "quiz",
+      "question": "Ktoré tvrdenie vystihuje Kulešovov efekt (Kuleshov Effect)?",
+      "answers": [
+        "Nezmenenému záberu môže divák pripísať iný význam podľa záberov, s ktorými je spojený.",
+        "Význam záberu je úplne určený len tým, čo je v ňom viditeľné.",
+        "Zmena významu záberu vždy vyžaduje nový herecký výkon.",
+        "Význam pri strihu ovplyvňuje len dĺžka záberov."
+      ],
+      "correct": 0,
+      "explanation": "Kulešovov efekt ukazuje, že význam vzniká aj zo vzťahu záberov. Rovnaká neutrálna tvár môže pôsobiť odlišne v spojení s rôznymi obrazmi, hoci herecký výkon ostáva nezmenený.",
+      "source": "Prezentácia, sn. 9–10; zošit, FilmMontage-01.jpg."
+    },
+    {
+      "id": "v2-11-A06",
+      "category": "quiz",
+      "question": "Čo znamená kreatívna geografia vo filmovej montáži?",
+      "answers": [
+        "Presné zaznamenanie zemepisných súradníc všetkých miest natáčania.",
+        "Spojenie záberov z rôznych reálnych miest tak, aby film vytváral dojem spoločného alebo nadväzujúceho priestoru.",
+        "Povinnosť nakrútiť všetky zábery jednej scény na rovnakom mieste.",
+        "Striedanie geografických názvov v titulkoch bez zmeny strihovej skladby."
+      ],
+      "correct": 1,
+      "explanation": "Vhodným spojením záberov z rozličných miest môže strihač vytvoriť priestor, ktorý v tejto podobe v skutočnosti neexistuje. Divák si jeho súvislosti vytvára pri sledovaní filmu.",
+      "source": "Prezentácia, sn. 11; zošit, FilmMontage-01.jpg."
+    },
+    {
+      "id": "v2-11-A07",
+      "category": "quiz",
+      "question": "Aká je hlavná myšlienka filmovej montáže v kontexte Kulešovových experimentov?",
+      "answers": [
+        "Zábery sa musia usporiadať podľa času ich nakrútenia.",
+        "Montáž má význam iba pri dokumentovaní skutočného priestoru.",
+        "Z usporiadania a vzájomného pôsobenia záberov môže vzniknúť ďalší význam, ktorý jednotlivé zábery samy nevyjadrujú.",
+        "Každý záber musí samostatne a úplne vysvetliť myšlienku celej scény."
+      ],
+      "correct": 2,
+      "explanation": "Filmový príbeh a jeho myšlienka nevznikajú iba z obsahu jednotlivých záberov. Ich výber, poradie a spojenie môžu vytvoriť nový význam, vzťah alebo emocionálny účinok.",
+      "source": "Prezentácia, sn. 9–12; zošit, FilmMontage-01.jpg."
+    },
+    {
+      "id": "v2-11-A08",
+      "category": "quiz",
+      "question": "Ktorý filmár rozpracoval teóriu piatich typov montáže (metrická, rytmická, výrazová, nadvýrazová a intelektuálna)?",
+      "answers": [
+        "D. W. Griffith.",
+        "Louis Lumière.",
+        "Georges Méliès.",
+        "Sergej Ejzenštejn (Sergei Eisenstein)."
+      ],
+      "correct": 3,
+      "explanation": "Ejzenštejn rozpracoval päť metód montáže od metrickej až po intelektuálnu. Nadväzoval na skúmanie výrazových možností strihu, ktoré rozvíjali aj Kulešov a ďalší filmári.",
+      "source": "Prezentácia, sn. 13–15; zošit, FilmMontage-01.jpg."
+    },
+    {
+      "id": "v2-11-A09",
+      "category": "quiz",
+      "question": "Čo je rozhodujúcim kritériom metrickej montáže (Metric Montage)?",
+      "answers": [
+        "Dĺžka záberov určená vopred podľa časového pravidla bez ohľadu na pohyb či dianie v nich.",
+        "Pohyb postáv, podľa ktorého sa vždy mení miesto strihu.",
+        "Spoločná emocionálna nálada záberov bez časového pravidla.",
+        "Vznik abstraktnej myšlienky z porovnania odlišných obrazov."
+      ],
+      "correct": 0,
+      "explanation": "Metrická montáž je založená na dĺžkach záberov. Najjednoduchším príkladom sú rovnako dlhé zábery; dĺžky sa však môžu meniť aj podľa vopred určenej časovej schémy. Rozhoduje časové pravidlo, nie obsah záberov.",
+      "source": "Prezentácia, sn. 14, 16; zošit, FilmMontage-02.jpg. Spresnenie: S. Eisenstein, The Filmic Fourth Dimension."
+    },
+    {
+      "id": "v2-11-A10",
+      "category": "quiz",
+      "question": "Čím je charakteristická rytmická montáž (Rhythmic Montage)?",
+      "answers": [
+        "Každý záber trvá vždy rovnako dlho nezávisle od svojho obsahu.",
+        "Načasovanie strihov reaguje na pohyb alebo dianie vo vnútri záberov; môže súvisieť aj s hudbou.",
+        "Zábery sa vyberajú iba podľa ich farebnosti a svetelnej nálady.",
+        "Zábery musia byť z odlišných miest a časov, aby vytvorili metaforu."
+      ],
+      "correct": 1,
+      "explanation": "Rytmická montáž zohľadňuje rytmus pohybu, dianie a vizuálne podnety vo vnútri záberov. Načasovanie môže podporovať hudba. Na rozdiel od čisto metrickej montáže nerozhoduje len dĺžka záberu.",
+      "source": "Prezentácia, sn. 14, 17; zošit, FilmMontage-02.jpg."
+    },
+    {
+      "id": "v2-11-A11",
+      "category": "quiz",
+      "question": "Podľa čoho sa predovšetkým spájajú zábery vo výrazovej montáži (Tonal Montage)?",
+      "answers": [
+        "Podľa presne rovnakého počtu snímok.",
+        "Podľa toho, na akom mieste boli nakrútené.",
+        "Podľa ich emocionálneho výrazu a spoločnej nálady.",
+        "Podľa poradia, v ktorom boli uložené na pamäťovej karte."
+      ],
+      "correct": 2,
+      "explanation": "Výrazová montáž využíva emocionálne ladenie záberov. Môže spájať obrazy podobnou svetelnou atmosférou, hmlou, farbou alebo iným výrazovým prvkom. Dôležitý je emocionálny účinok, nie iba časová dĺžka.",
+      "source": "Prezentácia, sn. 14, 18; zošit, FilmMontage-02.jpg."
+    },
+    {
+      "id": "v2-11-A12",
+      "category": "quiz",
+      "question": "Ktorá kombinácia charakterizuje nadvýrazovú montáž (Overtonal Montage) podľa učiva?",
+      "answers": [
+        "Metrická a intelektuálna montáž bez ďalších prvkov.",
+        "Výlučne rytmická montáž prispôsobená hudbe.",
+        "Výlučne výrazová montáž so spoločným svetlom.",
+        "Súhra metrickej, rytmickej a výrazovej montáže."
+      ],
+      "correct": 3,
+      "explanation": "Nadvýrazová montáž spája účinok dĺžok záberov, rytmu pohybu a emocionálneho výrazu do komplexnejšieho zážitku. Nie je to iba výrazová montáž s intenzívnejšou emóciou.",
+      "source": "Prezentácia, sn. 14–15, 19; zošit, FilmMontage-02.jpg."
+    },
+    {
+      "id": "v2-11-A13",
+      "category": "quiz",
+      "question": "Čo je hlavným cieľom intelektuálnej montáže (Intellectual Montage)?",
+      "answers": [
+        "Vytvoriť novú myšlienku alebo význam prostredníctvom spojenia či kontrastu rôznych obrazov.",
+        "Stanoviť rovnakú dĺžku všetkých záberov.",
+        "Zabezpečiť, aby každá scéna zobrazovala jediný reálny priestor.",
+        "Prispôsobiť strih výhradne rytmu krokov postavy."
+      ],
+      "correct": 0,
+      "explanation": "Intelektuálna montáž vytvára význam na základe vzťahu medzi obrazmi. Ich porovnanie alebo kontrast môže diváka viesť k pochopeniu abstraktnej myšlienky, ktorú žiaden záber samostatne úplne nevyjadruje.",
+      "source": "Prezentácia, sn. 14–15, 20; zošit, FilmMontage-02.jpg."
+    },
+    {
+      "id": "v2-11-A14",
+      "category": "quiz",
+      "question": "Ktoré tvrdenie najlepšie rozlišuje hlavný zámer výrazovej a intelektuálnej montáže?",
+      "answers": [
+        "Výrazová je založená na dĺžke záberov; intelektuálna na pohybe postáv.",
+        "Výrazová zdôrazňuje emocionálne ladenie; intelektuálna vytvára myšlienku zo vzťahu alebo kontrastu obrazov.",
+        "Výrazová používa iba detaily; intelektuálna iba celky.",
+        "Výrazová vyžaduje hudbu; intelektuálna vyžaduje úplné ticho."
+      ],
+      "correct": 1,
+      "explanation": "Rozdiel je najmä v dominantnom zámere: výrazová montáž vytvára emocionálnu atmosféru, intelektuálna smeruje k novej myšlienke. Emócia aj myšlienka však môžu vo filme pôsobiť súčasne.",
+      "source": "Prezentácia, sn. 14–15, 18, 20; zošit, FilmMontage-02.jpg."
+    },
+    {
+      "id": "v2-11-A15",
+      "category": "quiz",
+      "question": "V prezentácii je sekvencia z filmu Karate Kid opísaná tak, že jednotlivé postavy sú v centre pozornosti vždy štyri sekundy. Ktorý typ montáže ilustruje toto pravidlo, ak strihač dĺžku nemení podľa diania v záberoch?",
+      "answers": [
+        "Výrazovú.",
+        "Intelektuálnu.",
+        "Metrickú.",
+        "Nadvýrazovú."
+      ],
+      "correct": 2,
+      "explanation": "Ak je rozhodujúcim pravidlom rovnaká vopred zvolená časová dĺžka záberov, ide o metrickú montáž. Na riešenie netreba poznať celý film, stačí zadaná vlastnosť strihu.",
+      "source": "Prezentácia, sn. 14, 16; zošit, FilmMontage-02.jpg."
+    },
+    {
+      "id": "v2-11-A16",
+      "category": "quiz",
+      "question": "Dve sekvencie majú náhodou rovnaké dĺžky záberov. V prvej sú dĺžky určené vopred; v druhej strihač určuje strih vždy podľa dokončenia konkrétneho pohybu. Ktoré priradenie podľa rozhodujúceho kritéria je správne?",
+      "answers": [
+        "Obe sú výlučne metrické.",
+        "Prvá je rytmická; druhá metrická.",
+        "Obe sú výlučne výrazové.",
+        "Prvá je metrická; druhá rytmická."
+      ],
+      "correct": 3,
+      "explanation": "Samotná rovnaká dĺžka ešte nestačí na určenie hlavného princípu montáže. Pri prvej rozhoduje časové pravidlo; pri druhej pohyb vo vnútri záberu.",
+      "source": "Prezentácia, sn. 14, 16–17; zošit, FilmMontage-02.jpg."
+    },
+    {
+      "id": "v2-11-A17",
+      "category": "quiz",
+      "question": "Ktoré tvrdenie o piatich typoch Ejzenštejnovej montáže je správne?",
+      "answers": [
+        "Vo filmovej sekvencii sa môžu navzájom kombinovať rôzne princípy montáže.",
+        "Ak má sekvencia emocionálny účinok, nemôže využívať časové pravidlo.",
+        "Rytmická montáž je možná iba v zvukovom filme.",
+        "Intelektuálna montáž je určená podľa počtu záberov v sekvencii."
+      ],
+      "correct": 0,
+      "explanation": "Typy montáže rozlišujú hlavné princípy a účinky strihovej skladby. Napríklad nadvýrazová montáž priamo využíva súhru metrického, rytmického a výrazového princípu.",
+      "source": "Prezentácia, sn. 14–15, 17–20; zošit, FilmMontage-02.jpg."
+    },
+    {
+      "id": "v2-11-B01",
+      "category": "practice",
+      "question": "V oboch sekvenciách vidíme presne ten istý neutrálny detail tváre. Potom nasleduje odlišný obraz podľa schémy. Ktoré vysvetlenie možného účinku na diváka najlepšie zodpovedá Kulešovovmu efektu?",
+      "answers": [
+        "Ak sa tvár nezmenila, vnímanie jej výrazu sa nemôže zmeniť.",
+        "V sekvencii I môže tvár pôsobiť radostne, v II znepokojene, pretože význam ovplyvňuje kontext ďalšieho záberu.",
+        "Rozdiel v dojme dokazuje, že herec zmenil výraz tváre.",
+        "Rozdiel v dojme vzniká výlučne z technickej kvality obrazu."
+      ],
+      "correct": 1,
+      "explanation": "Kulešovov efekt vysvetľuje, prečo môže tá istá tvár pôsobiť rôzne v spojení s odlišným kontextom. Narodeninová torta môže navodiť dojem radosti, rozbitý telefón obáv. Nejde o zaručenú rovnakú reakciu všetkých divákov.",
+      "source": "Prezentácia, sn. 9–10; zošit, FilmMontage-01.jpg.",
+      "visual": "kuleshov-context",
+      "alt": "Sekvencia I: totožný neutrálny detail tváre, potom narodeninová torta. Sekvencia II: totožný neutrálny detail tváre, potom rozbitý telefón."
+    },
+    {
+      "id": "v2-11-B02",
+      "category": "practice",
+      "question": "V exteriéri žiak nakrúti postavu, ktorá prichádza k dverám zľava a otvára ich. V inej budove nakrúti jej pokračujúci pohyb cez podobné dvere do interiéru. Divák má vnímať obidva zábery ako vstup do jednej budovy. Ktorý princíp je pre vytvorenie tohto filmového priestoru rozhodujúci?",
+      "answers": [
+        "Výrazová montáž.",
+        "Metrická montáž.",
+        "Kreatívna geografia.",
+        "Intelektuálna montáž."
+      ],
+      "correct": 2,
+      "explanation": "Vďaka vhodnému nadviazaniu pohybu a obrazu pôsobia dve skutočne odlišné lokality ako jeden filmový priestor. To je kreatívna geografia; nadviazanie pohybu môže zároveň využiť techniku Cutting on Action z predchádzajúcej témy.",
+      "source": "Prezentácia, sn. 11; zošit, FilmMontage-01.jpg."
+    },
+    {
+      "id": "v2-11-B03",
+      "category": "practice",
+      "question": "Pre krátku sekvenciu má strihač šesť rôznych záberov. Každý má vopred určené trvanie 2,5 s bez ohľadu na jeho obsah. Bez medzier a prekrytia: aký princíp montáže používa a aké bude celkové trvanie?",
+      "answers": [
+        "Rytmická montáž; 15 s.",
+        "Metrická montáž; 12,5 s.",
+        "Výrazová montáž; 15 s.",
+        "Metrická montáž; 15 s."
+      ],
+      "correct": 3,
+      "explanation": "Pravidlo rovnakej dĺžky všetkých záberov nezávisle od obsahu je metrické. Celkové trvanie je 6 × 2,5 = 15 s.",
+      "source": "Prezentácia, sn. 14, 16; zošit, FilmMontage-02.jpg."
+    },
+    {
+      "id": "v2-11-B04",
+      "category": "practice",
+      "question": "Strihač má zábery tanečníkov. V každom zábere trvá otočka inak dlho. Chce strihať presne v okamihu, keď sa konkrétna otočka dokončí, nie podľa pevného časového intervalu. Ktorú metódu montáže tým uprednostňuje?",
+      "answers": [
+        "Rytmickú.",
+        "Metrickú.",
+        "Intelektuálnu.",
+        "Výrazovú."
+      ],
+      "correct": 0,
+      "explanation": "Miesto strihu sa riadi konkrétnym pohybom v zábere. Takéto načasovanie je typické pre rytmický princíp, aj keď pri rôznych záberoch vznikajú rôzne časové dĺžky.",
+      "source": "Prezentácia, sn. 14, 17; zošit, FilmMontage-02.jpg."
+    },
+    {
+      "id": "v2-11-B05",
+      "category": "practice",
+      "question": "Autor klipu chce vytvoriť pocit osamelosti. Nejde mu o metaforu ani pevné trvanie záberov, ale o výber obrazov so spoločnou melancholickou náladou. Ktorý plán priamo zodpovedá výrazovej montáži?",
+      "answers": [
+        "Použiť ľubovoľné obrazy, každý presne na dve sekundy.",
+        "Spojiť prázdnu zastávku, sivú oblohu a opustenú ulicu na základe ich spoločnej tlmenej nálady.",
+        "Strihať zábery ľudí výlučne na konci každej otočky.",
+        "Porovnať hromadu mincí a zamknuté dvere, aby vznikla myšlienka, že bohatstvo nezaručuje slobodu."
+      ],
+      "correct": 1,
+      "explanation": "Výrazová montáž zjednocuje zábery podľa ich nálady a emocionálneho pôsobenia. Ostatné plány majú dominantne metrický, rytmický alebo intelektuálny zámer.",
+      "source": "Prezentácia, sn. 14, 18; zošit, FilmMontage-02.jpg."
+    },
+    {
+      "id": "v2-11-B06",
+      "category": "practice",
+      "question": "V krátkom filme sa striedajú obrazy pretekajúceho odpadkového koša s novou vecou zabalenou vo viacerých vrstvách plastu. Autor chce týmito obrazmi vyjadriť myšlienku, že nadmerné balenie prispieva k množstvu odpadu, bez vysvetľujúceho komentára. Ktorý typ montáže najlepšie vystihuje tento zámer?",
+      "answers": [
+        "Metrická.",
+        "Výrazová.",
+        "Intelektuálna.",
+        "Rytmická."
+      ],
+      "correct": 2,
+      "explanation": "Spojenie obrazov vytvára konkrétne posolstvo o súvislosti medzi balením a odpadom. Hlavným zámerom je vyvolať myšlienku zo vzájomného vzťahu obrazov, preto ide o intelektuálnu montáž.",
+      "source": "Prezentácia, sn. 14, 20; zošit, FilmMontage-02.jpg."
+    },
+    {
+      "id": "v2-11-B07",
+      "category": "practice",
+      "question": "Pri montáži napínavej scény strihač postupne skracuje zábery podľa určenej časovej schémy, v rámci nej vyberá momenty dopadu krokov a zjednocuje scény tlmeným svetlom pre pocit napätia. Ktorý typ montáže najlepšie vystihuje súhru všetkých troch princípov?",
+      "answers": [
+        "Iba metrická.",
+        "Iba rytmická.",
+        "Iba výrazová.",
+        "Nadvýrazová."
+      ],
+      "correct": 3,
+      "explanation": "V zadaní sa kombinujú časová schéma (metrický princíp), pohyb v záberoch (rytmický princíp) aj spoločná emocionálna atmosféra (výrazový princíp). Ich súhra je typická pre nadvýrazovú montáž.",
+      "source": "Prezentácia, sn. 14–15, 19; zošit, FilmMontage-02.jpg."
+    },
+    {
+      "id": "v2-11-C01",
+      "category": "master",
+      "question": "Žiak chce experimentálne overiť, či samotné spojenie záberov mení dojem z neutrálnej tváre. Ktorý postup umožní najlepšie porovnať vplyv obsahu druhého záberu bez toho, aby súčasne menil iné podstatné prvky?",
+      "answers": [
+        "V oboch verziách použiť totožný záber tváre, rovnaké trvanie a rovnaký zvuk; zmeniť iba nasledujúci obraz a porovnať reakcie divákov.",
+        "V každej verzii použiť iný výraz herca a iný nasledujúci obraz.",
+        "V jednej verzii zmeniť nasledujúci obraz aj hudbu a zrýchliť všetky strihy.",
+        "V druhej verzii použiť rovnaký nasledujúci obraz, ale zmeniť výraz tváre aj jej osvetlenie."
+      ],
+      "correct": 0,
+      "explanation": "Pri porovnávacom pokuse sa má meniť iba skúmaný faktor: kontext nasledujúceho obrazu. Ak zmeníme aj výraz tváre, osvetlenie, rytmus či hudbu, nevieme rozdiel v dojme jednoznačne pripísať Kulešovovmu efektu.",
+      "source": "Prezentácia, sn. 9–10, 12; zošit, FilmMontage-01.jpg."
+    },
+    {
+      "id": "v2-11-C02",
+      "category": "master",
+      "question": "Pri metrickej montáži má video 24 fps. Pravidlo pre štyri za sebou idúce zábery je: prvý trvá 3 s, každý nasledujúci je o 0,5 s kratší. Načasovanie nezávisí od obsahu záberov. Ktorý plán počtu snímok a celkového trvania je správny?",
+      "answers": [
+        "72 – 60 – 48 – 36 snímok; spolu 8,5 s.",
+        "72 – 60 – 48 – 36 snímok; spolu 9 s.",
+        "72 – 48 – 24 – 12 snímok; spolu 6,5 s.",
+        "72 – 72 – 72 – 72 snímok; spolu 12 s."
+      ],
+      "correct": 1,
+      "explanation": "Dĺžky sú 3; 2,5; 2 a 1,5 s, teda spolu 9 s. Pri 24 fps zodpovedajú 72, 60, 48 a 36 snímkam. Metrická montáž môže pracovať aj s vopred určeným skracovaním záberov.",
+      "source": "Prezentácia, sn. 14, 16; zošit, FilmMontage-02.jpg; téma 02 – Frame rate."
+    },
+    {
+      "id": "v2-11-C03",
+      "category": "master",
+      "question": "Tri verzie krátkeho filmu používajú rovnaký materiál, ale majú rôzne hlavné pravidlá strihu. Podľa tabuľky priraď verziám dominantný typ montáže.",
+      "answers": [
+        "I. Metrická; II. Rytmická; III. Výrazová.",
+        "I. Intelektuálna; II. Výrazová; III. Rytmická.",
+        "I. Rytmická; II. Výrazová; III. Intelektuálna.",
+        "I. Výrazová; II. Nadvýrazová; III. Metrická."
+      ],
+      "correct": 2,
+      "explanation": "I: strih reaguje na pohyb (rytmická). II: výber vychádza z emocionálneho zladenia (výrazová). III: zámerom je vyjadriť myšlienku prostredníctvom spojenia obrazov (intelektuálna).",
+      "source": "Prezentácia, sn. 14, 17–20; zošit, FilmMontage-02.jpg.",
+      "support": {
+        "headers": [
+          "Verzia",
+          "Hlavné pravidlo"
+        ],
+        "rows": [
+          [
+            "I",
+            "Strihy podľa pohybu pracovníkov; bez pevnej dĺžky."
+          ],
+          [
+            "II",
+            "Výber obrazov podľa pokojnej svetelnej atmosféry; cieľom je pocit pokoja."
+          ],
+          [
+            "III",
+            "Kontrast plného skladu s prázdnymi regálmi; cieľom je myšlienka o nerovnomernom prístupe k tovaru."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "v2-11-C04",
+      "category": "master",
+      "question": "Postava a zamknutá brána boli nakrútené na rôznych, vzdialených miestach. Žiak spojí jej pohľad, záber brány a neutrálny detail tváre tak, aby vznikol dojem, že postava vidí bránu a je znepokojená. V inej verzii nahradí iba záber brány obrazom otvorených dverí, a dojem z nezmenenej tváre sa môže zmeniť. Ktorá dvojica princípov najlepšie vysvetľuje vytvorenie priestoru aj zmenu dojmu z tváre?",
+      "answers": [
+        "Metrická a rytmická montáž.",
+        "Kreatívna geografia a metrická montáž.",
+        "Intelektuálna a rytmická montáž.",
+        "Kreatívna geografia a Kulešovov efekt."
+      ],
+      "correct": 3,
+      "explanation": "Kreatívna geografia vysvetľuje dojem spoločného priestoru z nezávislých lokalít. Kulešovov efekt vysvetľuje, prečo môže rovnaký neutrálny detail tváre v kontexte zamknutej brány pôsobiť znepokojene.",
+      "source": "Prezentácia, sn. 9–12; zošit, FilmMontage-01.jpg."
+    },
+    {
+      "id": "v2-11-C05",
+      "category": "master",
+      "question": "Cieľom je nadvýrazová montáž, ktorá splní tri podmienky: štyri zábery majú presne trvanie 4, 3, 2 a 1 s; strihy majú nadväzovať na konkrétne momenty pohybu; všetky obrazy majú podporovať rovnakú tiesnivú náladu. Každý plán v tabuľke je technicky uskutočniteľný. Ktorý splní všetky tri podmienky?",
+      "answers": [
+        "Plán A.",
+        "Plán B.",
+        "Plán C.",
+        "Plán D."
+      ],
+      "correct": 0,
+      "explanation": "Plán A spĺňa všetky tri požiadavky: predpísané dĺžky, nadviazanie na rytmus pohybu a emocionálnu súdržnosť. B ignoruje pohyb, C nedodrží časové pravidlo a D nezachová spoločné emocionálne ladenie.",
+      "source": "Prezentácia, sn. 14–15, 19; zošit, FilmMontage-02.jpg.",
+      "support": {
+        "headers": [
+          "Plán",
+          "Dĺžky (s)",
+          "Strih podľa pohybu",
+          "Nálada"
+        ],
+        "rows": [
+          [
+            "A",
+            "4 – 3 – 2 – 1",
+            "Áno",
+            "Tiesnivá vo všetkých"
+          ],
+          [
+            "B",
+            "4 – 3 – 2 – 1",
+            "Nie",
+            "Tiesnivá vo všetkých"
+          ],
+          [
+            "C",
+            "3 – 3 – 2 – 2",
+            "Áno",
+            "Tiesnivá vo všetkých"
+          ],
+          [
+            "D",
+            "4 – 3 – 2 – 1",
+            "Áno",
+            "Striedavo tiesnivá a veselá"
+          ]
+        ]
+      }
+    }
+  ]
+}

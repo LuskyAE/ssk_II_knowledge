@@ -1,6 +1,6 @@
-# SSK II Knowledge v2.0.10 – témy 01 až 10
+# SSK II Knowledge v2.0.11 – témy 01 až 11
 
-Spoločný portál, 290 otázok a úloh:
+Spoločný portál, 319 otázok a úloh:
 - 01 Video štandardy: 17 kvíz + 7 prax + 5 MASTER.
 - 02 Frame rate a metódy snímania: 17 kvíz + 7 prax + 5 MASTER.
 - 03 Pomer strán a tvar pixelu: 17 kvíz + 7 prax + 5 MASTER.
@@ -11,9 +11,10 @@ Spoločný portál, 290 otázok a úloh:
 - 08 Scenár: 17 kvíz + 7 prax + 5 MASTER.
 - 09 Filmové zábery: 17 kvíz + 7 prax + 5 MASTER.
 - 10 Techniky strihu: 17 kvíz + 7 prax + 5 MASTER.
+- 11 Filmová montáž: 17 kvíz + 7 prax + 5 MASTER.
 
-Téma 10 je nová, pripravená na učiteľskú kontrolu. Všetky zdrojové JSON
-tém 01 až 09 sú bitovo identické s verziou 2.0.9. Zachované sú aj
+Téma 11 je nová, pripravená na učiteľskú kontrolu. Všetky zdrojové JSON
+tém 01 až 10 sú bitovo identické s verziou 2.0.10. Zachované sú aj
 identifikátory existujúcich otázok a lokálny pokrok.
 
 ## Aktualizácia GitHub Pages
@@ -34,9 +35,10 @@ identifikátory existujúcich otázok a lokálny pokrok.
    - https://luskyae.github.io/ssk_II_knowledge/?tema=08
    - https://luskyae.github.io/ssk_II_knowledge/?tema=09
    - https://luskyae.github.io/ssk_II_knowledge/?tema=10
+   - https://luskyae.github.io/ssk_II_knowledge/?tema=11
 
 Pôvodný topics.json môže v repozitári zostať. Nové rozhranie ho
-enačítava. Build skript vyberá len explicitne povolené kapitoly 01 až 10. Keď pribudne ďalšia skontrolovaná kapitola, pridaj
+enačítava. Build skript vyberá len explicitne povolené kapitoly 01 až 11. Keď pribudne ďalšia skontrolovaná kapitola, pridaj
 ju do zoznamu enabled v build.py a spusti python3 build.py. Nenahrávaj balík,
 ktorý obsahuje len novú tému – vždy generuj spoločný data/topics.js.
 
@@ -44,8 +46,8 @@ ktorý obsahuje len novú tému – vždy generuj spoločný data/topics.js.
 
 - index.html – spoločné rozhranie, výber tém a kategórií.
 - style.css, app.js – štýly a aplikácia.
-- data/01_video_standardy.json, data/02_frame_rate.json, data/03_aspect_ratio.json, data/04_kompresia.json, data/05_formaty_kontajnery.json, data/06_farebne_modely.json, data/07_sdr_hdr.json, data/08_scenar.json, data/09_filmove_zabery.json, data/10_techniky_strihu.json – otázky.
-- data/topics.js – spoločný dátový balík obsahujúci všetkých desať tém.
+- data/01_video_standardy.json, data/02_frame_rate.json, data/03_aspect_ratio.json, data/04_kompresia.json, data/05_formaty_kontajnery.json, data/06_farebne_modely.json, data/07_sdr_hdr.json, data/08_scenar.json, data/09_filmove_zabery.json, data/10_techniky_strihu.json, data/11_filmova_montaz.json – otázky.
+- data/topics.js – spoločný dátový balík obsahujúci všetkých jedenásť tém.
 - build.py – generuje dátový balík a samostatný offline HTML súbor.
 - test_logic.cjs – automatická kontrola aplikačnej logiky.
 - README.md – tento návod.
@@ -298,8 +300,7 @@ Podklady učiteľa: 02_Video.zip, zložka 17 Techniky Strihu.
 Všetkých 29 nových otázok má pole source. Prax a MASTER sa opierajú o
 nové konkrétne situácie a všetky údaje potrebné na riešenie uvádzajú v
 zadaní. Pokryté sú Murchove princípy, strihová skladba a všetky hlavné
-strihové techniky z prezentácie. Základné kategórie montáže budú
-predmetom samostatnej témy.
+strihové techniky z prezentácie. Základné kategórie montáže sú predmetom samostatnej témy 11.
 
 Redakčné a didaktické spresnenia:
 - Murchove princípy sú vodidlá; emócia, príbeh a rytmus majú prednosť.
@@ -322,10 +323,62 @@ Redakčné a didaktické spresnenia:
   nevyžaduje sieť ani externé obrázky.
 - Pôvodný učebný materiál nebol menený.
 
+## Téma 11 – zdroje a obsahová kontrola
+
+Podklady učiteľa: 02_Video.zip, zložka 18 Filmová Montáž.
+- Filmová montáž.pptx, snímky 2–20.
+- FilmMontage-01.jpg a -02.jpg, pracovný zošit.
+- V zložke nie je samostatný školský kvíz.
+
+Všetkých 29 otázok odkazuje na učivo prostredníctvom poľa source.
+Historická časť, Kulešovov efekt, kreatívna geografia a päť metód
+montáže podľa Ejzenštejna. Otázky praxe a MASTER pracujú s novými
+scénami; odpovede sa neodvíjajú od znalosti celých ukážkových filmov.
+
+Redakčné a didaktické spresnenia:
+- Upravila sa formulácia historického kontextu, nie pôvodný podklad.
+  Vo februárovej revolúcii roku 1917 abdikoval cár, v októbrovej
+  revolúcii boľševici zvrhli dočasnú vládu. Nesprávne tvrdenie zo snímky
+  2 o zvrhnutí cára boľševikmi sa neskúša.
+- Vznik štátnej filmovej školy v Moskve roku 1919 je overený.
+  Nehodnotíme nejednoznačné tvrdenie o absolútne prvej filmovej škole,
+  presný počet obyvateľov, Leninov osobný vkus ani rebríčky popularity.
+- Kulešovov efekt môže ovplyvniť interpretáciu nezmeneného záberu;
+  nezaručuje identickú reakciu všetkých divákov. Schéma ukazuje
+  totožnú neutrálnu tvár a dve odlišné situácie. Ide o originálny
+  didaktický príklad, nie rekonštrukciu historického filmu.
+- Metrická montáž je založená na dĺžkach záberov podľa časového
+  pravidla. Rovnaké dĺžky sú príklad, nie jediná prípustná schéma.
+  Pri rytmickej montáži je rozhodujúci pohyb či dianie v zábere;
+  hudba môže pomáhať, ale nie je nutná.
+- Výrazová montáž sleduje emocionálny výraz, intelektuálna vznik
+  myšlienky zo vzťahu obrazov. Ich účinky sa môžu prekrývať.
+  Pri klasifikácii otázky zreteľne stanovujú hlavný zámer.
+- Nadvýrazová montáž spája metrický, rytmický a výrazový princíp.
+  Zadania nepredpokladajú, že typy montáže sú vzájomne výlučné.
+- Uplatňuje sa slovenské názvoslovie zo školského materiálu;
+  pri menách uvádzame Kulešov a Ejzenštejn (Kuleshov, Eisenstein).
+- Schéma je vykreslená priamo v aplikácii, má textovú alternatívu
+  a nepotrebuje sieť ani prevzaté filmové obrazy.
+
+Doplnkové odborné overenie:
+- USHMM: Russian Revolution, 1917.
+  https://encyclopedia.ushmm.org/content/en/article/the-russian-revolution-1917
+- VGIK: história školy.
+  https://vgik.info/stages-history/
+- University of California Press: Kuleshov on Film.
+  https://www.ucpress.edu/flyer/books/kuleshov-on-film/paper
+- EBSCO Research Starters: Kuleshov and Pudovkin Introduce Montage to Filmmaking.
+  https://www.ebsco.com/research-starters/film/kuleshov-and-pudovkin-introduce-montage-filmmaking/
+- S. Eisenstein: The Filmic Fourth Dimension, The Eisenstein Reader.
+  https://torch.ox.ac.uk/sitefiles/eisenstein-the-fourth-dimenson-in-cinema.pdf
+- M. Smith: The Kuleshov Fallacy (Oxford University Press).
+  https://blog.oup.com/2018/06/the-kuleshov-fallacy/
+
 ## Kontrola
 
-node test_logic.cjs – úspešne otestovaných všetkých 290 otázok, zobrazenie
-desiatich tém, QR trasy 01 až 10, premiešavanie odpovedí, vyhodnotenie, tréning
+node test_logic.cjs – úspešne otestovaných všetkých 319 otázok, zobrazenie
+jedenástich tém, QR trasy 01 až 11, premiešavanie odpovedí, vyhodnotenie, tréning
 chybných odpovedí, MASTER, nezávislý pokrok, reset, neplatné trasy, podporné
 tabuľky, schéma tvaru pixelu a schéma chroma subsamplingu. Výpočty aj závislosti referenčných snímok
 v téme 04 boli overené nezávisle od logiky aplikácie. V téme 05 boli
@@ -346,6 +399,9 @@ počet otázok a integrita balíka. Prvých osem zdrojových JSON je bitovo
 identických s v2.0.8. V téme 10 bola overená schéma J/L strihu,
 časové rozdiely, počty otázok, úplnosť zdrojových odkazov a integrita
 HTML aj ZIP. Prvých deväť zdrojových JSON je bitovo identických s v2.0.9.
-Vizuálny test v reálnom
+V téme 11 boli overené štruktúra schémy, časové a snímkové výpočty,
+jedinečné riešenie plánu nadvýrazovej montáže, úplnosť otázok a
+integrita HTML aj ZIP. Prvých desať zdrojových JSON je bitovo identických
+s v2.0.10. Vizuálny test v reálnom
 prehliadači nebol vykonaný (spúšťací skript Chromium je dostupný,
 ale jeho binárka chýba).

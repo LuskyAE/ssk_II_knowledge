@@ -100,3 +100,27 @@ main{flex:1;max-width:1120px;width:100%;margin:auto;padding:39px clamp(16px,4vw,
 .edit-segment{display:grid;place-items:center;min-width:0;font-size:12px;font-weight:800;color:#fff}
 .edit-a{background:#355d85;border-right:2px solid #fff}.edit-b{background:#137667;flex:1}
 .edit-track.cut-4 .edit-a{width:40%}.edit-track.cut-6 .edit-a{width:60%}
+
+
+/* Téma 11 – pôvodná schéma Kulešovovho efektu. */
+.ku-diagram{display:grid;max-width:440px;margin:auto;gap:15px}
+.ku-sequence{display:grid;grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr);gap:7px;align-items:start}
+.ku-title{grid-column:1/-1;font-size:14px}
+.ku-shot{min-width:0;text-align:center}
+.ku-frame{position:relative;overflow:hidden;aspect-ratio:16/9;border:1px solid #687d89;border-radius:4px;display:grid;place-items:center}
+.ku-portrait{background:#d1dce3}
+.ku-face{position:relative;width:38%;height:84%;border-radius:46% 46% 43% 43%;background:#c99075;box-shadow:inset 0 6px #54433d}
+.ku-face span{position:absolute;display:block}
+.ku-eye{top:40%;width:10%;height:5%;border-radius:50%;background:#392f2d}
+.ku-eye-l{left:23%}.ku-eye-r{right:23%}
+.ku-nose{left:47%;top:47%;height:15%;width:6%;border-radius:2px;background:#a86a54}
+.ku-mouth{left:35%;top:74%;width:30%;height:3%;background:#75473c;border-radius:1px}
+.ku-context-cake{background:#f1ddba}
+.ku-cake{position:relative;width:54%;height:37%;margin-top:16%;border-radius:5px 5px 7px 7px;background:linear-gradient(to bottom,#f1a6a6 0 27%,#ad6140 27% 44%,#f6dfb9 44% 64%,#ad6140 64%);box-shadow:0 4px 0 2px #e9eef0}
+.ku-cake::before{content:'';position:absolute;left:46%;top:-50%;width:8%;height:52%;border-radius:2px;background:#397d80}
+.ku-cake::after{content:'';position:absolute;left:45%;top:-77%;width:10%;height:29%;border-radius:60% 40% 55% 40%;background:#e8a22a}
+.ku-context-phone{background:#d7e1df}
+.ku-phone{position:relative;width:31%;height:82%;background:#284957;border:4px solid #293239;border-radius:6px;transform:rotate(12deg)}
+.ku-phone::after{content:'';position:absolute;inset:0;background:linear-gradient(45deg,transparent 47%,#d1e3e7 48% 50%,transparent 51%),linear-gradient(112deg,transparent 49%,#d1e3e7 50% 52%,transparent 53%)}
+.ku-arrow{font-size:clamp(16px,4vw,25px);text-align:center;align-self:center;transform:translateY(-10px)}
+.ku-shot-label{font-size:12px;line-height:1.35;margin-top:5px;overflow-wrap:anywhere}
