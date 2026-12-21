@@ -1,0 +1,524 @@
+{
+  "id": "08",
+  "title": "Scenár",
+  "description": "Literárny a technický scenár, formátovanie, prechody, storyboard a natáčací plán.",
+  "version": "2.0-pilot.1",
+  "questions": [
+    {
+      "id": "v2-08-A01",
+      "category": "quiz",
+      "question": "Čo je scenár v kontexte tvorby filmu?",
+      "answers": [
+        "Návod na výrobu diela, ktorý podľa svojho typu opisuje príbeh alebo spôsob jeho realizácie.",
+        "Zoznam už natočených záberov zoradených podľa času ich uloženia.",
+        "Výlučne zoznam hercov a rekvizít potrebných na nakrúcanie.",
+        "Hotová zostrihaná a ozvučená verzia filmu."
+      ],
+      "correct": 0,
+      "explanation": "Scenár slúži ako základ pre prípravu a realizáciu filmu, divadelnej hry alebo televízneho programu. Filmový scenár sa v učive delí na literárny a technický.",
+      "source": "Prezentácia, sn. 2–3; zošit, Screenplay-01.jpg."
+    },
+    {
+      "id": "v2-08-A02",
+      "category": "quiz",
+      "question": "Ktorý druh filmového scenára podľa učiva vzniká ako prvý a kto je jeho autorom?",
+      "answers": [
+        "Technický scenár; scenárista.",
+        "Literárny scenár; scenárista.",
+        "Literárny scenár; kameraman v spolupráci so strihačom.",
+        "Technický scenár; režisér a kameraman."
+      ],
+      "correct": 1,
+      "explanation": "Literárny scenár vytvára scenárista. Opisuje príbeh a je podkladom, na základe ktorého sa následne pripravuje technický scenár.",
+      "source": "Prezentácia, sn. 3–4; zošit, Screenplay-01.jpg; kvíz, otázka 1."
+    },
+    {
+      "id": "v2-08-A03",
+      "category": "quiz",
+      "question": "Ako sa literárny scenár líši od technického scenára?",
+      "answers": [
+        "Literárny určuje technické nastavenia kamery; technický opisuje predovšetkým príbeh.",
+        "Literárny obsahuje iba dialógy; technický obsahuje iba zoznam hercov.",
+        "Literárny vyjadruje, čo sa vo filme odohráva; technický rozpracúva konkrétny spôsob realizácie záberov.",
+        "Literárny určuje harmonogram nakrúcania; technický slúži iba na čítanie dialógov."
+      ],
+      "correct": 2,
+      "explanation": "Literárny scenár hovorí predovšetkým, čo točiť: dej, akcie a dialógy. Technický scenár rozpisuje zábery a spôsob ich nakrúcania.",
+      "source": "Prezentácia, sn. 3–5 a 26–29; kvíz, otázky 1 a 5."
+    },
+    {
+      "id": "v2-08-A04",
+      "category": "quiz",
+      "question": "Kto sa podľa učiva najviac podieľa na príprave technického scenára a čo pri tom využíva?",
+      "answers": [
+        "Scenárista a herci; vychádzajú iba z natáčacieho plánu.",
+        "Producent a strihač; vychádzajú výlučne zo zoznamu rekvizít.",
+        "Kameraman a herci; technický scenár vytvárajú pred napísaním príbehu.",
+        "Režisér a kameraman; vychádzajú z literárneho scenára."
+      ],
+      "correct": 3,
+      "explanation": "Technický scenár vzniká na základe literárneho. Režisér a kameraman v ňom konkretizujú zábery a potrebné postupy.",
+      "source": "Prezentácia, sn. 3, 26–27; zošit, Screenplay-03.jpg; kvíz, otázka 5."
+    },
+    {
+      "id": "v2-08-A05",
+      "category": "quiz",
+      "question": "Aký spôsob písania je vhodný pre akciu v školskom literárnom scenári?",
+      "answers": [
+        "Stručné, konkrétne opísanie toho, čo sa deje, v prítomnom čase.",
+        "Podrobný technický opis objektívu a pohybu kamery pri každej vete.",
+        "Rozsiahly opis minulosti postavy bez súvisu s aktuálnym dejom.",
+        "Opis každej akcie v budúcom čase, pretože film ešte nie je natočený."
+      ],
+      "correct": 0,
+      "explanation": "Akcia opisuje, čo sa práve deje. Používa sa prítomný čas a stručné, zrozumiteľné formulácie. Konkrétne technické pokyny patria predovšetkým do technického scenára.",
+      "source": "Prezentácia, sn. 7, 13; zošit, Screenplay-01.jpg."
+    },
+    {
+      "id": "v2-08-A06",
+      "category": "quiz",
+      "question": "Aké písmo a veľkosť sa podľa školského formátu používajú na písanie literárneho scenára?",
+      "answers": [
+        "Arial, 12 bodov; proporcionálne písmo.",
+        "Courier alebo Courier New, 12 bodov; neproporcionálne písmo.",
+        "Courier New, 10 bodov; neproporcionálne písmo.",
+        "Times New Roman, 14 bodov; proporcionálne písmo."
+      ],
+      "correct": 1,
+      "explanation": "Podľa učiva ide o neproporcionálne písmo Courier alebo Courier New vo veľkosti 12 bodov. Školské podklady uvádzajú pri tlačenej verzii spravidla jednostrannú tlač a krúžkovú väzbu. Jednotný formát uľahčuje čítanie scenára a orientačný odhad stopáže.",
+      "source": "Prezentácia, sn. 8–9; zošit, Screenplay-01.jpg."
+    },
+    {
+      "id": "v2-08-A07",
+      "category": "quiz",
+      "question": "Čo vyjadruje pravidlo „jedna strana scenára ≈ jedna minúta filmu“?",
+      "answers": [
+        "Jedna strana scenára je vždy presne jedna minúta hotového filmu.",
+        "Jednu stranu scenára musí štáb nakrútiť za jednu minútu.",
+        "Ide o orientačný odhad dĺžky výsledného filmu pri štandardnom formáte scenára.",
+        "Každá scéna musí trvať jednu minútu bez ohľadu na počet strán."
+      ],
+      "correct": 2,
+      "explanation": "Pravidlo pomáha približne odhadnúť stopáž. Skutočná dĺžka závisí od akcie, dialógov, tempa a realizácie, takže nejde o zaručený čas filmu ani nakrúcania.",
+      "source": "Prezentácia, sn. 9."
+    },
+    {
+      "id": "v2-08-A08",
+      "category": "quiz",
+      "question": "Ktorá skupina uvádza všetkých šesť základných textových polí filmového scenára podľa prezentácie?",
+      "answers": [
+        "Nadpis, akcia, postava, dialóg, záber, storyboard.",
+        "Nadpis, miesto, čas, postava, dialóg, natáčací plán.",
+        "Nadpis, akcia, postava, dialóg, vsuvka, storyboard.",
+        "Nadpis, akcia, postava, dialóg, vsuvka, prechod."
+      ],
+      "correct": 3,
+      "explanation": "V učive sa rozlišuje šesť polí: Scene Heading (nadpis), Action (akcia), Character (postava), Dialog (dialóg), Parenthetical (vsuvka) a Cut (prechod). Natáčací plán a storyboard sú samostatné pomôcky.",
+      "source": "Prezentácia, sn. 10–11; zošit, Screenplay-01.jpg až -03.jpg; kvíz, otázka 4."
+    },
+    {
+      "id": "v2-08-A09",
+      "category": "quiz",
+      "question": "Ktoré údaje obsahuje nadpis scény (Scene Heading) podľa školského formátu?",
+      "answers": [
+        "Označenie interiéru alebo exteriéru, miesto a čas; počasie je nepovinné.",
+        "Meno hovoriacej postavy, smer kamery a čas; miesto je nepovinné.",
+        "Iba názov miesta a meno hlavnej postavy.",
+        "Číslo záberu, typ záberu a pohyb kamery."
+      ],
+      "correct": 0,
+      "explanation": "Nadpis scény sa píše veľkými písmenami. INT. označuje interiér a EXT. exteriér; nasleduje miesto a čas deja. V podkladoch môže byť doplnené aj počasie.",
+      "source": "Prezentácia, sn. 12; zošit, Screenplay-01.jpg."
+    },
+    {
+      "id": "v2-08-A10",
+      "category": "quiz",
+      "question": "Na ktoré tri otázky má odpovedať opis akcie podľa prezentácie?",
+      "answers": [
+        "KEDY, AKÝ OBJEKTÍV, AKÝ STRIH.",
+        "KTO, KDE, ČO.",
+        "KTO, AKÝ KOSTÝM, AKÝ UHOL KAMERY.",
+        "AKÝ ZÁBER, AKÝ POHYB, AKÁ VÄZBA."
+      ],
+      "correct": 1,
+      "explanation": "Podľa učiva má byť z akcie jasné, kto koná, kde sa dej odohráva a čo sa deje. Literárny opis sa nemá meniť na podrobný technický rozpis záberov.",
+      "source": "Prezentácia, sn. 7, 13; zošit, Screenplay-01.jpg."
+    },
+    {
+      "id": "v2-08-A11",
+      "category": "quiz",
+      "question": "Ktoré štyri kategórie uvádza učivo v časti o zvýrazňovaní slov v texte akcie?",
+      "answers": [
+        "Postava, miesto, kostým a dialóg.",
+        "Zvuk, rozlíšenie, pohyb kamery a počasie.",
+        "Postava, zvuk, kamera (napr. „vidíme“) a časové určenie.",
+        "Postava, rekvizita, vsuvka a nasledujúca strana."
+      ],
+      "correct": 2,
+      "explanation": "Prezentácia uvádza postavu pri prvom výskyte, významný zvuk, upozornenie na to, čo vidíme (v školskom výklade kamera), a časové určenie, napríklad NESKÔR. Ide o konvenciu z učiva, nie povinnosť zvýrazniť každé také slovo.",
+      "source": "Prezentácia, sn. 14; zošit, Screenplay-01.jpg; kvíz, otázka 3."
+    },
+    {
+      "id": "v2-08-A12",
+      "category": "quiz",
+      "question": "Ako je podľa školského formátu zapísaná postava v poli Character bezprostredne pred jej replikou?",
+      "answers": [
+        "Malými písmenami v ľavom okraji stránky.",
+        "Veľkými písmenami v pravom okraji stránky ako prechod.",
+        "V zátvorke vnútri dialógu, bez samostatného poľa.",
+        "Veľkými písmenami nad dialógom v strednej časti stránky."
+      ],
+      "correct": 3,
+      "explanation": "Meno postavy pred replikou sa píše veľkými písmenami v poli postavy. Ak postava nemá vlastné meno, môže ju označovať všeobecný názov, napríklad POLICAJT.",
+      "source": "Prezentácia, sn. 15, 18; zošit, Screenplay-02.jpg."
+    },
+    {
+      "id": "v2-08-A13",
+      "category": "quiz",
+      "question": "Kde a v akej podobe sa podľa školského formátu zapíše, že postava MARTIN hovorí, ale práve ju nevidíme?",
+      "answers": [
+        "MARTIN (M.O.) – v poli postavy nad dialógom.",
+        "(M.O.) MARTIN – v nadpise scény.",
+        "MARTIN (POKR.) – v poli postavy nad dialógom.",
+        "M.O. – v pravom okraji stránky ako prechod."
+      ],
+      "correct": 0,
+      "explanation": "Školské podklady používajú skratku M.O. (mimo obraz) v zátvorke za menom hovoriacej postavy. Nejde o údaj o tom, či je scéna v interiéri alebo exteriéri.",
+      "source": "Prezentácia, sn. 16; zošit, Screenplay-02.jpg; kvíz, otázka 2."
+    },
+    {
+      "id": "v2-08-A14",
+      "category": "quiz",
+      "question": "Na čo slúži označenie POKR. za menom postavy v školskom formáte scenára?",
+      "answers": [
+        "Oznamuje, že ide o prvý výskyt novej postavy.",
+        "Označuje pokračovanie repliky postavy po prerušení akciou alebo novou stranou.",
+        "Označuje, že postava hovorí mimo obrazu.",
+        "Označuje nový typ prechodu medzi scénami."
+      ],
+      "correct": 1,
+      "explanation": "POKR. znamená pokračovanie. Používa sa pri nadviazaní na rozdelený dialóg tej istej postavy, napríklad po vloženej akcii alebo po zalomení stránky.",
+      "source": "Prezentácia, sn. 16–17; zošit, Screenplay-02.jpg."
+    },
+    {
+      "id": "v2-08-A15",
+      "category": "quiz",
+      "question": "Kam sa v literárnom scenári zapíše samotná veta, ktorú postava vysloví?",
+      "answers": [
+        "Do nadpisu scény vedľa času.",
+        "Do akcie, zarovnaná ako ostatné opisy deja.",
+        "Do poľa dialógu v užšom stĺpci pod označením postavy.",
+        "Do poľa prechodu v pravom okraji strany."
+      ],
+      "correct": 2,
+      "explanation": "Dialóg predstavuje vyslovenú repliku. Podľa školského formátu je pod označením postavy, v užšom stĺpci v strednej časti stránky.",
+      "source": "Prezentácia, sn. 18; zošit, Screenplay-02.jpg až -03.jpg."
+    },
+    {
+      "id": "v2-08-A16",
+      "category": "quiz",
+      "question": "Akú úlohu má vsuvka (Parenthetical) pri dialógu?",
+      "answers": [
+        "Určuje čas a miesto celej scény.",
+        "Rozpisuje všetky pohyby kamery počas repliky.",
+        "Označuje zmenu scény a nový záber.",
+        "Stručne spresňuje spôsob reči, adresáta alebo činnosť postavy pri hovorení."
+      ],
+      "correct": 3,
+      "explanation": "Vsuvka býva v zátvorke v rámci dialógového bloku, napríklad (šeptom) alebo (k Eve). Slúži ako krátky pokyn pre herca; samostatný rozsiahlejší opis deja patrí do akcie.",
+      "source": "Prezentácia, sn. 19; zošit, Screenplay-02.jpg až -03.jpg."
+    },
+    {
+      "id": "v2-08-A17",
+      "category": "quiz",
+      "question": "Ako sa podľa školského formátu zapisuje explicitný prechod STRIH medzi scénami?",
+      "answers": [
+        "Do pravého okraja strany; nemá ním začínať nová strana.",
+        "Do ľavého okraja pred každé meno postavy; má ním začínať nová strana.",
+        "Do úzkeho stĺpca dialógu za posledné slovo repliky.",
+        "Výhradne ako skratka v nadpise nasledujúcej scény."
+      ],
+      "correct": 0,
+      "explanation": "V podkladoch sa STRIH uvádza v pravom okraji a nemá byť osamotený na začiatku novej stránky. V praxi nie je potrebné explicitne označovať každý bežný strih.",
+      "source": "Prezentácia, sn. 20; zošit, Screenplay-02.jpg."
+    },
+    {
+      "id": "v2-08-B01",
+      "category": "practice",
+      "question": "Scéna sa odohráva v noci vonku pred školou. Ktorý zápis nadpisu scény je správny podľa školského formátu?",
+      "answers": [
+        "INT. PRED ŠKOLOU – NOC",
+        "EXT. PRED ŠKOLOU – NOC",
+        "EXT. PRED ŠKOLOU – DEŇ",
+        "Pred školou – noc"
+      ],
+      "correct": 1,
+      "explanation": "EXT. znamená exteriér, teda priestor vonku. Nadpis zahŕňa miesto aj čas, všetko veľkými písmenami. Počasie sa nemusí uviesť.",
+      "source": "Prezentácia, sn. 12; zošit, Screenplay-01.jpg.",
+      "title": "Nadpis scény"
+    },
+    {
+      "id": "v2-08-B02",
+      "category": "practice",
+      "question": "Do školského literárneho scenára zapisuješ prvý výskyt postavy NINA. Vchádza do triedy a ozve sa výrazný tresk dverí. Ktorý opis akcie najlepšie dodržiava školské pravidlá?",
+      "answers": [
+        "Nina vošla do triedy. Za ňou sa ozval tresk dverí.",
+        "NINA vstupuje do TRIEDY. Kamera sa otočí o 90° a zaznamená tresk dverí.",
+        "NINA vchádza do triedy. Za ňou sa ozve TRESK dverí.",
+        "NINA: (vchádza do triedy) Za mnou sa ozval tresk."
+      ],
+      "correct": 2,
+      "explanation": "Opis akcie je stručný, v prítomnom čase a bez technického povelu. Pri prvom výskyte je meno NINA veľkými písmenami; výrazný zvuk TRESK je zvýraznený podľa učiva.",
+      "source": "Prezentácia, sn. 7, 13–14; zošit, Screenplay-01.jpg.",
+      "title": "Zápis akcie"
+    },
+    {
+      "id": "v2-08-B03",
+      "category": "practice",
+      "question": "Eva je za dverami a divák ju nevidí. Šepká vetu „Som tu.“ Ako v školskom scenári správne rozdelíš zápis do troch polí?",
+      "answers": [
+        "Postava: EVA (POKR.) / Vsuvka: (šeptom) / Dialóg: Som tu.",
+        "Postava: EVA / Vsuvka: (M.O.) / Dialóg: Šeptom, som tu.",
+        "Postava: (šeptom) EVA / Vsuvka: (mimo obraz) / Dialóg: Som tu.",
+        "Postava: EVA (M.O.) / Vsuvka: (šeptom) / Dialóg: Som tu."
+      ],
+      "correct": 3,
+      "explanation": "M.O. sa zapisuje za meno postavy a vyjadruje, že ju nevidíme. Pokyn (šeptom) je vsuvka pre herečku. Samotné vyslovené slová patria do dialógu.",
+      "source": "Prezentácia, sn. 16, 18–19; zošit, Screenplay-02.jpg.",
+      "title": "Replika mimo obrazu"
+    },
+    {
+      "id": "v2-08-B04",
+      "category": "practice",
+      "question": "Režisér chce tri odlišné prechody v uvedenom poradí: (1) z tmy na začiatku filmu postupne vznikne obraz, (2) nasledujúca scéna začne okamžite bez prekrývania záberov, (3) na konci filmu obraz postupne zmizne do tmy. Ktorá trojica je správna?",
+      "answers": [
+        "Roztmievačka → priamy strih → zatmievačka.",
+        "Zatmievačka → priamy strih → roztmievačka.",
+        "Roztmievačka → prelínačka → zatmievačka.",
+        "Prelínačka → priamy strih → roztmievačka."
+      ],
+      "correct": 0,
+      "explanation": "Roztmievačka vytvára obraz z tmy. Priamy strih prejde okamžite na ďalší záber. Zatmievačka postupne ukončí obraz v tme. Prelínačka by vyžadovala krátke prekrývanie dvoch záberov.",
+      "source": "Prezentácia, sn. 21; zošit, Screenplay-02.jpg.",
+      "title": "Začiatok, prechod, koniec"
+    },
+    {
+      "id": "v2-08-B05",
+      "category": "practice",
+      "question": "Prvý záber postupne mizne, pričom sa súčasne stáva viditeľným nasledujúci záber. Istý čas sú v obraze oba zábery. Aký prechod opisuje táto požiadavka?",
+      "answers": [
+        "Zatmievačka.",
+        "Prelínačka.",
+        "Roztmievačka.",
+        "Priamy strih."
+      ],
+      "correct": 1,
+      "explanation": "Prelínačka spája končiaci a začínajúci záber postupným prekrývaním. Zatmievačka vedie obraz do tmy, roztmievačka ho z tmy zviditeľňuje a priamy strih prejde na ďalší záber okamžite.",
+      "source": "Prezentácia, sn. 21; zošit, Screenplay-02.jpg.",
+      "title": "Výber prechodu"
+    },
+    {
+      "id": "v2-08-B06",
+      "category": "practice",
+      "question": "Režisér chce ešte pred nakrúcaním náročnej scény vidieť, ako budú vyzerať jednotlivé zábery a ich poradie. Ktorá pomôcka je určená práve na tento účel?",
+      "answers": [
+        "Natáčací plán s časmi príchodu štábu.",
+        "Literárny scenár obsahujúci len dialógy.",
+        "Storyboard – rozkreslenie jednotlivých záberov.",
+        "Zoznam obsadenia s dostupnosťou hercov."
+      ],
+      "correct": 2,
+      "explanation": "Storyboard používa kresby alebo iné vizuálne náčrty jednotlivých záberov. Pomáha pripraviť náročnú scénu a vopred si predstaviť jej obrazové riešenie.",
+      "source": "Prezentácia, sn. 30; zošit, Screenplay-03.jpg.",
+      "title": "Vizuálna príprava scény"
+    },
+    {
+      "id": "v2-08-B07",
+      "category": "practice",
+      "question": "Štáb potrebuje na utorok o 15.00 zabezpečiť konkrétnu triedu, dvoch hercov, osvetlenie, kostýmy a rekvizity. Do ktorého dokumentu zapíšeš tieto organizačné požiadavky?",
+      "answers": [
+        "Do poľa nadpisu literárneho scenára.",
+        "Do dialógu postavy, ktorá sa v triede nachádza.",
+        "Do storyboardu namiesto náčrtov záberov.",
+        "Do natáčacieho plánu."
+      ],
+      "correct": 3,
+      "explanation": "Natáčací plán slúži na organizáciu nakrúcania: určuje, kedy a kde treba pracovať a akých ľudí, techniku, rekvizity či kostýmy zabezpečiť.",
+      "source": "Prezentácia, sn. 31; zošit, Screenplay-03.jpg.",
+      "title": "Organizácia nakrúcania"
+    },
+    {
+      "id": "v2-08-C01",
+      "category": "master",
+      "question": "Upravuješ literárny scenár podľa požiadaviek v tabuľke. Ktorý zápis má správne všetky polia – nadpis scény, akciu, označenie postavy, vsuvku a dialóg? V možnostiach sú polia oddelené lomkami.",
+      "answers": [
+        "INT. KNIŽNICA – DEŇ / MAREK vchádza. Ozve sa TRESK. / MAREK / (šeptom) / Kto je tam?",
+        "EXT. KNIŽNICA – DEŇ / MAREK vchádza. Ozve sa TRESK. / MAREK / (šeptom) / Kto je tam?",
+        "INT. KNIŽNICA – DEŇ / Marek vošiel. Ozval sa TRESK. / MAREK / (šeptom) / Kto je tam?",
+        "INT. KNIŽNICA – DEŇ / MAREK vchádza. Ozve sa TRESK. / MAREK (M.O.) / (šeptom) / Kto je tam?"
+      ],
+      "correct": 0,
+      "explanation": "Správny je interiér cez deň, akcia v prítomnom čase so zvýrazneným prvým výskytom mena a zvukom. Keďže Mareka vidíme, M.O. nepatrí k jeho menu. (šeptom) je samostatná vsuvka pred vyslovenou replikou. Lomky slúžia len na oddelenie polí v tejto úlohe.",
+      "source": "Prezentácia, sn. 12–16, 18–19; zošit, Screenplay-01.jpg až -02.jpg; odvodená úloha.",
+      "title": "Redakčná kontrola scenára",
+      "support": {
+        "headers": [
+          "Požiadavka",
+          "Informácia"
+        ],
+        "rows": [
+          [
+            "Miesto a čas",
+            "Vo vnútri knižnice cez deň"
+          ],
+          [
+            "Akcia",
+            "Marek vchádza – jeho prvý výskyt. Ozve sa výrazný tresk."
+          ],
+          [
+            "Dialóg",
+            "Mareka vidíme. Šepká: Kto je tam?"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "v2-08-C02",
+      "category": "master",
+      "question": "Tri dialógové bloky nasledujú v poradí uvedenom v tabuľke. Ako označíš postavy nad jednotlivými replikami podľa školského formátu, aby si správne rozlíšil mimoobrazovú reč a pokračovanie prerušenej repliky?",
+      "answers": [
+        "EVA (POKR.) → TOMÁŠ → TOMÁŠ (M.O.)",
+        "EVA (M.O.) → TOMÁŠ → TOMÁŠ (POKR.)",
+        "EVA (M.O.) → TOMÁŠ (POKR.) → TOMÁŠ",
+        "EVA (M.O.) → TOMÁŠ (M.O.) → TOMÁŠ (POKR.)"
+      ],
+      "correct": 1,
+      "explanation": "Evu v prvom bloku nevidíme, preto podľa školského formátu dostane M.O. Tomáša v druhom bloku vidíme a začína svoju repliku, takže sa uvedie iba jeho meno. Po samostatnej akcii pokračuje v tej istej replike, preto tretí blok označíme POKR.",
+      "source": "Prezentácia, sn. 15–19; zošit, Screenplay-02.jpg; odvodená úloha.",
+      "title": "Tri dialógové bloky",
+      "support": {
+        "headers": [
+          "Blok",
+          "Situácia"
+        ],
+        "rows": [
+          [
+            "1",
+            "Eva prehovorí za dverami, nie je v zábere."
+          ],
+          [
+            "2",
+            "Viditeľný Tomáš začne svoju repliku."
+          ],
+          [
+            "3",
+            "Po samostatnej akcii viditeľný Tomáš dokončí tú istú repliku."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "v2-08-C03",
+      "category": "master",
+      "question": "V technickom scenári potrebuješ vybrať tri z piatich navrhnutých záberov v tabuľke. Najprv musí byť viditeľná Nina aj otvorenie zásuvky, potom len kľúč v zásuvke, napokon výraz Nininej tváre. Iba záber kľúča môže mať pohyb kamery; prvý a posledný záber musia byť statické. Ktoré zábery a poradie spĺňajú všetky požiadavky?",
+      "answers": [
+        "B → C → D.",
+        "A → D → C.",
+        "A → C → D.",
+        "A → C → E."
+      ],
+      "correct": 2,
+      "explanation": "A je statický záber Niny a zásuvky. C ukazuje samotný kľúč, pričom pohyb je v tomto zábere povolený. D je statický záber reakcie. B a E porušujú požiadavku na statický prvý či posledný záber a možnosť A → D → C mení poradie deja. Ide o zadané požiadavky režiséra, nie o jediné možné filmové riešenie.",
+      "source": "Prezentácia, sn. 5, 26–29; zošit, Screenplay-04.jpg (rozpis záberov); odvodená úloha.",
+      "title": "Od príbehu k záberom",
+      "support": {
+        "headers": [
+          "Záber",
+          "Obsah",
+          "Kamera"
+        ],
+        "rows": [
+          [
+            "A",
+            "Nina otvára zásuvku",
+            "Statická"
+          ],
+          [
+            "B",
+            "Nina otvára zásuvku",
+            "V pohybe"
+          ],
+          [
+            "C",
+            "Samotný kľúč",
+            "V pohybe"
+          ],
+          [
+            "D",
+            "Výraz Nininej tváre",
+            "Statická"
+          ],
+          [
+            "E",
+            "Výraz Nininej tváre",
+            "V pohybe"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "v2-08-C04",
+      "category": "master",
+      "question": "Plánuješ nakrúcanie štyroch scén. K dispozícii sú bloky 9.00, 11.00, 14.00 a 17.00. Každá scéna potrebuje celý jeden blok; v jednom bloku sa dá nakrútiť len jedna scéna. Rekvizitu pre scénu B môže štáb dostať až po dokončení scény C, preto B musí nasledovať po C. Ktorý plán spĺňa všetky požiadavky?",
+      "answers": [
+        "9.00 – A; 11.00 – B; 14.00 – C; 17.00 – D.",
+        "9.00 – C; 11.00 – B; 14.00 – A; 17.00 – D.",
+        "9.00 – C; 11.00 – A; 14.00 – D; 17.00 – B.",
+        "9.00 – C; 11.00 – A; 14.00 – B; 17.00 – D."
+      ],
+      "correct": 3,
+      "explanation": "D patrí o 17.00. Ak by A bolo o 9.00, C by muselo byť o 14.00 a B o 11.00, čím by sa porušila požiadavka C pred B. Preto C musí byť o 9.00, A o 11.00, B o 14.00 a D o 17.00.",
+      "source": "Prezentácia, sn. 31; zošit, Screenplay-03.jpg; modelová organizačná úloha.",
+      "title": "Natáčací plán s obmedzeniami",
+      "support": {
+        "headers": [
+          "Scéna",
+          "Dostupnosť priestorov a štábu"
+        ],
+        "rows": [
+          [
+            "A",
+            "9.00 alebo 11.00"
+          ],
+          [
+            "B",
+            "11.00 alebo 14.00"
+          ],
+          [
+            "C",
+            "9.00 alebo 14.00"
+          ],
+          [
+            "D",
+            "Len 17.00 (vonkajšia scéna)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "v2-08-C05",
+      "category": "master",
+      "question": "Máš 12-stranový literárny scenár napísaný v školskom štandardnom formáte. Potrebuješ približne odhadnúť stopáž filmu, rozkresliť náročnú scénu, pripraviť presný rozpis záberov a zabezpečiť štáb v termínoch. Ktorý postup zodpovedá učivu?",
+      "answers": [
+        "Odhad približne 12 minút výsledného filmu; storyboard na rozkreslenie; technický scenár na rozpis záberov; natáčací plán na organizáciu.",
+        "Výsledný film bude presne 12 minút; technický scenár na kresby; storyboard na dostupnosť hercov; natáčací plán na rozpis replík.",
+        "Odhad približne 12 minút nakrúcania; storyboard na rozkreslenie; technický scenár na rozpis záberov; natáčací plán na organizáciu.",
+        "Odhad približne 12 minút výsledného filmu; storyboard na rozkreslenie; natáčací plán na typy a pohyb záberov; technický scenár výlučne na dostupnosť štábu."
+      ],
+      "correct": 0,
+      "explanation": "Pri štandardnom formáte je 12 strán len orientačný odhad približne 12 minút hotového filmu, nie čas nakrúcania. Storyboard vizualizuje zábery, technický scenár konkretizuje ich realizáciu a natáčací plán rieši termíny, ľudí a zdroje.",
+      "source": "Prezentácia, sn. 8–9, 26–31; zošit, Screenplay-03.jpg až -04.jpg; odvodená úloha.",
+      "title": "Príprava filmového projektu"
+    }
+  ]
+}

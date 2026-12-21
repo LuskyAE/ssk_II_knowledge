@@ -1,6 +1,6 @@
-# SSK II Knowledge v2.0.7 – témy 01 až 07
+# SSK II Knowledge v2.0.8 – témy 01 až 08
 
-Spoločný portál, 203 otázok a úloh:
+Spoločný portál, 232 otázok a úloh:
 - 01 Video štandardy: 17 kvíz + 7 prax + 5 MASTER.
 - 02 Frame rate a metódy snímania: 17 kvíz + 7 prax + 5 MASTER.
 - 03 Pomer strán a tvar pixelu: 17 kvíz + 7 prax + 5 MASTER.
@@ -8,10 +8,11 @@ Spoločný portál, 203 otázok a úloh:
 - 05 Video formáty a kontajnery: 17 kvíz + 7 prax + 5 MASTER.
 - 06 Farebné modely a vzorkovanie farieb: 17 kvíz + 7 prax + 5 MASTER.
 - 07 SDR a HDR video: 17 kvíz + 7 prax + 5 MASTER.
+- 08 Scenár: 17 kvíz + 7 prax + 5 MASTER.
 
-Téma 07 je nová, pripravená na učiteľskú kontrolu. Z tém 01–06
-boli oproti v2.0.6 upravené štyri otázky (pozri zmeny nižšie);
-všetky ostatné otázky aj ich identifikátory zostávajú zachované.
+Téma 08 je nová, pripravená na učiteľskú kontrolu. Všetky zdrojové JSON
+tém 01 až 07 sú bitovo identické s verziou 2.0.7. Zachované sú aj
+identifikátory existujúcich otázok a lokálny pokrok.
 
 ## Aktualizácia GitHub Pages
 
@@ -28,9 +29,10 @@ všetky ostatné otázky aj ich identifikátory zostávajú zachované.
    - https://luskyae.github.io/ssk_II_knowledge/?tema=05
    - https://luskyae.github.io/ssk_II_knowledge/?tema=06
    - https://luskyae.github.io/ssk_II_knowledge/?tema=07
+   - https://luskyae.github.io/ssk_II_knowledge/?tema=08
 
 Pôvodný topics.json môže v repozitári zostať. Nové rozhranie ho
-enačítava. Build skript vyberá len explicitne povolené kapitoly 01 až 07. Keď pribudne ďalšia skontrolovaná kapitola, pridaj
+enačítava. Build skript vyberá len explicitne povolené kapitoly 01 až 08. Keď pribudne ďalšia skontrolovaná kapitola, pridaj
 ju do zoznamu enabled v build.py a spusti python3 build.py. Nenahrávaj balík,
 ktorý obsahuje len novú tému – vždy generuj spoločný data/topics.js.
 
@@ -38,8 +40,8 @@ ktorý obsahuje len novú tému – vždy generuj spoločný data/topics.js.
 
 - index.html – spoločné rozhranie, výber tém a kategórií.
 - style.css, app.js – štýly a aplikácia.
-- data/01_video_standardy.json, data/02_frame_rate.json, data/03_aspect_ratio.json, data/04_kompresia.json, data/05_formaty_kontajnery.json, data/06_farebne_modely.json, data/07_sdr_hdr.json – otázky.
-- data/topics.js – spoločný dátový balík obsahujúci všetkých sedem tém.
+- data/01_video_standardy.json, data/02_frame_rate.json, data/03_aspect_ratio.json, data/04_kompresia.json, data/05_formaty_kontajnery.json, data/06_farebne_modely.json, data/07_sdr_hdr.json, data/08_scenar.json – otázky.
+- data/topics.js – spoločný dátový balík obsahujúci všetkých osem tém.
 - build.py – generuje dátový balík a samostatný offline HTML súbor.
 - test_logic.cjs – automatická kontrola aplikačnej logiky.
 - README.md – tento návod.
@@ -208,10 +210,42 @@ Spresnenia:
   ich parametre a smer porovnania. Všetky štyri ID otázok sú zachované,
   takže existujúci uložený pokrok nie je resetovaný.
 
+## Téma 08 – zdroje a obsahová kontrola
+
+Podklady učiteľa: 02_Video.zip, zložka 10_11 Scenár.
+- Scenár.pptx, snímky 2–31.
+- Quiz Scenár.docx, všetkých päť otázok.
+- Screenplay-01.jpg až -04.jpg, pracovný zošit. List -05 obsahuje
+  nesúvisiace učivo o Georgesovi Mélièsovi, preto nebol použitý.
+
+Všetkých 29 nových otázok má pole source s odkazom na konkrétne snímky,
+pracovný zošit alebo školský kvíz. V praxi a MASTER sa používajú nové
+scenáre a modelové situácie odvodené z daného učiva.
+
+Redakčné a didaktické spresnenia:
+- Otázky na formátovanie, M.O., POKR. a umiestnenie textových polí
+  výslovne používajú školskú konvenciu z prezentácie a zošita.
+  Profesionálne formáty a anglické skratky môžu mať odlišné konvencie;
+  netestuje sa ich univerzálna zameniteľnosť.
+- Pravidlo jedna strana približne jedna minúta je iba orientačný
+  odhad stopáže diela, nie presná dĺžka filmu ani čas nakrúcania.
+- Zvýrazňovanie slov je uvedené podľa štyroch kategórií v prezentácii;
+  meno v akcii sa zvýrazňuje pri prvom výskyte, nie pri každom použití.
+  Literárny scenár sa nemá meniť na podrobný technický opis kamery.
+- Pri vsuvkách a dialógoch sú polia v dlhších možnostiach oddelené
+  lomkami výslovne len kvôli zobrazovaniu kvízu. Nejde o predpísaný
+  spôsob formátovania skutočného scenára.
+- Príklady strihových prechodov používajú vizuálne podmienky tak,
+  aby bolo zrejmé, či ide o prechod do/z tmy, prekrytie alebo priamy strih.
+- Praktické plánovanie záberov a termínov uvádza všetky obmedzenia
+  priamo v zadaní. Nehodnotí sa subjektívny filmový vkus.
+- Nepýtame sa na aktuálne licencie, ceny a dostupnosť programov
+  na tvorbu scenárov. Zdrojové učivo sa neupravovalo.
+
 ## Kontrola
 
-node test_logic.cjs – úspešne otestovaných všetkých 203 otázok, zobrazenie
-siedmich tém, QR trasy 01 až 07, premiešavanie odpovedí, vyhodnotenie, tréning
+node test_logic.cjs – úspešne otestovaných všetkých 232 otázok, zobrazenie
+ôsmich tém, QR trasy 01 až 08, premiešavanie odpovedí, vyhodnotenie, tréning
 chybných odpovedí, MASTER, nezávislý pokrok, reset, neplatné trasy, podporné
 tabuľky, schéma tvaru pixelu a schéma chroma subsamplingu. Výpočty aj závislosti referenčných snímok
 v téme 04 boli overené nezávisle od logiky aplikácie. V téme 05 boli
@@ -222,6 +256,9 @@ vzoriek, bitov na pixel, objem dát, priemerovanie vzoriek a konverzia RGB
 → YCbCr. Pri téme 07 bola overená zhodnosť zdrojového JSON s dátovým
 balíkom, počet a jedinečnosť otázok, zdrojové odkazy, kľúče odpovedí,
 výpočty v MASTER a integrita ZIP i samostatného HTML. Overený bol
-aj presný rozsah štyroch zmien v témach 01–06. Vizuálny test v reálnom
+aj presný rozsah štyroch zmien v témach 01–06. V téme 08 boli
+overení všetci členovia požadovanej kombinácie záberov a jedinečné
+riešenie natáčacieho plánu nezávislým vyhodnotením obmedzení.
+Prvých sedem zdrojových JSON je bitovo identických s v2.0.7. Vizuálny test v reálnom
 prehliadači nebol vykonaný (spúšťací skript Chromium je dostupný,
 ale jeho binárka chýba).
