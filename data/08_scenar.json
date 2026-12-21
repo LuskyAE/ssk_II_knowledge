@@ -2,7 +2,7 @@
   "id": "08",
   "title": "Scenár",
   "description": "Literárny a technický scenár, formátovanie, prechody, storyboard a natáčací plán.",
-  "version": "2.0-pilot.1",
+  "version": "2.1.0",
   "questions": [
     {
       "id": "v2-08-A01",
@@ -121,10 +121,10 @@
       "category": "quiz",
       "question": "Ktoré údaje obsahuje nadpis scény (Scene Heading) podľa školského formátu?",
       "answers": [
-        "Označenie interiéru alebo exteriéru, miesto a čas; počasie je nepovinné.",
-        "Meno hovoriacej postavy, smer kamery a čas; miesto je nepovinné.",
-        "Iba názov miesta a meno hlavnej postavy.",
-        "Číslo záberu, typ záberu a pohyb kamery."
+        "Označenie interiéru/exteriéru, miesto a čas; počasie je nepovinné.",
+        "Meno hovoriaceho, smer kamery a čas; miesto je nepovinné.",
+        "Miesto, hlavná postava a dialóg; čas deja je nepovinný.",
+        "Číslo a veľkosť záberu, pohyb kamery a miesto; čas je nepovinný."
       ],
       "correct": 0,
       "explanation": "Nadpis scény sa píše veľkými písmenami. INT. označuje interiér a EXT. exteriér; nasleduje miesto a čas deja. V podkladoch môže byť doplnené aj počasie.",
@@ -191,10 +191,10 @@
       "category": "quiz",
       "question": "Na čo slúži označenie POKR. za menom postavy v školskom formáte scenára?",
       "answers": [
-        "Oznamuje, že ide o prvý výskyt novej postavy.",
-        "Označuje pokračovanie repliky postavy po prerušení akciou alebo novou stranou.",
-        "Označuje, že postava hovorí mimo obrazu.",
-        "Označuje nový typ prechodu medzi scénami."
+        "Označuje prvý výskyt novej postavy v texte akcie.",
+        "Označuje pokračovanie repliky po akcii alebo zalomení stránky.",
+        "Označuje repliku postavy, ktorá sa nachádza mimo obrazu.",
+        "Označuje pokračovanie akcie v novej scéne na inom mieste."
       ],
       "correct": 1,
       "explanation": "POKR. znamená pokračovanie. Používa sa pri nadviazaní na rozdelený dialóg tej istej postavy, napríklad po vloženej akcii alebo po zalomení stránky.",
@@ -219,10 +219,10 @@
       "category": "quiz",
       "question": "Akú úlohu má vsuvka (Parenthetical) pri dialógu?",
       "answers": [
-        "Určuje čas a miesto celej scény.",
-        "Rozpisuje všetky pohyby kamery počas repliky.",
-        "Označuje zmenu scény a nový záber.",
-        "Stručne spresňuje spôsob reči, adresáta alebo činnosť postavy pri hovorení."
+        "Spresňuje miesto, čas a typ priestoru celej scény.",
+        "Spresňuje technické nastavenie kamery počas repliky.",
+        "Spresňuje spôsob obrazového prechodu do ďalšej scény.",
+        "Spresňuje spôsob reči, adresáta alebo krátku činnosť pri reči."
       ],
       "correct": 3,
       "explanation": "Vsuvka býva v zátvorke v rámci dialógového bloku, napríklad (šeptom) alebo (k Eve). Slúži ako krátky pokyn pre herca; samostatný rozsiahlejší opis deja patrí do akcie.",

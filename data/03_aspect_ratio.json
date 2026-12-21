@@ -2,7 +2,7 @@
   "id": "03",
   "title": "Pomer strán a tvar pixelu",
   "description": "Aspect ratio, DAR, SAR, PAR, filmové formáty a praktické výpočty.",
-  "version": "2.0-pilot.1",
+  "version": "2.1.0",
   "questions": [
     {
       "id": "v2-03-A01",
@@ -137,9 +137,9 @@
       "category": "quiz",
       "question": "Ako sa nazýva pomer približne 1,37 : 1, ktorý sa ustálil pri zvukovom filme?",
       "answers": [
-        "Cinerama.",
-        "Akademický pomer (Academy ratio).",
-        "CinemaScope.",
+        "Pomer Cinerama.",
+        "Akademický pomer.",
+        "Pomer CinemaScope.",
         "Pomer HDTV."
       ],
       "correct": 1,
@@ -193,10 +193,10 @@
       "category": "quiz",
       "question": "Čím sa odlišoval systém VistaVision od bežného záznamu na 35 mm film?",
       "answers": [
-        "Používal tri filmové pásy pre každú snímku.",
-        "Film sa posúval vodorovne a jedna snímka zaberala osem perforácií po šírke.",
-        "Pri nakrúcaní vždy používal 65 mm filmový pás.",
-        "Snímka sa zaznamenávala iba v dvoch striedavých poliach."
+        "Snímal tri časti obrazu na tri oddelené filmové pásy.",
+        "Posúval film vodorovne, snímka mala šírku ôsmich perforácií.",
+        "Používal širší 65 mm pás so zvislým posunom filmu.",
+        "Stláčal široký obraz anamorfickým objektívom na filmový pás."
       ],
       "correct": 1,
       "explanation": "VistaVision využíval vodorovný posun 35 mm filmu a väčšiu plochu filmového okienka. Bežný príklad výslednej projekcie mal pomer 1,85 : 1.",
@@ -456,7 +456,7 @@
     {
       "id": "v2-03-C04",
       "category": "master",
-      "question": "Na obrazovke 1920 × 1080 px so štvorcovými pixelmi porovnávaš dva filmy. Každý zobrazíš celý, bez deformácie, v najväčšej možnej veľkosti; zvyšok plochy bude čierny. Ktorý film využije viac obrazových pixelov a o koľko?",
+      "question": "Na obrazovke 1920 × 1080 px so štvorcovými pixelmi porovnávaš dva filmy. Každý zobrazíš celý, bez deformácie, v najväčšej možnej veľkosti; zvyšok plochy bude čierny. Ktorý film obsadí na obrazovke viac pixelov a o koľko?",
       "answers": [
         "Film B (2,40 : 1) o 19 200 pixelov.",
         "Oba využijú rovnaký počet pixelov.",

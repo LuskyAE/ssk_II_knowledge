@@ -2,7 +2,7 @@
   "id": "05",
   "title": "Video formáty a kontajnery",
   "description": "Kontajnery, kodeky, kompatibilita, transparentnosť a audio formáty.",
-  "version": "2.0-pilot.1",
+  "version": "2.1.0",
   "questions": [
     {
       "id": "v2-05-A01",
@@ -79,8 +79,8 @@
       "category": "quiz",
       "question": "Ktorý kontajner vytvorila spoločnosť Apple a je typický aj pre produkciu a strih videa?",
       "answers": [
-        "MKV (Matroska).",
-        "MOV (QuickTime).",
+        "MKV.",
+        "MOV.",
         "MXF.",
         "TS."
       ],
@@ -121,7 +121,7 @@
       "category": "quiz",
       "question": "Ktorý kontajner sa v učive spája s digitálnym televíznym vysielaním, IPTV a živým prenosom?",
       "answers": [
-        "TS (MPEG Transport Stream).",
+        "TS.",
         "MOV.",
         "WebM.",
         "AVI."
@@ -191,10 +191,10 @@
       "category": "quiz",
       "question": "Ktorá skupina patrí podľa učiva medzi nekomprimované audio v uvedených kombináciách?",
       "answers": [
-        "WAV (PCM), AIFF (PCM), MP3.",
-        "WAV (PCM), AIFF (PCM), nekomprimovaný DSD v DSF/DFF.",
+        "WAV (PCM), AIFF (PCM), MP3 (MPEG-1 Layer III).",
+        "WAV (PCM), AIFF (PCM), DSF (DSD).",
         "M4A (AAC), AIFF (PCM), Ogg (Vorbis).",
-        "MP3, AAC, Opus."
+        "WAV (PCM), M4A (AAC), AC-3."
       ],
       "correct": 1,
       "explanation": "PCM vo WAV alebo AIFF je nekomprimované audio. Zošit zaraďuje do nekomprimovaných/bezstratových aj DSD, napríklad v DSF/DFF. Pri WAV, AIFF a ďalších kontajneroch je dôležitý konkrétny spôsob uloženia zvuku.",
@@ -275,17 +275,51 @@
     {
       "id": "v2-05-B03",
       "category": "practice",
-      "question": "Kolega má v strihovom programe použiť animované titulky bez pozadia. Jeho program prijíma MOV so zvoleným produkčným kodekom podporujúcim alfa kanál. Čo mu odovzdáš?",
+      "question": "Kolega má vložiť animované titulky bez pozadia do projektu. Jeho program podľa tabuľky prijíma iba niektoré exporty. Ktorý export odovzdáš, aby program súbor načítal a titulky ostali priehľadné?",
       "answers": [
-        "MOV s kodekom bez alfa kanála.",
-        "WebM s priehľadnosťou, ktorý jeho program podľa zadania neprijíma.",
-        "MOV s priehľadnosťou nahradenou bielym pozadím.",
-        "MOV s kompatibilným kodekom a zachovanou priehľadnosťou."
+        "Export A.",
+        "Export B.",
+        "Export C.",
+        "Export D."
       ],
       "correct": 3,
-      "explanation": "MOV môže obsahovať obraz s alfa kanálom pri vhodnom kodeku. Pri odovzdávaní do strihu musí fungovať konkrétna kombinácia a alfa kanál musí zostať súčasťou exportu.",
+      "explanation": "Export D ako jediný spĺňa obe požiadavky: je priamo podporovaný v uvedenom programe a obsahuje zachovaný alfa kanál. MOV ako kontajner sám priehľadnosť nezaručuje.",
       "source": "Prezentácia, sn. 5; aplikácia na produkciu.",
-      "title": "Titulková grafika pre strih"
+      "title": "Titulková grafika pre strih",
+      "support": {
+        "headers": [
+          "Export",
+          "Kontajner",
+          "Program ho prijíma",
+          "Alfa zachovaná"
+        ],
+        "rows": [
+          [
+            "A",
+            "MOV",
+            "Áno",
+            "Nie"
+          ],
+          [
+            "B",
+            "WebM",
+            "Nie",
+            "Áno"
+          ],
+          [
+            "C",
+            "MP4",
+            "Áno",
+            "Nie"
+          ],
+          [
+            "D",
+            "MOV",
+            "Áno",
+            "Áno"
+          ]
+        ]
+      }
     },
     {
       "id": "v2-05-B04",
@@ -391,10 +425,10 @@
       "category": "master",
       "question": "Klient chce odovzdať animované logo do strižne, použiť ho ako priehľadnú vrstvu na webe a zároveň vytvoriť finálnu MP4 reklamu na pevnom pozadí. Ktorý postup splní všetky tri požiadavky bez predčasnej straty priehľadnosti?",
       "answers": [
-        "Najprv pripraviť nepriehľadný MP4; z neho jednoduchým prevodom vytvoriť MOV aj WebM s pôvodnou priehľadnosťou.",
-        "Uchovať MOV s alfa kanálom; z neho pripraviť WebM s alfa kanálom; pre reklamu logo zložiť s pozadím a exportovať MP4.",
-        "Vytvoriť iba WebM s alfa kanálom a pre ostatné dva výstupy len zmeniť príponu súboru.",
-        "Uchovať MOV s alfa kanálom; pre web pripraviť WebM bez alfa kanála; reklamu exportovať s pozadím ako MP4."
+        "Najprv pripraviť nepriehľadný MP4/H.264; z neho vytvoriť MOV aj WebM s pôvodnou priehľadnosťou.",
+        "Uchovať MOV s kompatibilným alfa kodekom; pripraviť WebM/VP9 s alfa kanálom; reklamu zložiť s pozadím a exportovať MP4/H.264.",
+        "Vytvoriť iba WebM/VP9 s alfa kanálom; pre ďalšie výstupy zmeniť príponu na .mov a .mp4.",
+        "Uchovať MOV s alfa kanálom; pre web pripraviť WebM/VP9 bez alfa kanála; reklamu zložiť s pozadím a exportovať MP4/H.264."
       ],
       "correct": 1,
       "explanation": "Pracovná animácia musí zachovať alfa kanál, aby sa dala opakovane použiť na rôznych pozadiach. Pre web vznikne kompatibilná priehľadná verzia; pri finálnej reklame sa logo najprv spojí s konkrétnym pozadím. Raz odstránenú priehľadnosť obyčajná zmena kontajnera neobnoví.",

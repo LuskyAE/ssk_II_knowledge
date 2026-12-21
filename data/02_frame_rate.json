@@ -2,7 +2,7 @@
   "id": "02",
   "title": "Frame rate a metódy snímania",
   "description": "Snímková frekvencia, filmová projekcia, prekladané snímanie a HFR.",
-  "version": "2.0-pilot.1",
+  "version": "2.1.0",
   "questions": [
     {
       "id": "v2-02-A01",
@@ -15,7 +15,8 @@
         "Počet obrazových riadkov v snímke"
       ],
       "correct": 0,
-      "explanation": "Snímková frekvencia počíta snímky v jednotke času. Údaj o pixeloch opisuje rozlíšenie."
+      "explanation": "Snímková frekvencia počíta snímky v jednotke času. Údaj o pixeloch opisuje rozlíšenie.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 7; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A02",
@@ -28,7 +29,8 @@
         "Rozmazanie počas expozície"
       ],
       "correct": 1,
-      "explanation": "Vhodná zmena polohy obrazcov medzi snímkami môže vyvolať dojem pohybu."
+      "explanation": "Vhodná zmena polohy obrazcov medzi snímkami môže vyvolať dojem pohybu.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 2–5; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A03",
@@ -41,20 +43,22 @@
         "Zotrvačník"
       ],
       "correct": 2,
-      "explanation": "Uzávierka dočasne zakryje svetlo. Objektív premieta snímku, keď je pás v správnej polohe."
+      "explanation": "Uzávierka dočasne zakryje svetlo. Objektív premieta snímku, keď je pás v správnej polohe.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 10–14; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A04",
       "category": "quiz",
-      "question": "Ako sa používa hodnota 16 fps pri preberaní nemého filmu?",
+      "question": "Ktoré tvrdenie o snímkovej frekvencii pri projekcii nemého filmu je správne?",
       "answers": [
-        "Ako jediná povolená rýchlosť všetkých nemých filmov",
-        "Ako počet zábleskov pri každej projekcii",
-        "Ako pravidlo pre moderné zvukové filmy",
-        "Ako príklad rýchlosti projekcie"
+        "Všetky nemé filmy boli premietané výlučne pri 16 fps.",
+        "Nemý film sa premietal výhradne pri 24 fps.",
+        "Počet zábleskov projektora bol vždy totožný s počtom rôznych snímok.",
+        "Rýchlosť sa líšila; 16 fps je jeden z príkladov."
       ],
       "correct": 3,
-      "explanation": "Rýchlosť nemých filmov sa líšila. Hodnota 16 fps tu umožňuje vysvetliť činnosť uzávierky."
+      "explanation": "Rýchlosť nemých filmov sa líšila. Hodnota 16 fps tu umožňuje vysvetliť činnosť uzávierky.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 24–25; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A05",
@@ -67,7 +71,8 @@
         "64"
       ],
       "correct": 0,
-      "explanation": "Počet zábleskov je počet snímok krát počet osvetlení jednej snímky. 16 × 3 = 48."
+      "explanation": "Počet zábleskov je počet snímok krát počet osvetlení jednej snímky. 16 × 3 = 48.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 24–25; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A06",
@@ -80,7 +85,8 @@
         "48 fps"
       ],
       "correct": 1,
-      "explanation": "Pri 35 mm zvukovom filme sa ustálilo 24 rôznych snímok za sekundu."
+      "explanation": "Pri 35 mm zvukovom filme sa ustálilo 24 rôznych snímok za sekundu.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 27–29; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A07",
@@ -93,7 +99,8 @@
         "Viac zábleskov pri rovnakom počte snímok"
       ],
       "correct": 2,
-      "explanation": "Rovnomerné časovanie pomáha tomu, aby zvuk ostával zosúladený s obrazom."
+      "explanation": "Rovnomerné časovanie pomáha tomu, aby zvuk ostával zosúladený s obrazom.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 27–28; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A08",
@@ -106,7 +113,8 @@
         "Progresívne snímanie"
       ],
       "correct": 3,
-      "explanation": "Písmeno p označuje progressive, teda progresívne snímanie celých snímok."
+      "explanation": "Písmeno p označuje progressive, teda progresívne snímanie celých snímok.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 7, 36–38; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A09",
@@ -119,7 +127,8 @@
         "Ľavú alebo pravú polovicu obrazu"
       ],
       "correct": 0,
-      "explanation": "Polia sa striedajú po obrazových riadkoch. Každé pokrýva približne polovicu riadkov."
+      "explanation": "Polia sa striedajú po obrazových riadkoch. Každé pokrýva približne polovicu riadkov.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 36–38; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A10",
@@ -132,7 +141,8 @@
         "60"
       ],
       "correct": 1,
-      "explanation": "V tejto konvencii číslo 50 vyjadruje frekvenciu polí."
+      "explanation": "V tejto konvencii číslo 50 vyjadruje frekvenciu polí.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 36, 39, 48; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A11",
@@ -145,20 +155,22 @@
         "12,5"
       ],
       "correct": 2,
-      "explanation": "Dve polia tvoria jednu prekladanú snímku. 50 ÷ 2 = 25."
+      "explanation": "Dve polia tvoria jednu prekladanú snímku. 50 ÷ 2 = 25.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 36, 39; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A12",
       "category": "quiz",
-      "question": "Čo pri staršom prekladanom klipe označuje nastavenie poradia polí v strihovom programe?",
+      "question": "Čo pri prekladanom klipe označuje nastavenie poradia polí (field order) v strihovom programe?",
       "answers": [
-        "Ktorá celá snímka sa má prehrať ako prvá.",
+        "Ktorá celá snímka sa zobrazí ako prvá v klipe.",
         "Ktorý obrazový riadok sa má orezať.",
-        "Koľko celých snímok je v klipe za sekundu.",
-        "Ktoré pole sa má spracovať ako prvé."
+        "Koľko prekladaných snímok pripadá na sekundu.",
+        "Ktorá skupina riadkov (horné alebo dolné pole) je časovo prvá v dvojici."
       ],
       "correct": 3,
-      "explanation": "Poradie polí určuje, ktoré z dvojice polí sa pri spracovaní prekladaného obrazu berie ako prvé."
+      "explanation": "Field order určuje, či je z dvojice časovo prvé horné alebo dolné pole. Nesprávne poradie pri spracovaní prekladaného pohybu môže vytvoriť trhanie.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 36–39; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A13",
@@ -171,7 +183,8 @@
         "Obmedziť obnovovanie obrazu na jeden časový krok za snímku."
       ],
       "correct": 0,
-      "explanation": "Prekladanie umožnilo častejšie vysielať časti obrazu bez prenosu celej snímky pri každom obnovení."
+      "explanation": "Prekladanie umožnilo častejšie vysielať časti obrazu bez prenosu celej snímky pri každom obnovení.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 34–36; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A14",
@@ -184,12 +197,13 @@
         "60 fps a približne 59,94 fps"
       ],
       "correct": 1,
-      "explanation": "Pôvodný čiernobiely NTSC používal 30 snímok za sekundu. Pri farebnom NTSC je to približne 29,97 snímky za sekundu. Hodnoty 60 a 59,94 vyjadrujú frekvenciu polí."
+      "explanation": "Pôvodný čiernobiely NTSC používal 30 snímok za sekundu. Pri farebnom NTSC je to približne 29,97 snímky za sekundu. Hodnoty 60 a 59,94 vyjadrujú frekvenciu polí.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 39–40, 46–48; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A15",
       "category": "quiz",
-      "question": "Ktorá hodnota patrí k typickému európskemu PAL použitému v zošite?",
+      "question": "Ktorá snímková frekvencia patrí k tradičnému európskemu systému PAL (625/50) podľa učiva?",
       "answers": [
         "24 fps",
         "29,97 fps",
@@ -197,20 +211,22 @@
         "50 prekladaných snímok za sekundu"
       ],
       "correct": 2,
-      "explanation": "V tomto systéme je 50 polí/s, ktoré tvoria 25 snímok/s."
+      "explanation": "V tomto systéme je 50 polí/s, ktoré tvoria 25 snímok/s.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 39, 48; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A16",
       "category": "quiz",
       "question": "Čo označuje HFR pri videu?",
       "answers": [
-        "Vyššie priestorové rozlíšenie každej snímky",
-        "Vyššiu hlasitosť zvukovej stopy",
-        "Väčšiu šírku obrazovky",
+        "Vyššie priestorové rozlíšenie oproti bežnému v danom použití",
+        "Vyšší dátový tok oproti bežnému v danom použití",
+        "Širší dynamický rozsah oproti bežnému v danom použití",
         "Vyššiu snímkovú frekvenciu oproti bežnej v danom použití"
       ],
       "correct": 3,
-      "explanation": "HFR znamená high frame rate. Hovorí o počte snímok za sekundu v porovnaní s bežnou frekvenciou daného použitia."
+      "explanation": "HFR znamená high frame rate. Hovorí o počte snímok za sekundu v porovnaní s bežnou frekvenciou daného použitia.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 49–54; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-A17",
@@ -223,7 +239,8 @@
         "Počet riadkov v poli"
       ],
       "correct": 0,
-      "explanation": "Čas expozície udáva čas, počas ktorého sa svetlo zaznamenáva v jednej snímke."
+      "explanation": "Čas expozície udáva čas, počas ktorého sa svetlo zaznamenáva v jednej snímke.",
+      "source": "Frame rate _ Scan_II.pptx, sn. 50; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-B01",
@@ -237,7 +254,8 @@
       ],
       "correct": 1,
       "explanation": "Posun pásu má prebiehať v tme. Keď uzávierka počas posunu prepustí svetlo, na plátno sa premietne aj pohyb pásu.",
-      "title": "Kontrola projektora"
+      "title": "Kontrola projektora",
+      "source": "Frame rate _ Scan_II.pptx, sn. 10–14; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-B02",
@@ -251,7 +269,8 @@
       ],
       "correct": 2,
       "explanation": "Štvrtina sekundy pri 24 fps je 6 snímok. Značka má byť pred strihom.",
-      "title": "Príchod zvuku"
+      "title": "Príchod zvuku",
+      "source": "Frame rate _ Scan_II.pptx, sn. 28, 30–32; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-B03",
@@ -265,7 +284,8 @@
       ],
       "correct": 3,
       "explanation": "Pri progresívnom snímaní je jednotkou celá snímka. Pri 50i je to 50 polí tvoriacich 25 prekladaných snímok.",
-      "title": "Televízia a elektronické fps"
+      "title": "Televízia a elektronické fps",
+      "source": "Frame rate _ Scan_II.pptx, sn. 36–39; téma 01; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-B04",
@@ -298,12 +318,13 @@
             "Vpravo od čiary"
           ]
         ]
-      }
+      },
+      "source": "Frame rate _ Scan_II.pptx, sn. 36–39; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-B05",
       "category": "practice",
-      "question": "V archíve kontroluješ popisy dvoch televíznych záznamov. Ktorá dvojica údajov je správna?",
+      "question": "V archíve kontroluješ popisy čiernobieleho a farebného televízneho záznamu zo systému NTSC. Ktorá dvojica údajov je správna?",
       "answers": [
         "Čiernobiely: 30 polí/s. Farebný: približne 59,94 snímky/s.",
         "Čiernobiely: 30 snímok/s. Farebný: približne 59,94 polí/s.",
@@ -312,7 +333,8 @@
       ],
       "correct": 1,
       "explanation": "Pri pôvodnom čiernobielom NTSC tvorí 60 polí 30 snímok za sekundu. Pri farebnom NTSC tvorí približne 59,94 poľa približne 29,97 snímky za sekundu.",
-      "title": "Archívne záznamy NTSC"
+      "title": "Archívne záznamy NTSC",
+      "source": "Frame rate _ Scan_II.pptx, sn. 39–40, 46–48; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-B06",
@@ -326,21 +348,23 @@
       ],
       "correct": 2,
       "explanation": "Pri kratšej expozícii prejde objekt v rámci jednej snímky menšiu vzdialenosť.",
-      "title": "Vysoký frame rate"
+      "title": "Vysoký frame rate",
+      "source": "Frame rate _ Scan_II.pptx, sn. 50; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-B07",
       "category": "practice",
-      "question": "Záznam pri 48 fps prehráš pri 24 fps tak, že použiješ každú zdrojovú snímku práve raz. Ako dlho sa prehrá jedna sekunda pôvodnej akcie?",
+      "question": "Šesťsekundový záznam pri 60 fps potrebuješ previesť do 30p a zachovať presne pôvodnú dĺžku aj rýchlosť akcie. Môžeš len pravidelne vynechávať snímky. Ako postupuješ?",
       "answers": [
-        "1 sekundu",
-        "Pol sekundy",
-        "4 sekundy",
-        "2 sekundy"
+        "Použijem všetkých 360 snímok, výstup 30p bude mať 6 s.",
+        "Vynechám každú druhú snímku, zostane 180 snímok a výstup bude mať 3 s.",
+        "Použijem len každú štvrtú snímku, výstup bude mať 6 s.",
+        "Vynechám každú druhú snímku, zostane 180 snímok a výstup bude mať 6 s."
       ],
       "correct": 3,
-      "explanation": "48 zdrojových snímok pri rýchlosti 24 snímok za sekundu zaberie 2 sekundy.",
-      "title": "Vysoký frame rate"
+      "explanation": "Zdroj má 6 × 60 = 360 snímok. Zachovaním každej druhej dostaneme 180 snímok. Pri 30 fps zaberú 180 ÷ 30 = 6 s. Keby sa všetkých 360 snímok prehrávalo pri 30 fps, video by trvalo 12 s.",
+      "title": "Prevod fps bez spomalenia",
+      "source": "Frame rate _ Scan_II.pptx, sn. 7, 49–54; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-C01",
@@ -373,7 +397,8 @@
             "2"
           ]
         ]
-      }
+      },
+      "source": "Frame rate _ Scan_II.pptx, sn. 24, 28; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-C02",
@@ -387,7 +412,8 @@
       ],
       "correct": 1,
       "explanation": "Pri 50i je medzi dvoma záznamami polí 1/50 s, teda 20 ms. Pri 25p je medzi celými snímkami 1/25 s, teda 40 ms.",
-      "title": "Časový odstup záznamu"
+      "title": "Časový odstup záznamu",
+      "source": "Frame rate _ Scan_II.pptx, sn. 7, 36, 39; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-C03",
@@ -420,7 +446,8 @@
             "≈ 59,94"
           ]
         ]
-      }
+      },
+      "source": "Frame rate _ Scan_II.pptx, sn. 39, 46–48; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-C04",
@@ -434,21 +461,23 @@
       ],
       "correct": 3,
       "explanation": "Vyššie fps skráti odstup medzi snímkami. Rozmazanie v jednej snímke závisí od toho, o koľko sa objekt pohne počas jej expozície.",
-      "title": "Vyššie fps pri rovnakej expozícii"
+      "title": "Vyššie fps pri rovnakej expozícii",
+      "source": "Frame rate _ Scan_II.pptx, sn. 50–52; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     },
     {
       "id": "v2-02-C05",
       "category": "master",
-      "question": "Ktorú frekvenciu snímania zvolíš pre presne polovičnú rýchlosť v sekvencii 25p, ak musíš použiť každú zdrojovú snímku práve raz?",
+      "question": "Výsledný 25p klip má trvať presne 8 sekúnd, pričom športová akcia sa má zobraziť na štvrtinovej rýchlosti. Každú zdrojovú snímku použiješ práve raz. Ktorú snímkovú frekvenciu kamery a dĺžku zdrojového záznamu potrebuješ?",
       "answers": [
-        "50 fps",
-        "48 fps",
-        "60 fps",
-        "120 fps"
+        "100 fps; 2 s.",
+        "50 fps; 4 s.",
+        "100 fps; 8 s.",
+        "25 fps; 2 s."
       ],
       "correct": 0,
-      "explanation": "Sekunda záznamu pri 50 fps obsahuje 50 snímok. Pri prehratí 25 snímok za sekundu zaberú 2 sekundy, čo dá polovičnú rýchlosť.",
-      "title": "Spomalený záber v strihu"
+      "explanation": "Štvrtinová rýchlosť pri 25 fps vyžaduje 25 ÷ 0,25 = 100 fps na vstupe. Výstup trvá 8 s, teda 200 snímok. Pri 100 fps sa 200 snímok nakrúti za 2 s.",
+      "title": "Spomalený záber v strihu",
+      "source": "Frame rate _ Scan_II.pptx, sn. 7, 49–54; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
     }
   ]
 }

@@ -2,7 +2,7 @@
   "id": "01",
   "title": "Video štandardy",
   "description": "Rozlíšenie, fps, pomer strán, metódy snímania a videoformáty.",
-  "version": "2.0-pilot.1",
+  "version": "2.1.0",
   "questions": [
     {
       "id": "v2-01-A01",
@@ -15,7 +15,8 @@
         "FPS, pomer strán, formát súboru a dĺžka videa."
       ],
       "correct": 0,
-      "explanation": "Tieto štyri parametre opisujú rozmery, časovanie, proporcie a spôsob snímania obrazu."
+      "explanation": "Tieto štyri parametre opisujú rozmery, časovanie, proporcie a spôsob snímania obrazu.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 2–3; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A02",
@@ -28,7 +29,8 @@
         "Fyzickú veľkosť obrazovky."
       ],
       "correct": 1,
-      "explanation": "Rozlíšenie sa zapisuje ako šírka × výška v pixeloch."
+      "explanation": "Rozlíšenie sa zapisuje ako šírka × výška v pixeloch.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 4; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A03",
@@ -41,7 +43,8 @@
         "10 000 000 pixelov."
       ],
       "correct": 2,
-      "explanation": "Jeden megapixel predstavuje milión pixelov."
+      "explanation": "Jeden megapixel predstavuje milión pixelov.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 4; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A04",
@@ -54,7 +57,8 @@
         "Video má 25 snímok za sekundu."
       ],
       "correct": 3,
-      "explanation": "FPS je skratka anglického výrazu frames per second."
+      "explanation": "FPS je skratka anglického výrazu frames per second.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 6; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A05",
@@ -67,7 +71,8 @@
         "Počet pixelov v jednej snímke."
       ],
       "correct": 1,
-      "explanation": "Na 16 jednotiek šírky pripadá 9 jednotiek výšky."
+      "explanation": "Na 16 jednotiek šírky pripadá 9 jednotiek výšky.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 9; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A06",
@@ -80,7 +85,8 @@
         "p – prekladané, i – prekladané."
       ],
       "correct": 2,
-      "explanation": "Progressive scan označujeme p, interlaced označujeme i."
+      "explanation": "Progressive scan označujeme p, interlaced označujeme i.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 12–14; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A07",
@@ -93,7 +99,8 @@
         "Obe metódy pracujú výhradne s dvojicami polí."
       ],
       "correct": 0,
-      "explanation": "Pri prekladanom obraze sa striedajú polia obsahujúce jednotlivé skupiny obrazových riadkov."
+      "explanation": "Pri prekladanom obraze sa striedajú polia obsahujúce jednotlivé skupiny obrazových riadkov.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 12–14; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A08",
@@ -106,7 +113,8 @@
         "NTSC, PAL, SECAM."
       ],
       "correct": 3,
-      "explanation": "NTSC, PAL a SECAM patria medzi historické analógové televízne štandardy."
+      "explanation": "NTSC, PAL a SECAM patria medzi historické analógové televízne štandardy.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 15–17; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A09",
@@ -119,7 +127,8 @@
         "SECAM – Kanada, NTSC – Francúzsko."
       ],
       "correct": 1,
-      "explanation": "NTSC sa používal napríklad v USA a PAL v mnohých krajinách Európy."
+      "explanation": "NTSC sa používal napríklad v USA a PAL v mnohých krajinách Európy.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 17; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A10",
@@ -132,12 +141,13 @@
         "HD, PAL a NTSC."
       ],
       "correct": 2,
-      "explanation": "Standard Definition, High Definition a Ultra High Definition."
+      "explanation": "Standard Definition, High Definition a Ultra High Definition.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 19–20; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A11",
       "category": "quiz",
-      "question": "Ktoré parametre zodpovedajú tradičnému digitálnemu SD videu PAL?",
+      "question": "Ktoré parametre zodpovedajú bežnému digitálnemu SD formátu odvodenému od PAL, ak v školskom modeli používame šírku 720 px?",
       "answers": [
         "720 × 576 px, 25 fps.",
         "720 × 480 px, 25 fps.",
@@ -145,7 +155,8 @@
         "1280 × 720 px, 25 fps."
       ],
       "correct": 0,
-      "explanation": "Bežný digitálny SD formát odvodený od PAL používa rozlíšenie 720 × 576 px a 25 snímok za sekundu."
+      "explanation": "Bežný digitálny SD formát odvodený od PAL používa 720 × 576 px a 25 snímok/s (pri prekladaní 50 polí/s). Analógový PAL sám nemá raster pixelov.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 19–22; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A12",
@@ -158,7 +169,8 @@
         "720 × 480 px, približne 29,97 fps."
       ],
       "correct": 3,
-      "explanation": "Ide o bežné parametre digitálneho SD videa odvodeného od farebného NTSC."
+      "explanation": "Ide o bežné parametre digitálneho SD videa odvodeného od farebného NTSC.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 19–22; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A13",
@@ -171,7 +183,8 @@
         "2048 × 1080 px."
       ],
       "correct": 1,
-      "explanation": "HD 720p má rozlíšenie 1280 × 720 px."
+      "explanation": "HD 720p má rozlíšenie 1280 × 720 px.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 23–24; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A14",
@@ -184,7 +197,8 @@
         "3840 × 2160 px."
       ],
       "correct": 2,
-      "explanation": "Full HD obsahuje približne 2,07 milióna pixelov."
+      "explanation": "Full HD obsahuje približne 2,07 milióna pixelov.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 23–24; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A15",
@@ -197,7 +211,8 @@
         "3840 × 2160 px."
       ],
       "correct": 0,
-      "explanation": "DCI 2K má maximálne rozmery rastra 2048 × 1080 px."
+      "explanation": "DCI 2K má maximálne rozmery rastra 2048 × 1080 px.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 23–24; zošit, Video Standards-02.jpg (2K); zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A16",
@@ -210,7 +225,8 @@
         "3840 × 2160 px."
       ],
       "correct": 3,
-      "explanation": "Televízny formát 4K UHD má rozlíšenie 3840 × 2160 px."
+      "explanation": "Televízny formát 4K UHD má rozlíšenie 3840 × 2160 px.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 25–26; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-A17",
@@ -223,7 +239,8 @@
         "3840 × 4320 px."
       ],
       "correct": 1,
-      "explanation": "8K UHD má rozlíšenie 7680 × 4320 px, približne 33,18 MP."
+      "explanation": "8K UHD má rozlíšenie 7680 × 4320 px, približne 33,18 MP.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 25–26; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-B01",
@@ -236,7 +253,8 @@
         "600"
       ],
       "correct": 1,
-      "explanation": "12 × 25 = 300 snímok."
+      "explanation": "12 × 25 = 300 snímok.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 6; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-B02",
@@ -249,12 +267,13 @@
         "Približne 8,29 MP."
       ],
       "correct": 2,
-      "explanation": "1920 × 1080 = 2 073 600 pixelov, teda približne 2,07 MP."
+      "explanation": "1920 × 1080 = 2 073 600 pixelov, teda približne 2,07 MP.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 4, 24; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-B03",
       "category": "practice",
-      "question": "Digitalizuješ staršiu videonahrávku pochádzajúcu z európskeho systému PAL. Chceš ju uložiť v pôvodnom bežnom digitálnom SD rozlíšení a pri pôvodnej snímkovej frekvencii. Ktoré nastavenie zvolíš?",
+      "question": "Digitalizuješ analógovú nahrávku z európskeho systému PAL. Chceš ju uložiť v bežnom digitálnom SD formáte odvodenom od PAL, s jeho tradičnou snímkovou frekvenciou. Ktoré nastavenie zvolíš?",
       "answers": [
         "720 × 576 px, 25 fps.",
         "720 × 480 px, 29,97 fps.",
@@ -262,7 +281,8 @@
         "1920 × 1080 px, 50 fps."
       ],
       "correct": 0,
-      "explanation": "Nastavenie zodpovedá tradičným parametrom digitálneho SD videa PAL."
+      "explanation": "V učive je bežný PAL-odvodený digitálny SD formát 720 × 576 px pri 25 snímkach/s. Pri analógovom zdroji nejde o obnovenie pôvodného pixelového rastra.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 19–22; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-B04",
@@ -275,7 +295,8 @@
         "1920 × 1080, progresívne, 25 fps."
       ],
       "correct": 3,
-      "explanation": "Všetky tri parametre zodpovedajú požiadavke klienta."
+      "explanation": "Všetky tri parametre zodpovedajú požiadavke klienta.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 12, 24; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-B05",
@@ -288,7 +309,8 @@
         "100 %"
       ],
       "correct": 1,
-      "explanation": "24 ÷ 48 × 100 = 50 %. Video bude dvakrát dlhšie."
+      "explanation": "24 ÷ 48 × 100 = 50 %. Video bude dvakrát dlhšie.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 6; téma 02 – Frame rate; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-B06",
@@ -303,20 +325,22 @@
       "correct": 2,
       "explanation": "4K UHD má dvojnásobnú šírku aj výšku. 2 × 2 = 4.",
       "visual": "resolution",
-      "alt": "Porovnanie plôch 4K UHD 3840 × 2160 a Full HD 1920 × 1080, pri rovnakej mierke."
+      "alt": "Porovnanie plôch 4K UHD 3840 × 2160 a Full HD 1920 × 1080, pri rovnakej mierke.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 24, 26; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-B07",
       "category": "practice",
       "question": "Máš starú nekvalitnú nahrávku v rozlíšení SD. Vyexportuješ ju do 4K UHD. Obnovia sa tým automaticky detaily, ktoré v pôvodnom zázname chýbali?",
       "answers": [
-        "Nie, zväčšenie rozlíšenia samo osebe neobnoví chýbajúce detaily.",
-        "Áno, pretože 4K obsahuje viac pixelov.",
-        "Áno, ak nastavíme pomer strán 16 : 9.",
-        "Áno, ak použijeme progresívne snímanie."
+        "Nie, samotné zväčšenie nepridá chýbajúce pôvodné detaily.",
+        "Áno, väčší počet pixelov obnoví všetky pôvodné detaily.",
+        "Áno, ak nastavíme pomer strán na rovnaký ako pri zdroji.",
+        "Áno, ak zmeníme spôsob snímania na progresívny."
       ],
       "correct": 0,
-      "explanation": "Zväčšením obrazu vznikne viac pixelov, nie automaticky viac pôvodných detailov."
+      "explanation": "Zväčšením obrazu vznikne viac pixelov, nie automaticky viac pôvodných detailov.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 4, 24–26; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-C01",
@@ -354,7 +378,8 @@
             "50"
           ]
         ]
-      }
+      },
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 4, 6, 24, 26; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-C02",
@@ -368,7 +393,8 @@
         "1920 × 1080 px, 4 sekundy."
       ],
       "correct": 0,
-      "explanation": "Pôvodný záber má 8 × 50 = 400 snímok. Pri prehratí 25 snímok za sekundu bude trvať 400 ÷ 25 = 16 sekúnd. Rozlíšenie Full HD je 1920 × 1080 px."
+      "explanation": "Pôvodný záber má 8 × 50 = 400 snímok. Pri prehratí 25 snímok za sekundu bude trvať 400 ÷ 25 = 16 sekúnd. Rozlíšenie Full HD je 1920 × 1080 px.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 4, 6, 24, 26; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-C03",
@@ -384,13 +410,14 @@
       "correct": 1,
       "explanation": "Zmenšením 4K UHD na polovicu vznikne obraz 1920 × 1080 px. Rozdiel šírok je 2048 − 1920 = 128 px. Keďže je obraz zarovnaný na stred, na každej strane zostane 64 px.",
       "visual": "cinema",
-      "alt": "Rám 2048 × 1080 px s vycentrovaným obrazom a rovnako širokými čiernymi pásmi po oboch stranách."
+      "alt": "Rám 2048 × 1080 px s vycentrovaným obrazom a rovnako širokými čiernymi pásmi po oboch stranách.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 4, 9, 24; zošit, Video Standards-02.jpg (2K); zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-C04",
       "category": "master",
       "title": "Vyber správne nastavenie kamery",
-      "question": "Klient požaduje dva výstupy z toho istého nakrúteného záberu: 4K UHD pri 25 fps a Full HD pri 50 fps. Pri výrobe výstupov môžeš zmenšovať rozlíšenie a vynechávať snímky. Nesmieš však umelo zväčšovať rozlíšenie, vytvárať nové snímky ani opakovať existujúce snímky. Ktoré nastavenie kamery vyberieš?",
+      "question": "Klient požaduje dva výstupy z toho istého nakrúteného záberu: 4K UHD pri 25 fps a Full HD pri 50 fps. Oba výstupy majú zachovať pôvodnú rýchlosť akcie aj trvanie záberu. Pri ich výrobe môžeš zmenšovať rozlíšenie a vynechávať snímky. Nesmieš však umelo zväčšovať rozlíšenie, vytvárať nové snímky ani opakovať existujúce snímky. Ktoré nastavenie kamery vyberieš?",
       "answers": [
         "Full HD, 50 fps.",
         "4K UHD, 25 fps.",
@@ -398,23 +425,25 @@
         "4K UHD, 50 fps."
       ],
       "correct": 3,
-      "explanation": "Záznam 4K UHD pri 50 fps obsahuje dostatočné priestorové rozlíšenie aj dostatok snímok pre oba požadované výstupy."
+      "explanation": "Záznam 4K UHD pri 50 fps obsahuje dostatočné priestorové rozlíšenie aj dostatok snímok pre oba požadované výstupy.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 4, 6, 24, 26; zošit, Video Standards-01.jpg a -02.jpg."
     },
     {
       "id": "v2-01-C05",
       "category": "master",
-      "title": "Nesplniteľná požiadavka klienta?",
-      "question": "Klient požaduje video pre projekčnú plochu širokú 6 metrov a vysokú 1 meter. Maximálna povolená šírka videa je 3840 px, minimálna požadovaná výška 720 px. Pixely sú štvorcové a obraz musí vyplniť celú plochu bez deformácie a orezu. Ktoré riešenie je správne?",
+      "title": "Rozmery projekčnej plochy",
+      "question": "Klient požaduje video pre projekčnú plochu širokú 6 metrov a vysokú 1 meter. Maximálna povolená šírka videa je 3840 px, minimálna požadovaná výška 720 px. Pixely sú štvorcové a obraz musí vyplniť celú plochu bez deformácie a orezu. Ktoré rozlíšenie spĺňa všetky požiadavky, ak vôbec existuje?",
       "answers": [
-        "Použijem rozlíšenie 3840 × 720 px.",
-        "Použijem rozlíšenie 4320 × 720 px.",
-        "Vysvetlím klientovi, že aspoň jednu z požiadaviek musí zmeniť.",
-        "Použijem rozlíšenie 3840 × 640 px."
+        "3840 × 720 px spĺňa všetky požiadavky.",
+        "4320 × 720 px spĺňa všetky požiadavky.",
+        "Žiadne rozlíšenie nespĺňa všetky požiadavky.",
+        "3840 × 640 px spĺňa všetky požiadavky."
       ],
       "correct": 2,
       "explanation": "Pri pomere strán 6 : 1 a výške 720 px potrebujeme šírku 4320 px. To prekračuje povolených 3840 px. Pri maximálnej šírke 3840 px môže mať výška iba 640 px. Klient musí povoliť vyššiu maximálnu šírku alebo nižšiu minimálnu výšku.",
       "visual": "projection",
-      "alt": "Projekčná plocha široká 6 m a vysoká 1 m, pomer strán 6 : 1."
+      "alt": "Projekčná plocha široká 6 m a vysoká 1 m, pomer strán 6 : 1.",
+      "source": "VIDEO ŠTANDARDY.pptx, sn. 4, 9, 26; zošit, Video Standards-01.jpg a -02.jpg."
     }
   ]
 }

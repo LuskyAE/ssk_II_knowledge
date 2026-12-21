@@ -3,7 +3,7 @@ window.SSK_TOPICS = [
     "id": "01",
     "title": "Video štandardy",
     "description": "Rozlíšenie, fps, pomer strán, metódy snímania a videoformáty.",
-    "version": "2.0-pilot.1",
+    "version": "2.1.0",
     "questions": [
       {
         "id": "v2-01-A01",
@@ -16,7 +16,8 @@ window.SSK_TOPICS = [
           "FPS, pomer strán, formát súboru a dĺžka videa."
         ],
         "correct": 0,
-        "explanation": "Tieto štyri parametre opisujú rozmery, časovanie, proporcie a spôsob snímania obrazu."
+        "explanation": "Tieto štyri parametre opisujú rozmery, časovanie, proporcie a spôsob snímania obrazu.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 2–3; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A02",
@@ -29,7 +30,8 @@ window.SSK_TOPICS = [
           "Fyzickú veľkosť obrazovky."
         ],
         "correct": 1,
-        "explanation": "Rozlíšenie sa zapisuje ako šírka × výška v pixeloch."
+        "explanation": "Rozlíšenie sa zapisuje ako šírka × výška v pixeloch.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 4; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A03",
@@ -42,7 +44,8 @@ window.SSK_TOPICS = [
           "10 000 000 pixelov."
         ],
         "correct": 2,
-        "explanation": "Jeden megapixel predstavuje milión pixelov."
+        "explanation": "Jeden megapixel predstavuje milión pixelov.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 4; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A04",
@@ -55,7 +58,8 @@ window.SSK_TOPICS = [
           "Video má 25 snímok za sekundu."
         ],
         "correct": 3,
-        "explanation": "FPS je skratka anglického výrazu frames per second."
+        "explanation": "FPS je skratka anglického výrazu frames per second.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 6; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A05",
@@ -68,7 +72,8 @@ window.SSK_TOPICS = [
           "Počet pixelov v jednej snímke."
         ],
         "correct": 1,
-        "explanation": "Na 16 jednotiek šírky pripadá 9 jednotiek výšky."
+        "explanation": "Na 16 jednotiek šírky pripadá 9 jednotiek výšky.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 9; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A06",
@@ -81,7 +86,8 @@ window.SSK_TOPICS = [
           "p – prekladané, i – prekladané."
         ],
         "correct": 2,
-        "explanation": "Progressive scan označujeme p, interlaced označujeme i."
+        "explanation": "Progressive scan označujeme p, interlaced označujeme i.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 12–14; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A07",
@@ -94,7 +100,8 @@ window.SSK_TOPICS = [
           "Obe metódy pracujú výhradne s dvojicami polí."
         ],
         "correct": 0,
-        "explanation": "Pri prekladanom obraze sa striedajú polia obsahujúce jednotlivé skupiny obrazových riadkov."
+        "explanation": "Pri prekladanom obraze sa striedajú polia obsahujúce jednotlivé skupiny obrazových riadkov.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 12–14; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A08",
@@ -107,7 +114,8 @@ window.SSK_TOPICS = [
           "NTSC, PAL, SECAM."
         ],
         "correct": 3,
-        "explanation": "NTSC, PAL a SECAM patria medzi historické analógové televízne štandardy."
+        "explanation": "NTSC, PAL a SECAM patria medzi historické analógové televízne štandardy.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 15–17; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A09",
@@ -120,7 +128,8 @@ window.SSK_TOPICS = [
           "SECAM – Kanada, NTSC – Francúzsko."
         ],
         "correct": 1,
-        "explanation": "NTSC sa používal napríklad v USA a PAL v mnohých krajinách Európy."
+        "explanation": "NTSC sa používal napríklad v USA a PAL v mnohých krajinách Európy.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 17; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A10",
@@ -133,12 +142,13 @@ window.SSK_TOPICS = [
           "HD, PAL a NTSC."
         ],
         "correct": 2,
-        "explanation": "Standard Definition, High Definition a Ultra High Definition."
+        "explanation": "Standard Definition, High Definition a Ultra High Definition.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 19–20; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A11",
         "category": "quiz",
-        "question": "Ktoré parametre zodpovedajú tradičnému digitálnemu SD videu PAL?",
+        "question": "Ktoré parametre zodpovedajú bežnému digitálnemu SD formátu odvodenému od PAL, ak v školskom modeli používame šírku 720 px?",
         "answers": [
           "720 × 576 px, 25 fps.",
           "720 × 480 px, 25 fps.",
@@ -146,7 +156,8 @@ window.SSK_TOPICS = [
           "1280 × 720 px, 25 fps."
         ],
         "correct": 0,
-        "explanation": "Bežný digitálny SD formát odvodený od PAL používa rozlíšenie 720 × 576 px a 25 snímok za sekundu."
+        "explanation": "Bežný digitálny SD formát odvodený od PAL používa 720 × 576 px a 25 snímok/s (pri prekladaní 50 polí/s). Analógový PAL sám nemá raster pixelov.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 19–22; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A12",
@@ -159,7 +170,8 @@ window.SSK_TOPICS = [
           "720 × 480 px, približne 29,97 fps."
         ],
         "correct": 3,
-        "explanation": "Ide o bežné parametre digitálneho SD videa odvodeného od farebného NTSC."
+        "explanation": "Ide o bežné parametre digitálneho SD videa odvodeného od farebného NTSC.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 19–22; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A13",
@@ -172,7 +184,8 @@ window.SSK_TOPICS = [
           "2048 × 1080 px."
         ],
         "correct": 1,
-        "explanation": "HD 720p má rozlíšenie 1280 × 720 px."
+        "explanation": "HD 720p má rozlíšenie 1280 × 720 px.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 23–24; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A14",
@@ -185,7 +198,8 @@ window.SSK_TOPICS = [
           "3840 × 2160 px."
         ],
         "correct": 2,
-        "explanation": "Full HD obsahuje približne 2,07 milióna pixelov."
+        "explanation": "Full HD obsahuje približne 2,07 milióna pixelov.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 23–24; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A15",
@@ -198,7 +212,8 @@ window.SSK_TOPICS = [
           "3840 × 2160 px."
         ],
         "correct": 0,
-        "explanation": "DCI 2K má maximálne rozmery rastra 2048 × 1080 px."
+        "explanation": "DCI 2K má maximálne rozmery rastra 2048 × 1080 px.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 23–24; zošit, Video Standards-02.jpg (2K); zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A16",
@@ -211,7 +226,8 @@ window.SSK_TOPICS = [
           "3840 × 2160 px."
         ],
         "correct": 3,
-        "explanation": "Televízny formát 4K UHD má rozlíšenie 3840 × 2160 px."
+        "explanation": "Televízny formát 4K UHD má rozlíšenie 3840 × 2160 px.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 25–26; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-A17",
@@ -224,7 +240,8 @@ window.SSK_TOPICS = [
           "3840 × 4320 px."
         ],
         "correct": 1,
-        "explanation": "8K UHD má rozlíšenie 7680 × 4320 px, približne 33,18 MP."
+        "explanation": "8K UHD má rozlíšenie 7680 × 4320 px, približne 33,18 MP.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 25–26; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-B01",
@@ -237,7 +254,8 @@ window.SSK_TOPICS = [
           "600"
         ],
         "correct": 1,
-        "explanation": "12 × 25 = 300 snímok."
+        "explanation": "12 × 25 = 300 snímok.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 6; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-B02",
@@ -250,12 +268,13 @@ window.SSK_TOPICS = [
           "Približne 8,29 MP."
         ],
         "correct": 2,
-        "explanation": "1920 × 1080 = 2 073 600 pixelov, teda približne 2,07 MP."
+        "explanation": "1920 × 1080 = 2 073 600 pixelov, teda približne 2,07 MP.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 4, 24; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-B03",
         "category": "practice",
-        "question": "Digitalizuješ staršiu videonahrávku pochádzajúcu z európskeho systému PAL. Chceš ju uložiť v pôvodnom bežnom digitálnom SD rozlíšení a pri pôvodnej snímkovej frekvencii. Ktoré nastavenie zvolíš?",
+        "question": "Digitalizuješ analógovú nahrávku z európskeho systému PAL. Chceš ju uložiť v bežnom digitálnom SD formáte odvodenom od PAL, s jeho tradičnou snímkovou frekvenciou. Ktoré nastavenie zvolíš?",
         "answers": [
           "720 × 576 px, 25 fps.",
           "720 × 480 px, 29,97 fps.",
@@ -263,7 +282,8 @@ window.SSK_TOPICS = [
           "1920 × 1080 px, 50 fps."
         ],
         "correct": 0,
-        "explanation": "Nastavenie zodpovedá tradičným parametrom digitálneho SD videa PAL."
+        "explanation": "V učive je bežný PAL-odvodený digitálny SD formát 720 × 576 px pri 25 snímkach/s. Pri analógovom zdroji nejde o obnovenie pôvodného pixelového rastra.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 19–22; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-B04",
@@ -276,7 +296,8 @@ window.SSK_TOPICS = [
           "1920 × 1080, progresívne, 25 fps."
         ],
         "correct": 3,
-        "explanation": "Všetky tri parametre zodpovedajú požiadavke klienta."
+        "explanation": "Všetky tri parametre zodpovedajú požiadavke klienta.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 12, 24; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-B05",
@@ -289,7 +310,8 @@ window.SSK_TOPICS = [
           "100 %"
         ],
         "correct": 1,
-        "explanation": "24 ÷ 48 × 100 = 50 %. Video bude dvakrát dlhšie."
+        "explanation": "24 ÷ 48 × 100 = 50 %. Video bude dvakrát dlhšie.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 6; téma 02 – Frame rate; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-B06",
@@ -304,20 +326,22 @@ window.SSK_TOPICS = [
         "correct": 2,
         "explanation": "4K UHD má dvojnásobnú šírku aj výšku. 2 × 2 = 4.",
         "visual": "resolution",
-        "alt": "Porovnanie plôch 4K UHD 3840 × 2160 a Full HD 1920 × 1080, pri rovnakej mierke."
+        "alt": "Porovnanie plôch 4K UHD 3840 × 2160 a Full HD 1920 × 1080, pri rovnakej mierke.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 24, 26; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-B07",
         "category": "practice",
         "question": "Máš starú nekvalitnú nahrávku v rozlíšení SD. Vyexportuješ ju do 4K UHD. Obnovia sa tým automaticky detaily, ktoré v pôvodnom zázname chýbali?",
         "answers": [
-          "Nie, zväčšenie rozlíšenia samo osebe neobnoví chýbajúce detaily.",
-          "Áno, pretože 4K obsahuje viac pixelov.",
-          "Áno, ak nastavíme pomer strán 16 : 9.",
-          "Áno, ak použijeme progresívne snímanie."
+          "Nie, samotné zväčšenie nepridá chýbajúce pôvodné detaily.",
+          "Áno, väčší počet pixelov obnoví všetky pôvodné detaily.",
+          "Áno, ak nastavíme pomer strán na rovnaký ako pri zdroji.",
+          "Áno, ak zmeníme spôsob snímania na progresívny."
         ],
         "correct": 0,
-        "explanation": "Zväčšením obrazu vznikne viac pixelov, nie automaticky viac pôvodných detailov."
+        "explanation": "Zväčšením obrazu vznikne viac pixelov, nie automaticky viac pôvodných detailov.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 4, 24–26; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-C01",
@@ -355,7 +379,8 @@ window.SSK_TOPICS = [
               "50"
             ]
           ]
-        }
+        },
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 4, 6, 24, 26; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-C02",
@@ -369,7 +394,8 @@ window.SSK_TOPICS = [
           "1920 × 1080 px, 4 sekundy."
         ],
         "correct": 0,
-        "explanation": "Pôvodný záber má 8 × 50 = 400 snímok. Pri prehratí 25 snímok za sekundu bude trvať 400 ÷ 25 = 16 sekúnd. Rozlíšenie Full HD je 1920 × 1080 px."
+        "explanation": "Pôvodný záber má 8 × 50 = 400 snímok. Pri prehratí 25 snímok za sekundu bude trvať 400 ÷ 25 = 16 sekúnd. Rozlíšenie Full HD je 1920 × 1080 px.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 4, 6, 24, 26; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-C03",
@@ -385,13 +411,14 @@ window.SSK_TOPICS = [
         "correct": 1,
         "explanation": "Zmenšením 4K UHD na polovicu vznikne obraz 1920 × 1080 px. Rozdiel šírok je 2048 − 1920 = 128 px. Keďže je obraz zarovnaný na stred, na každej strane zostane 64 px.",
         "visual": "cinema",
-        "alt": "Rám 2048 × 1080 px s vycentrovaným obrazom a rovnako širokými čiernymi pásmi po oboch stranách."
+        "alt": "Rám 2048 × 1080 px s vycentrovaným obrazom a rovnako širokými čiernymi pásmi po oboch stranách.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 4, 9, 24; zošit, Video Standards-02.jpg (2K); zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-C04",
         "category": "master",
         "title": "Vyber správne nastavenie kamery",
-        "question": "Klient požaduje dva výstupy z toho istého nakrúteného záberu: 4K UHD pri 25 fps a Full HD pri 50 fps. Pri výrobe výstupov môžeš zmenšovať rozlíšenie a vynechávať snímky. Nesmieš však umelo zväčšovať rozlíšenie, vytvárať nové snímky ani opakovať existujúce snímky. Ktoré nastavenie kamery vyberieš?",
+        "question": "Klient požaduje dva výstupy z toho istého nakrúteného záberu: 4K UHD pri 25 fps a Full HD pri 50 fps. Oba výstupy majú zachovať pôvodnú rýchlosť akcie aj trvanie záberu. Pri ich výrobe môžeš zmenšovať rozlíšenie a vynechávať snímky. Nesmieš však umelo zväčšovať rozlíšenie, vytvárať nové snímky ani opakovať existujúce snímky. Ktoré nastavenie kamery vyberieš?",
         "answers": [
           "Full HD, 50 fps.",
           "4K UHD, 25 fps.",
@@ -399,23 +426,25 @@ window.SSK_TOPICS = [
           "4K UHD, 50 fps."
         ],
         "correct": 3,
-        "explanation": "Záznam 4K UHD pri 50 fps obsahuje dostatočné priestorové rozlíšenie aj dostatok snímok pre oba požadované výstupy."
+        "explanation": "Záznam 4K UHD pri 50 fps obsahuje dostatočné priestorové rozlíšenie aj dostatok snímok pre oba požadované výstupy.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 4, 6, 24, 26; zošit, Video Standards-01.jpg a -02.jpg."
       },
       {
         "id": "v2-01-C05",
         "category": "master",
-        "title": "Nesplniteľná požiadavka klienta?",
-        "question": "Klient požaduje video pre projekčnú plochu širokú 6 metrov a vysokú 1 meter. Maximálna povolená šírka videa je 3840 px, minimálna požadovaná výška 720 px. Pixely sú štvorcové a obraz musí vyplniť celú plochu bez deformácie a orezu. Ktoré riešenie je správne?",
+        "title": "Rozmery projekčnej plochy",
+        "question": "Klient požaduje video pre projekčnú plochu širokú 6 metrov a vysokú 1 meter. Maximálna povolená šírka videa je 3840 px, minimálna požadovaná výška 720 px. Pixely sú štvorcové a obraz musí vyplniť celú plochu bez deformácie a orezu. Ktoré rozlíšenie spĺňa všetky požiadavky, ak vôbec existuje?",
         "answers": [
-          "Použijem rozlíšenie 3840 × 720 px.",
-          "Použijem rozlíšenie 4320 × 720 px.",
-          "Vysvetlím klientovi, že aspoň jednu z požiadaviek musí zmeniť.",
-          "Použijem rozlíšenie 3840 × 640 px."
+          "3840 × 720 px spĺňa všetky požiadavky.",
+          "4320 × 720 px spĺňa všetky požiadavky.",
+          "Žiadne rozlíšenie nespĺňa všetky požiadavky.",
+          "3840 × 640 px spĺňa všetky požiadavky."
         ],
         "correct": 2,
         "explanation": "Pri pomere strán 6 : 1 a výške 720 px potrebujeme šírku 4320 px. To prekračuje povolených 3840 px. Pri maximálnej šírke 3840 px môže mať výška iba 640 px. Klient musí povoliť vyššiu maximálnu šírku alebo nižšiu minimálnu výšku.",
         "visual": "projection",
-        "alt": "Projekčná plocha široká 6 m a vysoká 1 m, pomer strán 6 : 1."
+        "alt": "Projekčná plocha široká 6 m a vysoká 1 m, pomer strán 6 : 1.",
+        "source": "VIDEO ŠTANDARDY.pptx, sn. 4, 9, 26; zošit, Video Standards-01.jpg a -02.jpg."
       }
     ]
   },
@@ -423,7 +452,7 @@ window.SSK_TOPICS = [
     "id": "02",
     "title": "Frame rate a metódy snímania",
     "description": "Snímková frekvencia, filmová projekcia, prekladané snímanie a HFR.",
-    "version": "2.0-pilot.1",
+    "version": "2.1.0",
     "questions": [
       {
         "id": "v2-02-A01",
@@ -436,7 +465,8 @@ window.SSK_TOPICS = [
           "Počet obrazových riadkov v snímke"
         ],
         "correct": 0,
-        "explanation": "Snímková frekvencia počíta snímky v jednotke času. Údaj o pixeloch opisuje rozlíšenie."
+        "explanation": "Snímková frekvencia počíta snímky v jednotke času. Údaj o pixeloch opisuje rozlíšenie.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 7; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A02",
@@ -449,7 +479,8 @@ window.SSK_TOPICS = [
           "Rozmazanie počas expozície"
         ],
         "correct": 1,
-        "explanation": "Vhodná zmena polohy obrazcov medzi snímkami môže vyvolať dojem pohybu."
+        "explanation": "Vhodná zmena polohy obrazcov medzi snímkami môže vyvolať dojem pohybu.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 2–5; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A03",
@@ -462,20 +493,22 @@ window.SSK_TOPICS = [
           "Zotrvačník"
         ],
         "correct": 2,
-        "explanation": "Uzávierka dočasne zakryje svetlo. Objektív premieta snímku, keď je pás v správnej polohe."
+        "explanation": "Uzávierka dočasne zakryje svetlo. Objektív premieta snímku, keď je pás v správnej polohe.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 10–14; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A04",
         "category": "quiz",
-        "question": "Ako sa používa hodnota 16 fps pri preberaní nemého filmu?",
+        "question": "Ktoré tvrdenie o snímkovej frekvencii pri projekcii nemého filmu je správne?",
         "answers": [
-          "Ako jediná povolená rýchlosť všetkých nemých filmov",
-          "Ako počet zábleskov pri každej projekcii",
-          "Ako pravidlo pre moderné zvukové filmy",
-          "Ako príklad rýchlosti projekcie"
+          "Všetky nemé filmy boli premietané výlučne pri 16 fps.",
+          "Nemý film sa premietal výhradne pri 24 fps.",
+          "Počet zábleskov projektora bol vždy totožný s počtom rôznych snímok.",
+          "Rýchlosť sa líšila; 16 fps je jeden z príkladov."
         ],
         "correct": 3,
-        "explanation": "Rýchlosť nemých filmov sa líšila. Hodnota 16 fps tu umožňuje vysvetliť činnosť uzávierky."
+        "explanation": "Rýchlosť nemých filmov sa líšila. Hodnota 16 fps tu umožňuje vysvetliť činnosť uzávierky.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 24–25; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A05",
@@ -488,7 +521,8 @@ window.SSK_TOPICS = [
           "64"
         ],
         "correct": 0,
-        "explanation": "Počet zábleskov je počet snímok krát počet osvetlení jednej snímky. 16 × 3 = 48."
+        "explanation": "Počet zábleskov je počet snímok krát počet osvetlení jednej snímky. 16 × 3 = 48.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 24–25; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A06",
@@ -501,7 +535,8 @@ window.SSK_TOPICS = [
           "48 fps"
         ],
         "correct": 1,
-        "explanation": "Pri 35 mm zvukovom filme sa ustálilo 24 rôznych snímok za sekundu."
+        "explanation": "Pri 35 mm zvukovom filme sa ustálilo 24 rôznych snímok za sekundu.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 27–29; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A07",
@@ -514,7 +549,8 @@ window.SSK_TOPICS = [
           "Viac zábleskov pri rovnakom počte snímok"
         ],
         "correct": 2,
-        "explanation": "Rovnomerné časovanie pomáha tomu, aby zvuk ostával zosúladený s obrazom."
+        "explanation": "Rovnomerné časovanie pomáha tomu, aby zvuk ostával zosúladený s obrazom.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 27–28; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A08",
@@ -527,7 +563,8 @@ window.SSK_TOPICS = [
           "Progresívne snímanie"
         ],
         "correct": 3,
-        "explanation": "Písmeno p označuje progressive, teda progresívne snímanie celých snímok."
+        "explanation": "Písmeno p označuje progressive, teda progresívne snímanie celých snímok.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 7, 36–38; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A09",
@@ -540,7 +577,8 @@ window.SSK_TOPICS = [
           "Ľavú alebo pravú polovicu obrazu"
         ],
         "correct": 0,
-        "explanation": "Polia sa striedajú po obrazových riadkoch. Každé pokrýva približne polovicu riadkov."
+        "explanation": "Polia sa striedajú po obrazových riadkoch. Každé pokrýva približne polovicu riadkov.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 36–38; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A10",
@@ -553,7 +591,8 @@ window.SSK_TOPICS = [
           "60"
         ],
         "correct": 1,
-        "explanation": "V tejto konvencii číslo 50 vyjadruje frekvenciu polí."
+        "explanation": "V tejto konvencii číslo 50 vyjadruje frekvenciu polí.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 36, 39, 48; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A11",
@@ -566,20 +605,22 @@ window.SSK_TOPICS = [
           "12,5"
         ],
         "correct": 2,
-        "explanation": "Dve polia tvoria jednu prekladanú snímku. 50 ÷ 2 = 25."
+        "explanation": "Dve polia tvoria jednu prekladanú snímku. 50 ÷ 2 = 25.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 36, 39; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A12",
         "category": "quiz",
-        "question": "Čo pri staršom prekladanom klipe označuje nastavenie poradia polí v strihovom programe?",
+        "question": "Čo pri prekladanom klipe označuje nastavenie poradia polí (field order) v strihovom programe?",
         "answers": [
-          "Ktorá celá snímka sa má prehrať ako prvá.",
+          "Ktorá celá snímka sa zobrazí ako prvá v klipe.",
           "Ktorý obrazový riadok sa má orezať.",
-          "Koľko celých snímok je v klipe za sekundu.",
-          "Ktoré pole sa má spracovať ako prvé."
+          "Koľko prekladaných snímok pripadá na sekundu.",
+          "Ktorá skupina riadkov (horné alebo dolné pole) je časovo prvá v dvojici."
         ],
         "correct": 3,
-        "explanation": "Poradie polí určuje, ktoré z dvojice polí sa pri spracovaní prekladaného obrazu berie ako prvé."
+        "explanation": "Field order určuje, či je z dvojice časovo prvé horné alebo dolné pole. Nesprávne poradie pri spracovaní prekladaného pohybu môže vytvoriť trhanie.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 36–39; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A13",
@@ -592,7 +633,8 @@ window.SSK_TOPICS = [
           "Obmedziť obnovovanie obrazu na jeden časový krok za snímku."
         ],
         "correct": 0,
-        "explanation": "Prekladanie umožnilo častejšie vysielať časti obrazu bez prenosu celej snímky pri každom obnovení."
+        "explanation": "Prekladanie umožnilo častejšie vysielať časti obrazu bez prenosu celej snímky pri každom obnovení.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 34–36; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A14",
@@ -605,12 +647,13 @@ window.SSK_TOPICS = [
           "60 fps a približne 59,94 fps"
         ],
         "correct": 1,
-        "explanation": "Pôvodný čiernobiely NTSC používal 30 snímok za sekundu. Pri farebnom NTSC je to približne 29,97 snímky za sekundu. Hodnoty 60 a 59,94 vyjadrujú frekvenciu polí."
+        "explanation": "Pôvodný čiernobiely NTSC používal 30 snímok za sekundu. Pri farebnom NTSC je to približne 29,97 snímky za sekundu. Hodnoty 60 a 59,94 vyjadrujú frekvenciu polí.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 39–40, 46–48; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A15",
         "category": "quiz",
-        "question": "Ktorá hodnota patrí k typickému európskemu PAL použitému v zošite?",
+        "question": "Ktorá snímková frekvencia patrí k tradičnému európskemu systému PAL (625/50) podľa učiva?",
         "answers": [
           "24 fps",
           "29,97 fps",
@@ -618,20 +661,22 @@ window.SSK_TOPICS = [
           "50 prekladaných snímok za sekundu"
         ],
         "correct": 2,
-        "explanation": "V tomto systéme je 50 polí/s, ktoré tvoria 25 snímok/s."
+        "explanation": "V tomto systéme je 50 polí/s, ktoré tvoria 25 snímok/s.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 39, 48; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A16",
         "category": "quiz",
         "question": "Čo označuje HFR pri videu?",
         "answers": [
-          "Vyššie priestorové rozlíšenie každej snímky",
-          "Vyššiu hlasitosť zvukovej stopy",
-          "Väčšiu šírku obrazovky",
+          "Vyššie priestorové rozlíšenie oproti bežnému v danom použití",
+          "Vyšší dátový tok oproti bežnému v danom použití",
+          "Širší dynamický rozsah oproti bežnému v danom použití",
           "Vyššiu snímkovú frekvenciu oproti bežnej v danom použití"
         ],
         "correct": 3,
-        "explanation": "HFR znamená high frame rate. Hovorí o počte snímok za sekundu v porovnaní s bežnou frekvenciou daného použitia."
+        "explanation": "HFR znamená high frame rate. Hovorí o počte snímok za sekundu v porovnaní s bežnou frekvenciou daného použitia.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 49–54; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-A17",
@@ -644,7 +689,8 @@ window.SSK_TOPICS = [
           "Počet riadkov v poli"
         ],
         "correct": 0,
-        "explanation": "Čas expozície udáva čas, počas ktorého sa svetlo zaznamenáva v jednej snímke."
+        "explanation": "Čas expozície udáva čas, počas ktorého sa svetlo zaznamenáva v jednej snímke.",
+        "source": "Frame rate _ Scan_II.pptx, sn. 50; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-B01",
@@ -658,7 +704,8 @@ window.SSK_TOPICS = [
         ],
         "correct": 1,
         "explanation": "Posun pásu má prebiehať v tme. Keď uzávierka počas posunu prepustí svetlo, na plátno sa premietne aj pohyb pásu.",
-        "title": "Kontrola projektora"
+        "title": "Kontrola projektora",
+        "source": "Frame rate _ Scan_II.pptx, sn. 10–14; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-B02",
@@ -672,7 +719,8 @@ window.SSK_TOPICS = [
         ],
         "correct": 2,
         "explanation": "Štvrtina sekundy pri 24 fps je 6 snímok. Značka má byť pred strihom.",
-        "title": "Príchod zvuku"
+        "title": "Príchod zvuku",
+        "source": "Frame rate _ Scan_II.pptx, sn. 28, 30–32; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-B03",
@@ -686,7 +734,8 @@ window.SSK_TOPICS = [
         ],
         "correct": 3,
         "explanation": "Pri progresívnom snímaní je jednotkou celá snímka. Pri 50i je to 50 polí tvoriacich 25 prekladaných snímok.",
-        "title": "Televízia a elektronické fps"
+        "title": "Televízia a elektronické fps",
+        "source": "Frame rate _ Scan_II.pptx, sn. 36–39; téma 01; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-B04",
@@ -719,12 +768,13 @@ window.SSK_TOPICS = [
               "Vpravo od čiary"
             ]
           ]
-        }
+        },
+        "source": "Frame rate _ Scan_II.pptx, sn. 36–39; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-B05",
         "category": "practice",
-        "question": "V archíve kontroluješ popisy dvoch televíznych záznamov. Ktorá dvojica údajov je správna?",
+        "question": "V archíve kontroluješ popisy čiernobieleho a farebného televízneho záznamu zo systému NTSC. Ktorá dvojica údajov je správna?",
         "answers": [
           "Čiernobiely: 30 polí/s. Farebný: približne 59,94 snímky/s.",
           "Čiernobiely: 30 snímok/s. Farebný: približne 59,94 polí/s.",
@@ -733,7 +783,8 @@ window.SSK_TOPICS = [
         ],
         "correct": 1,
         "explanation": "Pri pôvodnom čiernobielom NTSC tvorí 60 polí 30 snímok za sekundu. Pri farebnom NTSC tvorí približne 59,94 poľa približne 29,97 snímky za sekundu.",
-        "title": "Archívne záznamy NTSC"
+        "title": "Archívne záznamy NTSC",
+        "source": "Frame rate _ Scan_II.pptx, sn. 39–40, 46–48; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-B06",
@@ -747,21 +798,23 @@ window.SSK_TOPICS = [
         ],
         "correct": 2,
         "explanation": "Pri kratšej expozícii prejde objekt v rámci jednej snímky menšiu vzdialenosť.",
-        "title": "Vysoký frame rate"
+        "title": "Vysoký frame rate",
+        "source": "Frame rate _ Scan_II.pptx, sn. 50; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-B07",
         "category": "practice",
-        "question": "Záznam pri 48 fps prehráš pri 24 fps tak, že použiješ každú zdrojovú snímku práve raz. Ako dlho sa prehrá jedna sekunda pôvodnej akcie?",
+        "question": "Šesťsekundový záznam pri 60 fps potrebuješ previesť do 30p a zachovať presne pôvodnú dĺžku aj rýchlosť akcie. Môžeš len pravidelne vynechávať snímky. Ako postupuješ?",
         "answers": [
-          "1 sekundu",
-          "Pol sekundy",
-          "4 sekundy",
-          "2 sekundy"
+          "Použijem všetkých 360 snímok, výstup 30p bude mať 6 s.",
+          "Vynechám každú druhú snímku, zostane 180 snímok a výstup bude mať 3 s.",
+          "Použijem len každú štvrtú snímku, výstup bude mať 6 s.",
+          "Vynechám každú druhú snímku, zostane 180 snímok a výstup bude mať 6 s."
         ],
         "correct": 3,
-        "explanation": "48 zdrojových snímok pri rýchlosti 24 snímok za sekundu zaberie 2 sekundy.",
-        "title": "Vysoký frame rate"
+        "explanation": "Zdroj má 6 × 60 = 360 snímok. Zachovaním každej druhej dostaneme 180 snímok. Pri 30 fps zaberú 180 ÷ 30 = 6 s. Keby sa všetkých 360 snímok prehrávalo pri 30 fps, video by trvalo 12 s.",
+        "title": "Prevod fps bez spomalenia",
+        "source": "Frame rate _ Scan_II.pptx, sn. 7, 49–54; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-C01",
@@ -794,7 +847,8 @@ window.SSK_TOPICS = [
               "2"
             ]
           ]
-        }
+        },
+        "source": "Frame rate _ Scan_II.pptx, sn. 24, 28; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-C02",
@@ -808,7 +862,8 @@ window.SSK_TOPICS = [
         ],
         "correct": 1,
         "explanation": "Pri 50i je medzi dvoma záznamami polí 1/50 s, teda 20 ms. Pri 25p je medzi celými snímkami 1/25 s, teda 40 ms.",
-        "title": "Časový odstup záznamu"
+        "title": "Časový odstup záznamu",
+        "source": "Frame rate _ Scan_II.pptx, sn. 7, 36, 39; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-C03",
@@ -841,7 +896,8 @@ window.SSK_TOPICS = [
               "≈ 59,94"
             ]
           ]
-        }
+        },
+        "source": "Frame rate _ Scan_II.pptx, sn. 39, 46–48; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-C04",
@@ -855,21 +911,23 @@ window.SSK_TOPICS = [
         ],
         "correct": 3,
         "explanation": "Vyššie fps skráti odstup medzi snímkami. Rozmazanie v jednej snímke závisí od toho, o koľko sa objekt pohne počas jej expozície.",
-        "title": "Vyššie fps pri rovnakej expozícii"
+        "title": "Vyššie fps pri rovnakej expozícii",
+        "source": "Frame rate _ Scan_II.pptx, sn. 50–52; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       },
       {
         "id": "v2-02-C05",
         "category": "master",
-        "question": "Ktorú frekvenciu snímania zvolíš pre presne polovičnú rýchlosť v sekvencii 25p, ak musíš použiť každú zdrojovú snímku práve raz?",
+        "question": "Výsledný 25p klip má trvať presne 8 sekúnd, pričom športová akcia sa má zobraziť na štvrtinovej rýchlosti. Každú zdrojovú snímku použiješ práve raz. Ktorú snímkovú frekvenciu kamery a dĺžku zdrojového záznamu potrebuješ?",
         "answers": [
-          "50 fps",
-          "48 fps",
-          "60 fps",
-          "120 fps"
+          "100 fps; 2 s.",
+          "50 fps; 4 s.",
+          "100 fps; 8 s.",
+          "25 fps; 2 s."
         ],
         "correct": 0,
-        "explanation": "Sekunda záznamu pri 50 fps obsahuje 50 snímok. Pri prehratí 25 snímok za sekundu zaberú 2 sekundy, čo dá polovičnú rýchlosť.",
-        "title": "Spomalený záber v strihu"
+        "explanation": "Štvrtinová rýchlosť pri 25 fps vyžaduje 25 ÷ 0,25 = 100 fps na vstupe. Výstup trvá 8 s, teda 200 snímok. Pri 100 fps sa 200 snímok nakrúti za 2 s.",
+        "title": "Spomalený záber v strihu",
+        "source": "Frame rate _ Scan_II.pptx, sn. 7, 49–54; zošit, Frame rate _ Scan-01.jpg a -02.jpg."
       }
     ]
   },
@@ -877,7 +935,7 @@ window.SSK_TOPICS = [
     "id": "03",
     "title": "Pomer strán a tvar pixelu",
     "description": "Aspect ratio, DAR, SAR, PAR, filmové formáty a praktické výpočty.",
-    "version": "2.0-pilot.1",
+    "version": "2.1.0",
     "questions": [
       {
         "id": "v2-03-A01",
@@ -1012,9 +1070,9 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Ako sa nazýva pomer približne 1,37 : 1, ktorý sa ustálil pri zvukovom filme?",
         "answers": [
-          "Cinerama.",
-          "Akademický pomer (Academy ratio).",
-          "CinemaScope.",
+          "Pomer Cinerama.",
+          "Akademický pomer.",
+          "Pomer CinemaScope.",
           "Pomer HDTV."
         ],
         "correct": 1,
@@ -1068,10 +1126,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Čím sa odlišoval systém VistaVision od bežného záznamu na 35 mm film?",
         "answers": [
-          "Používal tri filmové pásy pre každú snímku.",
-          "Film sa posúval vodorovne a jedna snímka zaberala osem perforácií po šírke.",
-          "Pri nakrúcaní vždy používal 65 mm filmový pás.",
-          "Snímka sa zaznamenávala iba v dvoch striedavých poliach."
+          "Snímal tri časti obrazu na tri oddelené filmové pásy.",
+          "Posúval film vodorovne, snímka mala šírku ôsmich perforácií.",
+          "Používal širší 65 mm pás so zvislým posunom filmu.",
+          "Stláčal široký obraz anamorfickým objektívom na filmový pás."
         ],
         "correct": 1,
         "explanation": "VistaVision využíval vodorovný posun 35 mm filmu a väčšiu plochu filmového okienka. Bežný príklad výslednej projekcie mal pomer 1,85 : 1.",
@@ -1331,7 +1389,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-03-C04",
         "category": "master",
-        "question": "Na obrazovke 1920 × 1080 px so štvorcovými pixelmi porovnávaš dva filmy. Každý zobrazíš celý, bez deformácie, v najväčšej možnej veľkosti; zvyšok plochy bude čierny. Ktorý film využije viac obrazových pixelov a o koľko?",
+        "question": "Na obrazovke 1920 × 1080 px so štvorcovými pixelmi porovnávaš dva filmy. Každý zobrazíš celý, bez deformácie, v najväčšej možnej veľkosti; zvyšok plochy bude čierny. Ktorý film obsadí na obrazovke viac pixelov a o koľko?",
         "answers": [
           "Film B (2,40 : 1) o 19 200 pixelov.",
           "Oba využijú rovnaký počet pixelov.",
@@ -1400,7 +1458,7 @@ window.SSK_TOPICS = [
     "id": "04",
     "title": "Kompresia videa",
     "description": "Kodeky, bezstratová a stratová kompresia, GOP, bitrate a praktické exporty.",
-    "version": "2.0-pilot.1",
+    "version": "2.1.0",
     "questions": [
       {
         "id": "v2-04-A01",
@@ -1573,7 +1631,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-04-A13",
         "category": "quiz",
-        "question": "Videá A a B majú rovnakú dĺžku. Video B má dvojnásobný priemerný celkový bitrate oproti videu A. Aká bude približná veľkosť súboru B v porovnaní so súborom A?",
+        "question": "Videá A a B majú rovnakú dĺžku. Video B má dvojnásobný priemerný celkový bitrate oproti videu A. Aká bude približná veľkosť súboru B v porovnaní s A, ak zanedbáš rozdiely v réžii kontajnera?",
         "answers": [
           "Polovičná.",
           "Štvornásobná.",
@@ -1718,10 +1776,10 @@ window.SSK_TOPICS = [
       {
         "id": "v2-04-B06",
         "category": "practice",
-        "question": "Tú istú športovú scénu exportuješ raz v 1080p pri 25 fps a druhýkrát v 4K UHD pri 50 fps. Kodek, priemerný video bitrate aj dĺžka sú rovnaké. Ktorý export má k dispozícii menej bitov na jeden pixel a snímku?",
+        "question": "Tú istú športovú scénu exportuješ raz v Full HD (1920 × 1080) pri 25 fps a druhýkrát v 4K UHD (3840 × 2160) pri 50 fps. Kodek, priemerný video bitrate aj dĺžka sú rovnaké. Ktorý export má k dispozícii priemerne menej bitov na jeden pixel a snímku?",
         "answers": [
-          "1080p pri 25 fps.",
-          "Oba majú na pixel a snímku rovnaký objem dát.",
+          "Full HD pri 25 fps.",
+          "Oba majú priemerne rovnaký počet bitov na pixel a snímku.",
           "4K UHD pri 50 fps.",
           "Nedá sa rozhodnúť, pretože nepoznáme dĺžku videozáznamu."
         ],
@@ -1962,7 +2020,7 @@ window.SSK_TOPICS = [
     "id": "05",
     "title": "Video formáty a kontajnery",
     "description": "Kontajnery, kodeky, kompatibilita, transparentnosť a audio formáty.",
-    "version": "2.0-pilot.1",
+    "version": "2.1.0",
     "questions": [
       {
         "id": "v2-05-A01",
@@ -2039,8 +2097,8 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Ktorý kontajner vytvorila spoločnosť Apple a je typický aj pre produkciu a strih videa?",
         "answers": [
-          "MKV (Matroska).",
-          "MOV (QuickTime).",
+          "MKV.",
+          "MOV.",
           "MXF.",
           "TS."
         ],
@@ -2081,7 +2139,7 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Ktorý kontajner sa v učive spája s digitálnym televíznym vysielaním, IPTV a živým prenosom?",
         "answers": [
-          "TS (MPEG Transport Stream).",
+          "TS.",
           "MOV.",
           "WebM.",
           "AVI."
@@ -2151,10 +2209,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Ktorá skupina patrí podľa učiva medzi nekomprimované audio v uvedených kombináciách?",
         "answers": [
-          "WAV (PCM), AIFF (PCM), MP3.",
-          "WAV (PCM), AIFF (PCM), nekomprimovaný DSD v DSF/DFF.",
+          "WAV (PCM), AIFF (PCM), MP3 (MPEG-1 Layer III).",
+          "WAV (PCM), AIFF (PCM), DSF (DSD).",
           "M4A (AAC), AIFF (PCM), Ogg (Vorbis).",
-          "MP3, AAC, Opus."
+          "WAV (PCM), M4A (AAC), AC-3."
         ],
         "correct": 1,
         "explanation": "PCM vo WAV alebo AIFF je nekomprimované audio. Zošit zaraďuje do nekomprimovaných/bezstratových aj DSD, napríklad v DSF/DFF. Pri WAV, AIFF a ďalších kontajneroch je dôležitý konkrétny spôsob uloženia zvuku.",
@@ -2235,17 +2293,51 @@ window.SSK_TOPICS = [
       {
         "id": "v2-05-B03",
         "category": "practice",
-        "question": "Kolega má v strihovom programe použiť animované titulky bez pozadia. Jeho program prijíma MOV so zvoleným produkčným kodekom podporujúcim alfa kanál. Čo mu odovzdáš?",
+        "question": "Kolega má vložiť animované titulky bez pozadia do projektu. Jeho program podľa tabuľky prijíma iba niektoré exporty. Ktorý export odovzdáš, aby program súbor načítal a titulky ostali priehľadné?",
         "answers": [
-          "MOV s kodekom bez alfa kanála.",
-          "WebM s priehľadnosťou, ktorý jeho program podľa zadania neprijíma.",
-          "MOV s priehľadnosťou nahradenou bielym pozadím.",
-          "MOV s kompatibilným kodekom a zachovanou priehľadnosťou."
+          "Export A.",
+          "Export B.",
+          "Export C.",
+          "Export D."
         ],
         "correct": 3,
-        "explanation": "MOV môže obsahovať obraz s alfa kanálom pri vhodnom kodeku. Pri odovzdávaní do strihu musí fungovať konkrétna kombinácia a alfa kanál musí zostať súčasťou exportu.",
+        "explanation": "Export D ako jediný spĺňa obe požiadavky: je priamo podporovaný v uvedenom programe a obsahuje zachovaný alfa kanál. MOV ako kontajner sám priehľadnosť nezaručuje.",
         "source": "Prezentácia, sn. 5; aplikácia na produkciu.",
-        "title": "Titulková grafika pre strih"
+        "title": "Titulková grafika pre strih",
+        "support": {
+          "headers": [
+            "Export",
+            "Kontajner",
+            "Program ho prijíma",
+            "Alfa zachovaná"
+          ],
+          "rows": [
+            [
+              "A",
+              "MOV",
+              "Áno",
+              "Nie"
+            ],
+            [
+              "B",
+              "WebM",
+              "Nie",
+              "Áno"
+            ],
+            [
+              "C",
+              "MP4",
+              "Áno",
+              "Nie"
+            ],
+            [
+              "D",
+              "MOV",
+              "Áno",
+              "Áno"
+            ]
+          ]
+        }
       },
       {
         "id": "v2-05-B04",
@@ -2351,10 +2443,10 @@ window.SSK_TOPICS = [
         "category": "master",
         "question": "Klient chce odovzdať animované logo do strižne, použiť ho ako priehľadnú vrstvu na webe a zároveň vytvoriť finálnu MP4 reklamu na pevnom pozadí. Ktorý postup splní všetky tri požiadavky bez predčasnej straty priehľadnosti?",
         "answers": [
-          "Najprv pripraviť nepriehľadný MP4; z neho jednoduchým prevodom vytvoriť MOV aj WebM s pôvodnou priehľadnosťou.",
-          "Uchovať MOV s alfa kanálom; z neho pripraviť WebM s alfa kanálom; pre reklamu logo zložiť s pozadím a exportovať MP4.",
-          "Vytvoriť iba WebM s alfa kanálom a pre ostatné dva výstupy len zmeniť príponu súboru.",
-          "Uchovať MOV s alfa kanálom; pre web pripraviť WebM bez alfa kanála; reklamu exportovať s pozadím ako MP4."
+          "Najprv pripraviť nepriehľadný MP4/H.264; z neho vytvoriť MOV aj WebM s pôvodnou priehľadnosťou.",
+          "Uchovať MOV s kompatibilným alfa kodekom; pripraviť WebM/VP9 s alfa kanálom; reklamu zložiť s pozadím a exportovať MP4/H.264.",
+          "Vytvoriť iba WebM/VP9 s alfa kanálom; pre ďalšie výstupy zmeniť príponu na .mov a .mp4.",
+          "Uchovať MOV s alfa kanálom; pre web pripraviť WebM/VP9 bez alfa kanála; reklamu zložiť s pozadím a exportovať MP4/H.264."
         ],
         "correct": 1,
         "explanation": "Pracovná animácia musí zachovať alfa kanál, aby sa dala opakovane použiť na rôznych pozadiach. Pre web vznikne kompatibilná priehľadná verzia; pri finálnej reklame sa logo najprv spojí s konkrétnym pozadím. Raz odstránenú priehľadnosť obyčajná zmena kontajnera neobnoví.",
@@ -2500,7 +2592,7 @@ window.SSK_TOPICS = [
     "id": "06",
     "title": "Farebné modely a vzorkovanie farieb",
     "description": "RGB, YUV/YCbCr, bitová hĺbka, chroma subsampling a výpočty.",
-    "version": "2.0-pilot.1",
+    "version": "2.1.0",
     "questions": [
       {
         "id": "v2-06-A01",
@@ -2521,10 +2613,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Čo vyjadruje bitová hĺbka jedného farebného kanála?",
         "answers": [
-          "Počet farebných kanálov v obraze.",
-          "Počet bitov použitých na zápis jednej hodnoty daného kanála.",
-          "Počet pixelov horizontálne.",
-          "Počet farebných snímok za sekundu."
+          "Počet samostatných farebných kanálov v obraze.",
+          "Počet bitov na zápis jednej hodnoty daného kanála.",
+          "Počet vzoriek daného kanála v jednom riadku.",
+          "Celkový počet bitov všetkých pixelov snímky."
         ],
         "correct": 1,
         "explanation": "Bitová hĺbka určuje počet možných úrovní hodnoty kanála. Pri n bitoch je to 2 na n-tú rôznych hodnôt, ak sa využijú všetky kódy.",
@@ -2597,7 +2689,7 @@ window.SSK_TOPICS = [
           "Priehľadnosť obrazu."
         ],
         "correct": 2,
-        "explanation": "Y nesie jasovú informáciu. Samotné zobrazenie Y ako sivej škály ukáže svetlé a tmavé detaily scény.",
+        "explanation": "V digitálnom YCbCr ide presnejšie o luma zložku Y′, teda kódovanú jasovú informáciu, nie o priamo meranú fyzikálnu luminanciu. Zobrazenie samotnej Y′ ako sivej škály ukáže svetlé a tmavé detaily.",
         "source": "Prezentácia, sn. 10–12; zošit, s. 1; kvíz, otázky 2 a 4."
       },
       {
@@ -2619,10 +2711,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Prečo sa pri videu často znižuje rozlíšenie farebných zložiek, ale jasová zložka sa ponecháva v plnom priestorovom rozlíšení?",
         "answers": [
-          "Ľudské oko je spravidla citlivejšie na jemné zmeny jasu než na jemné farebné detaily.",
-          "Ľudské oko je vždy citlivejšie na farbu než na jas.",
-          "Jasová zložka vôbec neovplyvňuje to, čo vidíme.",
-          "Farebné zložky obsahujú presne tie isté údaje ako jas."
+          "Zrak spravidla rozlišuje jemné zmeny jasu lepšie než jemné farebné detaily.",
+          "Zrak spravidla rozlišuje jemné farebné detaily lepšie než jemné zmeny jasu.",
+          "Pri podvzorkovaní stačí vzorkovať jas a farby možno jednoznačne obnoviť z neho.",
+          "Farebné vzorky vždy zaberajú viac bitov na vzorku než jasové vzorky."
         ],
         "correct": 0,
         "explanation": "V mnohých scénach je časť farebných detailov možné zredukovať s menším viditeľným dopadom. Jasové detaily zostávajú v plnom priestorovom rozlíšení pri samotnom podvzorkovaní.",
@@ -2719,10 +2811,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Pri 4 : 2 : 0 má každá farebná zložka o 75 % menej vzoriek než pri 4 : 4 : 4. Čo presne tento údaj znamená?",
         "answers": [
-          "O 75 % sa vždy zmenší celý videosúbor.",
-          "Y stratí 75 % vzoriek a Cb aj Cr zostanú nezmenené.",
-          "Bitová hĺbka každého kanála sa zníži o 75 %.",
-          "Každá zložka Cb a Cr má štvrtinu pôvodného počtu vzoriek, Y ostáva v plnom rozlíšení."
+          "Celý komprimovaný videosúbor sa zmenší na štvrtinu pôvodnej veľkosti.",
+          "Len zložka Y má štvrtinu vzoriek, Cb a Cr sa nemenia.",
+          "Každá vzorka Cb a Cr má štvrtinu pôvodnej bitovej hĺbky.",
+          "Cb aj Cr majú štvrtinu vzoriek, Y sa nemení."
         ],
         "correct": 3,
         "explanation": "Zníži sa počet farebných vzoriek: polovica šírky krát polovica výšky = štvrtina. Nejde o stratu 75 % všetkých dát ani o merateľnú stratu 75 % vnímanej kvality.",
@@ -2762,10 +2854,10 @@ window.SSK_TOPICS = [
         "category": "practice",
         "question": "Pri kontrole videa má modré logo a červené pozadie v určitom mieste rovnakú hodnotu Y, ale odlišné Cb a Cr. Zobrazíš iba jasovú zložku Y ako sivú škálu. Ako budú tieto miesta vyzerať?",
         "answers": [
-          "Modré miesto bude vždy tmavšie.",
-          "Červené miesto bude vždy svetlejšie.",
-          "Budú mať rovnaký odtieň sivej, hoci v plnofarebnom obraze sa líšia.",
-          "V sivej škále zostane zachovaná modrá aj červená farba."
+          "Modré miesto bude mať tmavší odtieň sivej.",
+          "Červené miesto bude mať tmavší odtieň sivej.",
+          "Obe miesta budú mať rovnaký odtieň sivej.",
+          "Obe miesta si ponechajú pôvodný farebný odtieň."
         ],
         "correct": 2,
         "explanation": "Pri zobrazení iba Y sa farebné rozdiely Cb a Cr nepoužijú. Miesta s rovnakou hodnotou Y preto v takejto sivej škále vyzerajú rovnako svetlé.",
@@ -2885,7 +2977,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-06-C02",
         "category": "master",
-        "question": "Dve kamery majú rovnaké rozlíšenie a fps. A sníma v 8-bitovom 4 : 2 : 2, B v 10-bitovom 4 : 2 : 0. Ktoré tvrdenie správne porovnáva priestorové farebné vzorky, počet možných hodnôt jednej vzorky a priemerné bity na pixel bez ďalšej kompresie alebo dopĺňania bitov?",
+        "question": "Dve kamery majú rovnaké rozlíšenie a fps. A sníma v 8-bitovom 4 : 2 : 2, B v 10-bitovom 4 : 2 : 0. Ktoré tvrdenie správne porovnáva priestorové farebné vzorky, počet možných kódových hodnôt jednej vzorky pri plnom rozsahu a priemerné bity na pixel bez ďalšej kompresie alebo dopĺňania bitov?",
         "answers": [
           "A má menej farebných vzoriek (16 bitov/pixel); B má viac úrovní na vzorku (15 bitov/pixel).",
           "A má viac farebných vzoriek (16 bitov/pixel); B má viac úrovní na vzorku (15 bitov/pixel).",
@@ -2955,7 +3047,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-06-C04",
         "category": "master",
-        "question": "Na testovacom obraze sa striedajú dva riadky odlišnej farby A a B, ale jas Y je všade rovnaký. Každý riadok má rovnakú farbu po celej šírke. V zjednodušenom modeli podvzorkovania spriemeruješ farebné vzorky v každej skupine. Ktoré vzorkovanie lepšie zachová rozdiel medzi riadkami a ako sa porovná počet farebných vzoriek?",
+        "question": "Na testovacom obraze sa striedajú riadky farby A a B podľa tabuľky, ale jas Y je všade rovnaký. Každý riadok má rovnakú farbu po celej šírke. V zjednodušenom modeli podvzorkovania spriemeruješ farebné vzorky v každej skupine. Ktoré vzorkovanie lepšie zachová rozdiel medzi riadkami a ako sa porovná počet farebných vzoriek?",
         "answers": [
           "4 : 2 : 0 lepšie zachová rozdiel medzi riadkami; obe vzorkovania majú rovnaký počet farebných vzoriek.",
           "4 : 1 : 1 lepšie zachová rozdiel medzi riadkami; má dvojnásobok farebných vzoriek.",
@@ -3047,7 +3139,7 @@ window.SSK_TOPICS = [
     "id": "07",
     "title": "SDR a HDR video",
     "description": "Dynamický rozsah, farebné priestory, LOG, LUT a kontrola obrazu pomocou scopes.",
-    "version": "2.0-pilot.1",
+    "version": "2.1.0",
     "questions": [
       {
         "id": "v2-07-A01",
@@ -3096,10 +3188,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Aký je rozdiel medzi bežnou technikou HDR fotografie a HDR videom?",
         "answers": [
-          "Obe techniky sú založené výhradne na zvýšení rozlíšenia.",
-          "HDR fotografia pracuje s vyšším fps; HDR video spája statické obrázky.",
-          "HDR video musí vzniknúť vždy spojením troch fotografií.",
-          "HDR fotografia často spája rôzne expozície; HDR video je pripravené na záznam a zobrazenie vyššieho jasového rozsahu."
+          "HDR fotografia aj video vznikajú výlučne zväčšením rozlíšenia obrazu.",
+          "HDR fotografia vyžaduje vysoké fps; HDR video vzniká z jednotlivých statických fotografií.",
+          "HDR fotografia aj video musia vždy vzniknúť spojením troch rôznych expozícií.",
+          "HDR fotografia často spája expozície; HDR video pracuje s vyšším jasovým rozsahom."
         ],
         "correct": 3,
         "explanation": "Pri fotografii sa často kombinujú rôzne expozície do jedného obrázka. HDR video pracuje s vyšším jasovým rozsahom počas pohyblivého záznamu; nemusí sa skladať z viacerých expozícií.",
@@ -3110,10 +3202,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Čo vyjadruje gamut (farebný rozsah) videosystému?",
         "answers": [
-          "Rozsah farieb, ktoré dokáže farebný priestor reprezentovať.",
-          "Počet bitov použitých na zápis jednej farebnej hodnoty.",
-          "Rozsah jasu medzi čiernou a bielou.",
-          "Počet snímok za sekundu."
+          "Rozsah farieb reprezentovateľných vo farebnom priestore.",
+          "Počet kódových úrovní na jednu farebnú zložku.",
+          "Rozsah reprodukovateľných detailov od čiernej po bielu.",
+          "Rozsah podporovaných snímkových frekvencií videa."
         ],
         "correct": 0,
         "explanation": "Gamut predstavuje rozsah dostupných farieb, teda veľkosť farebnej palety. Bitová hĺbka určuje jemnosť jej kódovania, dynamický rozsah súvisí s jasom.",
@@ -3166,10 +3258,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Záznam A má 8 bitov na kanál, záznam B má 10 bitov na kanál. Ostatné podmienky sú rovnaké. Aká je výhoda záznamu B oproti A?",
         "answers": [
-          "Má jemnejšie úrovne hodnôt na kanál a menšie riziko bandingu.",
-          "Má automaticky väčšie rozlíšenie.",
-          "Má vždy širší dynamický rozsah bez ohľadu na spôsob záznamu.",
-          "Má automaticky menší videosúbor."
+          "Jemnejšie kódové úrovne a menšie riziko bandingu.",
+          "Širší gamut aj bez zmeny farebného priestoru.",
+          "Väčší dynamický rozsah aj bez zmeny profilu.",
+          "Vyššie priestorové rozlíšenie aj bez zmeny rastra."
         ],
         "correct": 0,
         "explanation": "Pri využití všetkých kódov ponúka 8 bitov 256 a 10 bitov 1024 úrovní na kanál. Jemnejšie kroky znižujú riziko viditeľných schodov v prechodoch, samy však nezaručujú HDR.",
@@ -3180,10 +3272,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Na čo slúži tone mapping pri prevode HDR videa do SDR?",
         "answers": [
-          "Na zvýšenie snímkovej frekvencie.",
-          "Na prispôsobenie HDR jasových hodnôt rozsahu SDR s čo najlepším zachovaním detailov.",
-          "Na zmenu zvukového kodeku.",
-          "Na orezanie videa na pomer strán 16 : 9."
+          "Na prenos farieb do iného kontajnera bez prekódovania.",
+          "Na prispôsobenie jasových hodnôt cieľovému rozsahu SDR.",
+          "Na zvýšenie zdrojového dynamického rozsahu bez dostupných dát.",
+          "Na zmenu bitovej hĺbky bez úpravy mapovania jasu."
         ],
         "correct": 1,
         "explanation": "Tone mapping prispôsobuje široký rozsah jasov cieľu SDR. Pomáha vyhnúť sa nežiaducim prepalom a zachovať prirodzený vzhľad v rámci možností SDR zobrazenia.",
@@ -3194,13 +3286,13 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Prečo nespracovaný LOG záznam zvyčajne pôsobí plocho, má nízky kontrast a nevýrazné farby?",
         "answers": [
-          "Pretože kamera vždy zaznamenala obraz chybne.",
-          "Pretože pri LOG sa obraz ukladá iba čiernobielo.",
-          "Pretože je určený na následnú normalizáciu a korekciu farieb.",
-          "Pretože LOG vždy znižuje rozlíšenie na SD."
+          "Pretože kamera pri LOG vždy nesprávne nastavila expozíciu.",
+          "Pretože LOG ukladá iba jas a vôbec neukladá farebné zložky.",
+          "Pretože LOG krivka kóduje jas inak než bežný obraz pripravený na zobrazenie.",
+          "Pretože LOG vždy mení obraz na nižšie rozlíšenie."
         ],
         "correct": 2,
-        "explanation": "LOG kóduje jasové hodnoty tak, aby bol záznam vhodný na postprodukciu a zachoval dostupné detaily. Jeho plochý vzhľad pred správnou transformáciou je očakávaný.",
+        "explanation": "LOG krivka prerozdeľuje kódové hodnoty tak, aby bolo možné zachovať dostupný rozsah jasov pre postprodukciu. Pri zobrazení bez vhodnej transformácie je typický nízky kontrast a nevýrazný vzhľad; nejde o automatickú chybu expozície.",
         "source": "Prezentácia, sn. 20–24; Poznámky VII, časť 3. Zošit, SDR_HDR_Video-05.jpg."
       },
       {
@@ -3234,7 +3326,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-07-A14",
         "category": "quiz",
-        "question": "Ktoré priradenie troch typov LUT k ich úlohám je správne?",
+        "question": "Ktoré priradenie troch typov LUT podľa školského rozdelenia k ich úlohám je správne?",
         "answers": [
           "Normalizačná = filmový charakter; filmová = prevod LOG; kreatívna = meranie jasu.",
           "Normalizačná = technický prevod; filmová = napodobnenie filmového charakteru; kreatívna = zvolený štýl.",
@@ -3242,7 +3334,7 @@ window.SSK_TOPICS = [
           "Normalizačná = farebný nádych; filmová = technická expozícia; kreatívna = oprava každého zlého záznamu."
         ],
         "correct": 1,
-        "explanation": "Normalizačná LUT vykonáva technickú transformáciu, filmová napodobňuje charakter filmového materiálu a kreatívna vytvára konkrétny vzhľad. Filmový či kreatívny look sa používa až na technicky pripravený obraz.",
+        "explanation": "Podľa školského rozdelenia slúži normalizačná LUT na technický prevod, filmová napodobňuje charakter filmového materiálu a kreatívna tvorí zvolený vzhľad. Tieto skupiny sa v praxi môžu prekrývať; treba dodržať vstupný a výstupný profil konkrétnej LUT.",
         "source": "Prezentácia, sn. 29; Poznámky VII, časť 5. Zošit, SDR_HDR_Video-06.jpg."
       },
       {
@@ -3307,13 +3399,13 @@ window.SSK_TOPICS = [
         "category": "practice",
         "question": "Kamera nahrala LOG záznam. Cieľom je prirodzené SDR video Rec.709 bez výrazného kreatívneho štýlu. Čo urobíš?",
         "answers": [
-          "Plochý obraz upravím iba zvýšením saturácie, bez prevodu.",
-          "Na LOG klip priamo použijem kreatívnu LUT určenú pre hotové Rec.709 video.",
-          "Použijem transformáciu zodpovedajúcu LOG profilu do Rec.709 a potom vykonám technickú korekciu.",
-          "Najprv prevediem LOG do HDR, hoci cieľom je SDR."
+          "Upravím iba saturáciu LOG záznamu bez technickej transformácie.",
+          "Použijem kreatívnu Rec.709 LUT na nezmenený LOG záznam.",
+          "Použijem vhodnú transformáciu LOG → Rec.709 a technicky doladím obraz.",
+          "Použijem transformáciu do HDR, výstup označím ako Rec.709."
         ],
         "correct": 2,
-        "explanation": "LOG nie je hotový vzhľad. Vhodná normalizácia pripraví obraz na technickú korekciu expozície, vyváženia bielej a farieb. Kreatívny look tu nie je potrebný.",
+        "explanation": "Technická transformácia musí zodpovedať konkrétnemu LOG profilu a cieľovému Rec.709. Expozíciu a vyváženie bielej podľa pracovného postupu upravujeme pred transformáciou, v jej rámci alebo po nej, pokiaľ sa nestratia dostupné detaily. Kreatívny look nie je potrebný.",
         "source": "Prezentácia, sn. 20–29; Poznámky VII, časť 3 a 5.",
         "title": "Plochý obraz z kamery"
       },
@@ -3365,27 +3457,27 @@ window.SSK_TOPICS = [
       {
         "id": "v2-07-B06",
         "category": "practice",
-        "question": "Nakrúcaš záber s plynulým prechodom na oblohe, ktorý budeš výraznejšie farebne upravovať. Kamera ponúka rovnaký profil, rozlíšenie, fps a porovnateľnú kompresiu pri 8 alebo 10 bitoch na kanál. Ktorá voľba lepšie obmedzí riziko bandingu?",
+        "question": "Dostal si HDR PQ (Rec.2100) záznam, no vysielateľ vyžaduje Rec.2100 HLG. Ktorý postup skutočne pripraví video do požadovaného formátu?",
         "answers": [
-          "8 bitov na kanál, lebo majú viac kódových úrovní.",
-          "Obe voľby majú rovnaký počet kódových úrovní.",
-          "10 bitov na kanál, lebo má viac kódových úrovní.",
-          "Rozhoduje iba snímková frekvencia, bitová hĺbka nemá vplyv."
+          "Ponechám PQ a zmením označenie prenosovej charakteristiky na HLG.",
+          "Prevediem video na SDR Rec.709 a označím ho ako Rec.2100 HLG.",
+          "Vykonám vhodný prevod PQ → HLG, skontrolujem obraz a exportujem Rec.2100 HLG.",
+          "Ponechám PQ a zvýšim dátový tok, aby video zodpovedalo HLG."
         ],
         "correct": 2,
-        "explanation": "Pri 10 bitoch je dostupných viac úrovní než pri 8. Plynulé prechody sa dajú reprezentovať jemnejšie, čo dáva väčšiu rezervu pri korekciách.",
-        "source": "Prezentácia, sn. 16–18; Poznámky VII, časť 2. Zošit, SDR_HDR_Video-04.jpg.",
-        "title": "Úprava oblohy"
+        "explanation": "PQ a HLG sú rozdielne HDR prenosové charakteristiky v Rec.2100. Treba vykonať správny prevod a skontrolovať jas, farby aj vzhľad obrazu. Zmena metadát, bitrate ani prevod do SDR samy osebe nevytvoria správne kódovaný HLG výstup.",
+        "source": "Prezentácia, sn. 19; Poznámky VII, časti 1–2; odvodená úloha; ITU-R BT.2100.",
+        "title": "HDR výstup pre vysielanie"
       },
       {
         "id": "v2-07-B07",
         "category": "practice",
         "question": "SDR video je po technickej korekcii v strižni správne, ale na inom prehrávači vyzerá odlišne. Ako zistíš príčinu bez zbytočnej zmeny upraveného obrazu?",
         "answers": [
-          "Prispôsobím expozíciu a farby jedinému prehrávaču bez ďalšej kontroly.",
-          "Vynútim HDR export, aj keď je cieľ určený pre SDR.",
-          "Zmením iba kodek a predpokladám, že rozdiel v jase zmizne.",
-          "Skontrolujem nastavenia cieľového SDR exportu, scopes a krátky test exportu v rôznych prehrávačoch."
+          "Dorovnám farby podľa jediného prehrávača bez kontroly výstupu.",
+          "Zvolím HDR export bez ohľadu na požadovaný SDR cieľ.",
+          "Prekódujem obraz bez kontroly jeho farebnej interpretácie.",
+          "Overím SDR export, merania a krátky test vo viacerých prehrávačoch."
         ],
         "correct": 3,
         "explanation": "Odlišný monitor, prehrávač, interpretácia farebného priestoru alebo nastavenia exportu môžu zmeniť zobrazenie. Najprv preto over výstup a nie automaticky koriguj obraz podľa jediného prehrávača.",
@@ -3432,13 +3524,13 @@ window.SSK_TOPICS = [
         "category": "master",
         "question": "Po správnej transformácii LOG klipu do Rec.709 nameriaš stav uvedený v tabuľke. Zdroj ešte obsahuje detaily v svetlách. Klient chce prirodzený obraz bez kreatívneho looku. Ktorý postup rieši všetky zistené problémy?",
         "answers": [
-          "Upravím svetlá podľa Waveformu a vyváženie bielej podľa RGB Parade; saturáciu už nemusím kontrolovať.",
-          "Upravím svetlá podľa Waveformu, vyváženie bielej podľa RGB Parade a saturáciu podľa Vectorscopu; potom všetky merania znovu skontrolujem.",
-          "Upravím svetlá podľa Waveformu a znížim saturáciu podľa Vectorscopu; modrý nádych nezávisle neriešim.",
-          "Aplikujem ešte jednu normalizačnú LUT, potom upravím iba saturáciu podľa Vectorscopu."
+          "Podľa Waveformu upravím svetlá, podľa RGB Parade neutralitu; saturáciu ponechám aj napriek meraniu.",
+          "Podľa Waveformu upravím svetlá v zdroji, podľa RGB Parade neutralitu a podľa Vectorscopu saturáciu; výstup premeriam.",
+          "Podľa Waveformu upravím svetlá a podľa Vectorscopu saturáciu; modrý nádych karty ponechám.",
+          "Pridám druhú normalizačnú LUT, potom podľa Vectorscopu upravím saturáciu; ostatné merania nebudem riešiť."
         ],
         "correct": 1,
-        "explanation": "Každý scope odhaľuje iný druh problému. Waveform pomôže s rozložením jasu, RGB Parade s farebným nádychom neutrálnej plochy a Vectorscope s nadmernou saturáciou. Po úpravách treba výsledok znova skontrolovať, pretože zásahy sa môžu navzájom ovplyvňovať.",
+        "explanation": "Waveform pomôže so svetlami: ak transformácia orezáva detaily, treba pracovať s pôvodným zdrojom pred ňou alebo zmeniť jej mapovanie. RGB Parade pomôže napraviť modrý nádych neutrálnej plochy, Vectorscope nadmernú saturáciu. Všetky merania prekontroluj po úprave.",
         "source": "Prezentácia, sn. 31–40; Poznámky VII, časti 4 a 5; odvodená úloha.",
         "title": "Diagnostika troch meraní",
         "support": {
@@ -3469,11 +3561,11 @@ window.SSK_TOPICS = [
         "answers": [
           "Oba zdroje normalizujem LUT pre S-Log3, odlišnosti dorovnám úpravou expozície a saturácie.",
           "Na oba zdroje použijem najprv kreatívnu LUT pre Rec.709 a až potom ich príslušné technické LUT.",
-          "Každý zdroj normalizujem jeho technickou LUT, samostatne ho technicky skorigujem a až potom na oba použijem kreatívnu LUT s prípadným doladením.",
-          "Každý zdroj normalizujem správnou technickou LUT a ihneď aplikujem kreatívnu LUT; samostatnú korekciu vynechám, lebo rovnaká kreatívna LUT zjednotí aj expozíciu a vyváženie bielej."
+          "Každý zdroj technicky pripravím vhodnou transformáciou a korekciou do Rec.709; až na pripravené obrazy použijem spoločnú kreatívnu LUT.",
+          "Každý zdroj normalizujem jeho technickou LUT, ale samostatné ladenie vynechám, lebo rovnaká kreatívna LUT automaticky zjednotí expozíciu aj vyváženie bielej."
         ],
         "correct": 2,
-        "explanation": "LOG profily jednotlivých výrobcov používajú odlišné transformácie. Technická LUT musí zodpovedať vstupnému profilu. Po normalizácii a korekcii oboch záberov do spoločného cieľa je vhodné aplikovať kreatívny vzhľad navrhnutý pre tento cieľ.",
+        "explanation": "S-Log3 a V-Log vyžadujú príslušné technické transformácie. Korekcie možno vykonať aj pred technickou LUT, aby sa zachovali detaily. Oba obrazy treba pripraviť do spoločného cieľového priestoru a vzhľadu pred použitím kreatívnej LUT navrhnutej pre Rec.709.",
         "source": "Poznámky VII, časť 3 (príklady LOG profilov) a 5 (typy LUT, workflow); odvodená úloha.",
         "title": "Dve kamery a spoločný look"
       },
@@ -3537,7 +3629,7 @@ window.SSK_TOPICS = [
     "id": "08",
     "title": "Scenár",
     "description": "Literárny a technický scenár, formátovanie, prechody, storyboard a natáčací plán.",
-    "version": "2.0-pilot.1",
+    "version": "2.1.0",
     "questions": [
       {
         "id": "v2-08-A01",
@@ -3656,10 +3748,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Ktoré údaje obsahuje nadpis scény (Scene Heading) podľa školského formátu?",
         "answers": [
-          "Označenie interiéru alebo exteriéru, miesto a čas; počasie je nepovinné.",
-          "Meno hovoriacej postavy, smer kamery a čas; miesto je nepovinné.",
-          "Iba názov miesta a meno hlavnej postavy.",
-          "Číslo záberu, typ záberu a pohyb kamery."
+          "Označenie interiéru/exteriéru, miesto a čas; počasie je nepovinné.",
+          "Meno hovoriaceho, smer kamery a čas; miesto je nepovinné.",
+          "Miesto, hlavná postava a dialóg; čas deja je nepovinný.",
+          "Číslo a veľkosť záberu, pohyb kamery a miesto; čas je nepovinný."
         ],
         "correct": 0,
         "explanation": "Nadpis scény sa píše veľkými písmenami. INT. označuje interiér a EXT. exteriér; nasleduje miesto a čas deja. V podkladoch môže byť doplnené aj počasie.",
@@ -3726,10 +3818,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Na čo slúži označenie POKR. za menom postavy v školskom formáte scenára?",
         "answers": [
-          "Oznamuje, že ide o prvý výskyt novej postavy.",
-          "Označuje pokračovanie repliky postavy po prerušení akciou alebo novou stranou.",
-          "Označuje, že postava hovorí mimo obrazu.",
-          "Označuje nový typ prechodu medzi scénami."
+          "Označuje prvý výskyt novej postavy v texte akcie.",
+          "Označuje pokračovanie repliky po akcii alebo zalomení stránky.",
+          "Označuje repliku postavy, ktorá sa nachádza mimo obrazu.",
+          "Označuje pokračovanie akcie v novej scéne na inom mieste."
         ],
         "correct": 1,
         "explanation": "POKR. znamená pokračovanie. Používa sa pri nadviazaní na rozdelený dialóg tej istej postavy, napríklad po vloženej akcii alebo po zalomení stránky.",
@@ -3754,10 +3846,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Akú úlohu má vsuvka (Parenthetical) pri dialógu?",
         "answers": [
-          "Určuje čas a miesto celej scény.",
-          "Rozpisuje všetky pohyby kamery počas repliky.",
-          "Označuje zmenu scény a nový záber.",
-          "Stručne spresňuje spôsob reči, adresáta alebo činnosť postavy pri hovorení."
+          "Spresňuje miesto, čas a typ priestoru celej scény.",
+          "Spresňuje technické nastavenie kamery počas repliky.",
+          "Spresňuje spôsob obrazového prechodu do ďalšej scény.",
+          "Spresňuje spôsob reči, adresáta alebo krátku činnosť pri reči."
         ],
         "correct": 3,
         "explanation": "Vsuvka býva v zátvorke v rámci dialógového bloku, napríklad (šeptom) alebo (k Eve). Slúži ako krátky pokyn pre herca; samostatný rozsiahlejší opis deja patrí do akcie.",
@@ -4061,7 +4153,7 @@ window.SSK_TOPICS = [
     "id": "09",
     "title": "Filmové zábery",
     "description": "Veľkosti a funkcie záberov, kamerové uhly, pohyb kamery, kompozícia a pravidlo 180°.",
-    "version": "2.0-pilot.1",
+    "version": "2.1.0",
     "questions": [
       {
         "id": "v2-09-A01",
@@ -4096,10 +4188,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Ktoré tvrdenie správne porovnáva detail (CU) a polodetail (MCU) pri zobrazení postavy?",
         "answers": [
-          "CU zobrazuje celú postavu; MCU predovšetkým krajinu.",
-          "CU musí byť nakrútený z podhľadu; MCU z nadhľadu.",
-          "CU sústreďuje pozornosť na tvár a reakciu; MCU ukazuje aj väčšiu časť hornej časti tela a okolia.",
-          "CU a MCU sa líšia výlučne počtom postáv v zábere."
+          "CU ukazuje postavu od pása vyššie; MCU vypĺňa rám najmä očami.",
+          "CU ukazuje postavu po kolená; MCU ukazuje celú postavu.",
+          "CU zvýrazní tvár; MCU zachytí väčšiu časť hornej polovice tela.",
+          "CU zachytáva širšie okolie postavy než MCU."
         ],
         "correct": 2,
         "explanation": "Detail (Close-Up) sústreďuje pozornosť najmä na tvár alebo dôležitý detail. Polodetail (Medium Close-Up) zvyčajne ukazuje tvár a väčšiu časť hornej časti tela, čo dáva viac kontextu. Oba sa používajú aj pri dialógu.",
@@ -4124,10 +4216,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Čo odlišuje extrémny celok (ELS/EWS) od celku (LS) pri zobrazení tej istej postavy?",
         "answers": [
-          "V extrémnom celku dominuje rozsiahle prostredie a postava môže byť veľmi malá; v celku je celá postava výraznejšia.",
-          "V extrémnom celku je viditeľná iba tvár; v celku sú viditeľné iba oči.",
-          "V extrémnom celku je vždy jedna postava; celok musí obsahovať tri.",
-          "Rozdiel medzi nimi určuje výlučne to, či sa kamera pohybuje."
+          "ELS zdôrazňuje rozsiahle prostredie; v LS je celá postava výraznejšia.",
+          "ELS zobrazuje celú postavu výraznejšie než LS; v LS dominuje krajina.",
+          "ELS zobrazuje postavu približne po pás; LS iba jej tvár.",
+          "ELS aj LS majú rovnaké rámovanie, rozdiel je v pohybe kamery."
         ],
         "correct": 0,
         "explanation": "Extrémny celok (Extreme Long/Wide Shot) kladie dôraz na priestor a rozsah prostredia. Celok ukazuje celú postavu a jej konanie v prostredí; úlohu tu hrá aj mizanscéna, čiže usporiadanie prvkov scény.",
@@ -4152,10 +4244,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Ktoré tvrdenie správne rozlišuje funkciu úvodného záberu (Establishing Shot) a hlavného záberu (Master Shot)?",
         "answers": [
-          "Úvodný záber je vždy detail; hlavný záber musí byť letecký.",
-          "Úvodný záber zachytáva celú hlavnú akciu; hlavný záber iba predstavuje miesto.",
-          "Úvodný záber predstavuje miesto novej scény; hlavný záber zachytáva hlavnú akciu a slúži ako základ pre striedanie s ďalšími zábermi.",
-          "Úvodný aj hlavný záber sa určujú výlučne podľa počtu postáv."
+          "Establishing určuje počet postáv; Master určuje smer ich pohľadu pri dialógu.",
+          "Establishing pokrýva celú akciu; Master iba predstavuje miesto.",
+          "Establishing predstavuje miesto; Master pokrýva hlavnú akciu pre ďalší strih.",
+          "Establishing určuje čas scény; Master označuje výhradne veľký detail."
         ],
         "correct": 2,
         "explanation": "Establishing Shot pomáha divákovi zorientovať sa v priestore; často je to celok, extrémny celok alebo letecký záber. Master Shot zachytáva hlavnú akciu a možno ho pri strihu kombinovať s doplnkovými zábermi. Jeden záber môže plniť obe funkcie.",
@@ -4194,10 +4286,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Ako sa líši žabia a vtáčia perspektíva pri zobrazení stojacej postavy?",
         "answers": [
-          "Žabia perspektíva je pohľad zhora; vtáčia perspektíva je pohľad veľmi nízko od zeme.",
-          "Žabia perspektíva je pohľad z veľmi nízkej polohy smerom nahor; vtáčia perspektíva je pohľad z výrazne vyššej polohy smerom nadol.",
-          "Obe perspektívy vyžadujú horizont vo výške očí človeka.",
-          "Žabia perspektíva je vždy záber z prvej osoby; vtáčia je vždy naklonený záber."
+          "Žabia: vysoko zhora; vtáčia: nízko od zeme.",
+          "Žabia: veľmi nízko nahor; vtáčia: vysoko nadol.",
+          "Žabia: v úrovni očí; vtáčia: rovnaká úroveň s nakloneným horizontom.",
+          "Žabia: naklonený horizont; vtáčia: pohľad z očí človeka."
         ],
         "correct": 1,
         "explanation": "Worm’s-Eye View zdôrazňuje pohľad od zeme nahor. Bird’s-Eye View poskytuje pohľad z výšky nad situáciou. Špecifický záber kolmo zhora sa v zošite označuje Overhead. Letecký záber môže využívať vtáčiu perspektívu.",
@@ -4222,10 +4314,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Aký je rozdiel medzi statickým záberom a optickým zoomom pri kamere na pevnom statíve?",
         "answers": [
-          "Statický záber posúva kameru dopredu; zoom otočí kameru do strany.",
-          "Statický záber mení ohniskovú vzdialenosť; zoom ju ponechá rovnakú.",
-          "Pri oboch sa musí kamera fyzicky priblížiť k objektu.",
-          "Pri statickom zábere zostáva nastavenie polohy, smeru a ohniskovej vzdialenosti rovnaké; pri optickom zoome sa mení ohnisková vzdialenosť bez presunu kamery."
+          "Statický: otáča sa smer; zoom: mení sa poloha kamery.",
+          "Statický: mení sa ohnisko; zoom: ohnisko zostáva rovnaké.",
+          "Statický aj zoom: kamera sa fyzicky priblíži k objektu.",
+          "Statický: poloha, smer a ohnisko sú pevné; zoom: mení sa iba ohnisko."
         ],
         "correct": 3,
         "explanation": "Statický záber má pevnú polohu, smer a nastavenie rámovania; postavy sa v ňom môžu pohybovať. Optický zoom mení ohniskovú vzdialenosť objektívu a zorný uhol bez premiestnenia kamery. Digitálny zoom je výrez a zväčšenie obrazu a môže znížiť kvalitu.",
@@ -4292,10 +4384,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Čo je hlavným cieľom filmovej kompozície?",
         "answers": [
-          "Usporiadať vizuálne prvky v obraze tak, aby usmerňovali pozornosť diváka, vytvárali atmosféru a podporovali príbeh.",
-          "Vždy umiestniť všetky postavy do geometrického stredu obrazu.",
-          "Určiť výlučne veľkosť záberu a počet postáv bez ohľadu na ich usporiadanie.",
-          "Zabezpečiť, aby bolo celé pozadie na každom zábere rovnako ostré."
+          "Usporiadať vizuálne prvky tak, aby viedli pozornosť a podporili atmosféru a príbeh.",
+          "Umiestniť všetky postavy do stredu, aby každý obraz používal symetriu.",
+          "Určiť iba veľkosť záberu bez ohľadu na rozloženie prvkov v obraze.",
+          "Zachovať rovnakú ostrosť všetkých častí obrazu bez ohľadu na zámer."
         ],
         "correct": 0,
         "explanation": "Filmová kompozícia je usporiadanie prvkov obrazu. Pravidlo tretín, symetria, kontrast, vodiace čiary, negatívny priestor a ďalšie techniky môžu zlepšiť čitateľnosť a podporiť zamýšľaný účinok.",
@@ -4369,7 +4461,7 @@ window.SSK_TOPICS = [
         "question": "V zábere je pero v popredí ostré a postava za ním rozmazaná. Počas toho istého záberu má byť pero rozmazané a postava ostrá. Kamera zostane na mieste a nemení rámovanie. Ktorý postup zvolíš?",
         "answers": [
           "Optický zoom.",
-          "Rack Focus – preostrenie.",
+          "Rack Focus.",
           "Dolly Push In.",
           "Roll."
         ],
@@ -4530,7 +4622,7 @@ window.SSK_TOPICS = [
           "Pravidlo tretín → hĺbka ostrosti → symetria → kontrast."
         ],
         "correct": 0,
-        "explanation": "Priesečník mriežky tretín zodpovedá pravidlu tretín. Dvere vytvoria prirodzený rám okolo objektu. Zrkadlové rozloženie je symetria, kým konštrukcia založená na hlavnej uhlopriečke a odvodených trojuholníkoch je zlatý trojuholník. Asymetria môže tiež vytvárať rovnováhu bez zrkadlenia a kontrast oddeľuje výrazné prvky od okolia, ale nie sú to zadané techniky.",
+        "explanation": "Vnútorný priesečník mriežky tretín zodpovedá pravidlu tretín. Dvere vytvoria prirodzený rám. Zrkadlové rozloženie je symetria. Zlatý trojuholník využíva hlavnú uhlopriečku a na ňu kolmé línie z ďalších rohov obrazu.",
         "source": "Zošit, FilmShots-06.jpg až -07.jpg – Kompozícia vo filme; odvodená úloha.",
         "title": "Kompozícia podľa zámeru",
         "support": {
@@ -4541,7 +4633,7 @@ window.SSK_TOPICS = [
           "rows": [
             [
               "1",
-              "Postava na priesečníku mriežky 3 × 3."
+              "Postava na vnútornom priesečníku deliacich čiar mriežky tretín."
             ],
             [
               "2",
@@ -4553,7 +4645,7 @@ window.SSK_TOPICS = [
             ],
             [
               "4",
-              "Kompozícia založená na hlavnej diagonále a trojuholníkovom usporiadaní."
+              "Hlavná uhlopriečka rámu a línie vedené kolmo na ňu z ďalších rohov vytvárajú trojuholníky."
             ]
           ]
         }
@@ -4564,7 +4656,7 @@ window.SSK_TOPICS = [
     "id": "10",
     "title": "Techniky strihu",
     "description": "Princípy strihu, strihová skladba, strih o podobnosti, odbočenia, krížový a paralelný strih, Jump Cut, Smash Cut, Invisible Cut, J-Cut a L-Cut.",
-    "version": "2.0-pilot.1",
+    "version": "2.1.0",
     "questions": [
       {
         "id": "v2-10-A01",
@@ -4613,10 +4705,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Ktorá otázka najlepšie vystihuje princíp ohniska záujmu (Eye Trace)?",
         "answers": [
-          "Sedia postavy na rovnakom mieste v miestnosti?",
-          "Posúva táto scéna príbeh ďalej?",
-          "Zodpovedá tempo strihov tempu scény?",
-          "Kam sa divák pozerá tesne pred strihom a kam ho vedie nasledujúci záber?"
+          "Kde sa vo fyzickom priestore scény nachádzajú postavy a predmety?",
+          "Čo nový záber pridáva k pochopeniu a posunu filmového príbehu?",
+          "Zodpovedá dĺžka záberov a frekvencia strihov tempu scény?",
+          "Kde na obraze je pohľad diváka pred strihom a kam prejde po ňom?"
         ],
         "correct": 3,
         "explanation": "Eye Trace zohľadňuje miesto na obrazovke, na ktoré sa sústreďuje pozornosť diváka, a jej prechod po strihu. Nejde priamo o fyzické rozmiestnenie postáv.",
@@ -4683,13 +4775,13 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Čím je typický odbočujúci záber (Cut Away) z hľadiska strihovej skladby?",
         "answers": [
-          "Hlavná akcia sa dočasne preruší doplnkovým záberom a potom sa k nej obraz vráti.",
+          "Obraz hlavnej akcie sa dočasne nahradí doplnkovým záberom a potom sa k nej vráti.",
           "Dva rôzne obrazy sa postupne prekrývajú.",
           "Medzi dvoma zábermi sa zachová podobný tvar objektu.",
           "Zvuk nasledujúceho záberu začne pred zmenou obrazu."
         ],
         "correct": 0,
-        "explanation": "Cut Away je odbočenie od hlavného záberu a návrat k nemu. Môže ukázať reakciu, súvisiaci detail, spomienku alebo doplniť informáciu.",
+        "explanation": "Cut Away je obrazové odbočenie od hlavnej situácie a návrat k nej, nie nutne k presne tomu istému záberu. Môže ukázať reakciu, súvisiaci detail, spomienku alebo doplniť informáciu, pričom hlavná akcia či zvuk môžu ďalej pokračovať.",
         "source": "Prezentácia, sn. 24–25; zošit, TypesOfEditing-01.jpg."
       },
       {
@@ -4711,10 +4803,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Podľa rozlíšenia v našom učive: aký je typický rozdiel medzi krížovým strihom (Cross Cut) a paralelným strihom (Parallel Editing)?",
         "answers": [
-          "Cross Cut spája iba zvuky; Parallel Editing iba obrazy.",
-          "Cross Cut sa používa pri jednej akcii; Parallel Editing vyžaduje rovnaký záber.",
-          "Cross Cut strieda súčasne prebiehajúce akcie na rôznych miestach; Parallel Editing môže spájať tematicky súvisiace akcie aj z odlišných časov.",
-          "Cross Cut vždy spomaľuje dej; Parallel Editing ho vždy zrýchľuje."
+          "Cross Cut spája tematické akcie z rôznych čias; Parallel Editing iba súčasné akcie.",
+          "Cross Cut prepája iba jednu akciu; Parallel Editing len postupné udalosti bez tematickej väzby.",
+          "Cross Cut strieda súčasné akcie na rôznych miestach; Parallel Editing môže spájať tematické akcie aj z rôznych časov.",
+          "Cross Cut prepája graficky podobné zábery; Parallel Editing vyžaduje rovnaký pohyb."
         ],
         "correct": 2,
         "explanation": "Podľa školského rozdelenia je pri Cross Cut dôležitá súčasnosť akcií na odlišných miestach. Parallel Editing môže vyjadrovať tematickú súvislosť aj bez súčasnosti. V praxi sa tieto názvy niekedy používajú aj širšie.",
@@ -4739,8 +4831,8 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Čím sa vyznačuje úderný strih (Smash Cut) z hľadiska zamýšľaného účinku?",
         "answers": [
-          "Prudkou zmenou obrazu alebo situácie, ktorá má diváka prekvapiť či vytvoriť výrazný kontrast.",
-          "Ukrytím spoja medzi dvoma zábermi tak, aby nebol viditeľný.",
+          "Prudkou zmenou situácie pre prekvapenie alebo kontrast.",
+          "Zakrytím spoja, aby zábery pôsobili ako jeden súvislý obraz.",
           "Nadviazaním rovnakého pohybu z ďalšieho uhla bez skoku.",
           "Predĺžením zvuku pôvodného záberu pod nový obraz."
         ],
@@ -4765,7 +4857,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-10-A15",
         "category": "quiz",
-        "question": "Ktorá situácia opisuje L-strih (L-Cut)?",
+        "question": "Pri prechode zo záberu A na záber B: ktorá situácia opisuje L-strih (L-Cut)?",
         "answers": [
           "Obraz aj zvuk sa zmenia v rovnakom okamihu.",
           "Zvuk záberu B už počujeme, ale ešte vidíme záber A.",
@@ -4779,7 +4871,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-10-A16",
         "category": "quiz",
-        "question": "Ktorá situácia opisuje J-strih (J-Cut)?",
+        "question": "Pri prechode zo záberu A na záber B: ktorá situácia opisuje J-strih (J-Cut)?",
         "answers": [
           "Zvuk záberu A pokračuje po zmene obrazu na záber B.",
           "Zvuk aj obraz záberu B sa začnú súčasne.",
@@ -4824,9 +4916,9 @@ window.SSK_TOPICS = [
         "question": "V dokumente sa z detailu okrúhleho ciferníka prejde priamym strihom na rovnako veľké kruhové okno. Oba kruhy sú na rovnakom mieste v obraze. Cieľom je využiť ich vizuálnu podobnosť. Ktorú techniku strihač používa?",
         "answers": [
           "Audio Match Cut.",
-          "Jump Cut.",
+          "Skokový strih (Jump Cut).",
           "Grafický Match Cut.",
-          "Cross Cut."
+          "Krížový strih (Cross Cut)."
         ],
         "correct": 2,
         "explanation": "Ciferník a okno spája podobný tvar aj jeho umiestnenie v obraze. Ide o grafickú podobnosť, nie o podobnosť zvuku, časový skok ani striedanie dvoch akcií.",
@@ -4837,10 +4929,10 @@ window.SSK_TOPICS = [
         "category": "practice",
         "question": "Postava začne otvárať dvere v celku. Strih je urobený uprostred toho istého pohybu a v detaile ruka plynulo dokončí otvorenie. Žiadna fáza pohybu sa nevynechá ani nezopakuje. Ktorá technika je tu použitá na nadviazanie pohybu?",
         "answers": [
-          "Jump Cut.",
-          "Smash Cut.",
-          "Audio Match Cut.",
-          "Cutting on Action."
+          "Skokový strih (Jump Cut).",
+          "Úderný strih (Smash Cut).",
+          "Zvukový Match Cut.",
+          "Strih na pohyb (Cutting on Action)."
         ],
         "correct": 3,
         "explanation": "Cutting on Action spája dva pohľady v priebehu toho istého pohybu. V zadaní nie je viditeľný časový skok, takže nejde o Jump Cut.",
@@ -4849,7 +4941,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-10-B04",
         "category": "practice",
-        "question": "Počas rozhovoru strihač na chvíľu ukáže reakciu poslucháča a potom sa vráti k hovoriacemu. Ako označíme túto postupnosť hlavný záber – odbočenie – návrat?",
+        "question": "Počas súvislej repliky hovoriaceho a v tej istej miestnosti strihač na chvíľu ukáže reakciu poslucháča a potom sa vráti k hovoriacemu. Ako označíme túto postupnosť hlavný záber – odbočenie – návrat?",
         "answers": [
           "Cut Away.",
           "Cross Cut.",
@@ -4907,7 +4999,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-10-C01",
         "category": "master",
-        "question": "Režisér chce, aby divák cítil ľútosť a správne pochopil rozhodnutie postavy. Strihač vyberá zo štyroch verzií. Ktorá najlepšie rešpektuje poradie Murchových princípov podľa zistení v tabuľke?",
+        "question": "Režisér chce, aby divák cítil ľútosť a správne pochopil rozhodnutie postavy. Strihač vyberá zo štyroch verzií; všetky rovnako zachovávajú 2D a 3D priestor. Ktorá najlepšie rešpektuje poradie Murchových princípov podľa zistení v tabuľke?",
         "answers": [
           "Verzia A.",
           "Verzia B.",
@@ -4974,7 +5066,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-10-C03",
         "category": "master",
-        "question": "Reklama má spojiť záber lopty so záberom rovnako umiestneného kruhového loga výlučne na základe grafickej podobnosti. Zároveň sa má zvukový motív reklamy ozvať o 0,7 s skôr, než sa logo objaví. Ktorá kombinácia splní obe požiadavky?",
+        "question": "Reklama má spojiť záber lopty so záberom rovnako umiestneného kruhového loga výlučne na základe grafickej podobnosti. Zároveň sa má zvuk patriaci k nasledujúcemu záberu loga ozvať o 0,7 s skôr, než sa logo objaví. Ktorá kombinácia splní obe požiadavky?",
         "answers": [
           "Cutting on Action + L-Cut.",
           "Grafický Match Cut + L-Cut.",
@@ -5019,7 +5111,7 @@ window.SSK_TOPICS = [
     "id": "11",
     "title": "Filmová montáž",
     "description": "Vznik sovietskej filmovej montáže, Kulešovov efekt, kreatívna geografia a päť typov montáže podľa Ejzenštejna.",
-    "version": "2.0-pilot.1",
+    "version": "2.1.0",
     "questions": [
       {
         "id": "v2-11-A01",
@@ -5096,10 +5188,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Čo znamená kreatívna geografia vo filmovej montáži?",
         "answers": [
-          "Presné zaznamenanie zemepisných súradníc všetkých miest natáčania.",
-          "Spojenie záberov z rôznych reálnych miest tak, aby film vytváral dojem spoločného alebo nadväzujúceho priestoru.",
-          "Povinnosť nakrútiť všetky zábery jednej scény na rovnakom mieste.",
-          "Striedanie geografických názvov v titulkoch bez zmeny strihovej skladby."
+          "Zostavenie presnej mapy reálnych lokalít pred nakrúcaním.",
+          "Spojenie rôznych reálnych miest do jedného filmového priestoru.",
+          "Zachovanie skutočného priestoru bez zmeny poradia záberov.",
+          "Striedanie súčasných akcií na dvoch odlišných miestach."
         ],
         "correct": 1,
         "explanation": "Vhodným spojením záberov z rozličných miest môže strihač vytvoriť priestor, ktorý v tejto podobe v skutočnosti neexistuje. Divák si jeho súvislosti vytvára pri sledovaní filmu.",
@@ -5110,10 +5202,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Aká je hlavná myšlienka filmovej montáže v kontexte Kulešovových experimentov?",
         "answers": [
-          "Zábery sa musia usporiadať podľa času ich nakrútenia.",
-          "Montáž má význam iba pri dokumentovaní skutočného priestoru.",
-          "Z usporiadania a vzájomného pôsobenia záberov môže vzniknúť ďalší význam, ktorý jednotlivé zábery samy nevyjadrujú.",
-          "Každý záber musí samostatne a úplne vysvetliť myšlienku celej scény."
+          "Význam záberov je určený výlučne chronológiou ich nakrúcania.",
+          "Význam záberov je určený výlučne skutočnou polohou kamery.",
+          "Vzťah záberov môže vytvoriť význam, ktorý samostatne nevyjadrujú.",
+          "Každý záber musí samostatne vysvetliť myšlienku celej scény."
         ],
         "correct": 2,
         "explanation": "Filmový príbeh a jeho myšlienka nevznikajú iba z obsahu jednotlivých záberov. Ich výber, poradie a spojenie môžu vytvoriť nový význam, vzťah alebo emocionálny účinok.",
@@ -5124,13 +5216,13 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Ktorý filmár rozpracoval teóriu piatich typov montáže (metrická, rytmická, výrazová, nadvýrazová a intelektuálna)?",
         "answers": [
-          "D. W. Griffith.",
+          "David Wark Griffith.",
           "Louis Lumière.",
           "Georges Méliès.",
-          "Sergej Ejzenštejn (Sergei Eisenstein)."
+          "Sergej Ejzenštejn."
         ],
         "correct": 3,
-        "explanation": "Ejzenštejn rozpracoval päť metód montáže od metrickej až po intelektuálnu. Nadväzoval na skúmanie výrazových možností strihu, ktoré rozvíjali aj Kulešov a ďalší filmári.",
+        "explanation": "Sergej Ejzenštejn (Sergei Eisenstein) rozpracoval päť metód montáže od metrickej až po intelektuálnu. Nadväzoval na skúmanie výrazových možností strihu, ktoré rozvíjali aj Kulešov a ďalší filmári.",
         "source": "Prezentácia, sn. 13–15; zošit, FilmMontage-01.jpg."
       },
       {
@@ -5194,10 +5286,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Čo je hlavným cieľom intelektuálnej montáže (Intellectual Montage)?",
         "answers": [
-          "Vytvoriť novú myšlienku alebo význam prostredníctvom spojenia či kontrastu rôznych obrazov.",
-          "Stanoviť rovnakú dĺžku všetkých záberov.",
-          "Zabezpečiť, aby každá scéna zobrazovala jediný reálny priestor.",
-          "Prispôsobiť strih výhradne rytmu krokov postavy."
+          "Vytvoriť novú myšlienku zo spojenia alebo kontrastu obrazov.",
+          "Určiť dĺžky všetkých záberov podľa vopred stanovenej schémy.",
+          "Zjednotiť emocionálnu atmosféru záberov pomocou svetla a nálady.",
+          "Načasovať strihy podľa pohybu a diania vo vnútri záberov."
         ],
         "correct": 0,
         "explanation": "Intelektuálna montáž vytvára význam na základe vzťahu medzi obrazmi. Ich porovnanie alebo kontrast môže diváka viesť k pochopeniu abstraktnej myšlienky, ktorú žiaden záber samostatne úplne nevyjadruje.",
@@ -5208,10 +5300,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Ktoré tvrdenie najlepšie rozlišuje hlavný zámer výrazovej a intelektuálnej montáže?",
         "answers": [
-          "Výrazová je založená na dĺžke záberov; intelektuálna na pohybe postáv.",
-          "Výrazová zdôrazňuje emocionálne ladenie; intelektuálna vytvára myšlienku zo vzťahu alebo kontrastu obrazov.",
-          "Výrazová používa iba detaily; intelektuálna iba celky.",
-          "Výrazová vyžaduje hudbu; intelektuálna vyžaduje úplné ticho."
+          "Výrazová zdôrazňuje dĺžku; intelektuálna predovšetkým pohyb v obraze.",
+          "Výrazová zdôrazňuje náladu; intelektuálna myšlienku zo spojenia obrazov.",
+          "Výrazová zdôrazňuje výlučne detaily; intelektuálna výlučne celky.",
+          "Výrazová zdôrazňuje hudbu; intelektuálna vyžaduje úplné ticho."
         ],
         "correct": 1,
         "explanation": "Rozdiel je najmä v dominantnom zámere: výrazová montáž vytvára emocionálnu atmosféru, intelektuálna smeruje k novej myšlienke. Emócia aj myšlienka však môžu vo filme pôsobiť súčasne.",
@@ -5264,10 +5356,10 @@ window.SSK_TOPICS = [
         "category": "practice",
         "question": "V oboch sekvenciách vidíme presne ten istý neutrálny detail tváre. Potom nasleduje odlišný obraz podľa schémy. Ktoré vysvetlenie možného účinku na diváka najlepšie zodpovedá Kulešovovmu efektu?",
         "answers": [
-          "Ak sa tvár nezmenila, vnímanie jej výrazu sa nemôže zmeniť.",
-          "V sekvencii I môže tvár pôsobiť radostne, v II znepokojene, pretože význam ovplyvňuje kontext ďalšieho záberu.",
-          "Rozdiel v dojme dokazuje, že herec zmenil výraz tváre.",
-          "Rozdiel v dojme vzniká výlučne z technickej kvality obrazu."
+          "Tvár musí pôsobiť rovnako, keďže jej pôvodný záber ostal nezmenený.",
+          "Dojem z rovnakej tváre sa môže meniť podľa nasledujúceho obrazu.",
+          "Rozdiel v dojme znamená, že herec musel zmeniť výraz tváre.",
+          "Rozdiel v dojme musí vzniknúť úpravou technickej kvality portrétu."
         ],
         "correct": 1,
         "explanation": "Kulešovov efekt vysvetľuje, prečo môže tá istá tvár pôsobiť rôzne v spojení s odlišným kontextom. Narodeninová torta môže navodiť dojem radosti, rozbitý telefón obáv. Nejde o zaručenú rovnakú reakciu všetkých divákov.",
@@ -5364,10 +5456,10 @@ window.SSK_TOPICS = [
         "category": "master",
         "question": "Žiak chce experimentálne overiť, či samotné spojenie záberov mení dojem z neutrálnej tváre. Ktorý postup umožní najlepšie porovnať vplyv obsahu druhého záberu bez toho, aby súčasne menil iné podstatné prvky?",
         "answers": [
-          "V oboch verziách použiť totožný záber tváre, rovnaké trvanie a rovnaký zvuk; zmeniť iba nasledujúci obraz a porovnať reakcie divákov.",
-          "V každej verzii použiť iný výraz herca a iný nasledujúci obraz.",
-          "V jednej verzii zmeniť nasledujúci obraz aj hudbu a zrýchliť všetky strihy.",
-          "V druhej verzii použiť rovnaký nasledujúci obraz, ale zmeniť výraz tváre aj jej osvetlenie."
+          "Zachovať totožnú tvár, trvanie aj zvuk; zmeniť iba nasledujúci obraz a porovnať reakcie.",
+          "Zachovať trvanie i zvuk; v každej verzii zmeniť výraz tváre aj nasledujúci obraz.",
+          "Zachovať pôvodnú tvár; spolu s nasledujúcim obrazom meniť hudbu aj tempo strihu.",
+          "Zachovať nasledujúci obraz a trvanie; zmeniť výraz tváre aj osvetlenie portrétu."
         ],
         "correct": 0,
         "explanation": "Pri porovnávacom pokuse sa má meniť iba skúmaný faktor: kontext nasledujúceho obrazu. Ak zmeníme aj výraz tváre, osvetlenie, rytmus či hudbu, nevieme rozdiel v dojme jednoznačne pripísať Kulešovovmu efektu.",
@@ -5489,7 +5581,7 @@ window.SSK_TOPICS = [
     "id": "12",
     "title": "Kamery",
     "description": "Typy kamier a médií, objektívy, snímače, Bayerov filter, A/D prevodník, DSP a digitalizácia signálu.",
-    "version": "2.0-pilot.1",
+    "version": "2.1.0",
     "questions": [
       {
         "id": "v2-12-A01",
@@ -5510,10 +5602,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Čo označuje kategória prosumer (pro-spotrebiteľská kamera) v školskom rozdelení?",
         "answers": [
-          "Spotrebiteľskú kameru navrhnutú najmä na jednoduché automatické ovládanie.",
-          "Kameru medzi spotrebiteľskou a profesionálnou triedou, s pokročilejším manuálnym ovládaním a často externými zvukovými vstupmi.",
-          "Výlučne špecializovanú štúdiovú kameru pre televízne vysielanie.",
-          "Kameru definovanú len tým, že má veľký snímač a vymeniteľný objektív."
+          "Spotrebiteľskú kameru zameranú na jednoduché automatické ovládanie.",
+          "Prechodnú triedu medzi spotrebiteľskou a profesionálnou, s pokročilým ovládaním.",
+          "Špecializovanú štúdiovú kameru určenú výhradne pre televízne vysielanie.",
+          "Triedu určenú len veľkosťou snímača a vymeniteľným objektívom."
         ],
         "correct": 1,
         "explanation": "Prosumer je prechodná kategória medzi spotrebiteľskou a profesionálnou technikou. Typické sú pokročilejšie možnosti nastavenia obrazu a zvuku. Presná výbava závisí od modelu, nie od pevnej cenovej hranice.",
@@ -5522,7 +5614,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-12-A03",
         "category": "quiz",
-        "question": "Čím sa vyznačuje DSLR (digitálna zrkadlovka) schopná zaznamenávať video?",
+        "question": "Ktoré zariadenie označuje skratka DSLR pri nakrúcaní videa?",
         "answers": [
           "Digitálny fotoaparát bez zrkadlového mechanizmu (bezzrkadlovku).",
           "Videokameru, ktorej určujúcou vlastnosťou sú tri snímače CCD.",
@@ -5538,10 +5630,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Čo ovplyvní zmena ohniskovej vzdialenosti pri bežnom optickom zoome, ak poloha kamery a veľkosť snímača zostanú rovnaké?",
         "answers": [
-          "Počet bitov použitých na digitalizáciu jednej vzorky.",
-          "Typ pamäťového média kamery.",
-          "Počet farebných snímačov v kamere.",
-          "Zorný uhol a veľkosť zobrazenia objektov: dlhšie ohnisko poskytuje užší uhol."
+          "Počet a rozmery svetlocitlivých miest na snímači.",
+          "Počet kódových úrovní na vzorku pri digitalizácii.",
+          "Počet farebných zložiek meraných jedným bodom snímača.",
+          "Zorný uhol a veľkosť zobrazenia objektov."
         ],
         "correct": 3,
         "explanation": "Ohnisková vzdialenosť je optická vlastnosť objektívu vyjadrovaná v mm. Pri rovnakej veľkosti snímača a polohe kamery kratšie ohnisko zachytí širší výsek scény a dlhšie ohnisko užší. Nejde o jednoduchú fyzickú vzdialenosť medzi okrajom objektívu a snímačom.",
@@ -5564,7 +5656,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-12-A06",
         "category": "quiz",
-        "question": "Čo sa pri nezmenenom objektíve, ohnisku, vzdialenosti zaostrenia, čase expozície a ISO typicky stane, ak zmeníme clonu z f/8 na f/2,8?",
+        "question": "Objektív, ohnisková vzdialenosť, vzdialenosť zaostrenia, čas expozície, ISO aj osvetlenie scény zostávajú rovnaké. Čo sa typicky stane, ak zmeníme clonu z f/8 na f/2,8?",
         "answers": [
           "Na snímač dopadne menej svetla a hĺbka ostrosti sa zmenší.",
           "Na snímač dopadne viac svetla a hĺbka ostrosti sa zmenší.",
@@ -5580,10 +5672,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Aký je rozdiel medzi F-stop a T-stop pri filmových objektívoch?",
         "answers": [
-          "F-stop meria ohniskovú vzdialenosť; T-stop meria počet snímok za sekundu.",
-          "F-stop zahŕňa straty svetla v objektíve; T-stop vyjadruje iba geometrický otvor.",
-          "F-stop vyjadruje pomer ohniska k účinnému priemeru otvoru; T-stop zohľadňuje aj skutočnú priepustnosť svetla objektívom.",
-          "F-stop a T-stop musia mať pri každom objektíve rovnakú číselnú hodnotu."
+          "F-stop meria priepustnosť svetla; T-stop vyjadruje iba priemer vstupnej pupily.",
+          "F-stop zahŕňa straty svetla; T-stop vyjadruje iba geometrické clonové číslo.",
+          "F-stop je geometrické clonové číslo; T-stop zohľadňuje aj priepustnosť svetla.",
+          "F-stop aj T-stop opisujú iba pomer ohniska k účinnému otvoru bez strát."
         ],
         "correct": 2,
         "explanation": "F-stop je geometrické clonové číslo, vypočítané z ohniskovej vzdialenosti a priemeru vstupnej pupily (účinného otvoru). T-stop zohľadňuje aj svetelné straty v optike, preto pomáha pri zladení expozície viacerých filmových objektívov. Dva objektívy s rovnakým F-stop môžu mať odlišný T-stop.",
@@ -5594,10 +5686,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Aká je základná úloha obrazového snímača (sensor) kamery?",
         "answers": [
-          "Ukladať digitálny obraz na záznamové médium.",
-          "Meniť ohniskovú vzdialenosť a otvárať clonu.",
+          "Ukladať už digitálny obraz na záznamové médium.",
+          "Meniť ohniskovú vzdialenosť a otvor clony.",
           "Kódovať hodnoty zo vzoriek do binárnej reprezentácie.",
-          "Premieňať dopadajúce svetlo na elektrický signál pomocou fotoelektrického javu."
+          "Premieňať dopadajúce svetlo na elektrický signál."
         ],
         "correct": 3,
         "explanation": "Svetlocitlivé miesta snímača pri absorpcii svetla vytvárajú elektrický náboj. Z neho elektronika získa signál o množstve zachyteného svetla. Až ďalšie obvody zabezpečia digitalizáciu a spracovanie obrazu.",
@@ -5608,10 +5700,10 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Ktoré tvrdenie o CCD a CMOS snímačoch je správne?",
         "answers": [
-          "Obe technológie premieňajú svetlo na elektrický signál; líšia sa najmä spôsobom čítania a spracovania signálu.",
-          "CCD sníma svetlo, CMOS zaznamenáva iba digitálny zvuk.",
-          "Každý CCD má vždy vyššiu kvalitu obrazu než akýkoľvek CMOS.",
-          "Každý CMOS musí pri pohybe vytvárať deformovaný obraz bez ohľadu na spôsob snímania."
+          "CCD aj CMOS premieňajú svetlo na signál; líšia sa najmä spôsobom čítania a spracovania.",
+          "CCD vždy zachytí všetky tri RGB zložky v každom bode, CMOS vždy jednu.",
+          "CCD vždy poskytne lepší obraz než CMOS bez ohľadu na konštrukciu snímača.",
+          "CMOS vždy exponuje riadky postupne; CCD aj CMOS majú pevne daný spôsob expozície."
         ],
         "correct": 0,
         "explanation": "CCD aj CMOS sú technológie obrazových snímačov. Rozdiely zahŕňajú architektúru a spôsob čítania náboja či signálu. Kvalita a spotreba sa líšia podľa konkrétnej konštrukcie; deformáciu pohybu spôsobuje najmä postupné snímanie riadkov (rolling shutter), nie samotný názov CMOS.",
@@ -5622,13 +5714,13 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Prečo sa pred bežný jednočipový snímač umiestňuje Bayerov farebný filter?",
         "answers": [
-          "Aby každý svetlocitlivý bod súčasne priamo zmeral všetky tri zložky RGB.",
-          "Aby jednotlivé svetlocitlivé body zachytávali intenzitu svetla vo vybranej farebnej zložke a procesor mohol vypočítať farebný obraz.",
-          "Aby sa znásobila kapacita pamäťovej karty.",
-          "Aby sa analógový signál bez prevodníka zmenil na binárny kód."
+          "Aby každý bod snímača priamo meral všetky tri zložky RGB.",
+          "Aby každý bod meral jednu farebnú zložku a zvyšné sa dopočítali.",
+          "Aby sa odstránil šum pri digitalizácii bez spracovania obrazu.",
+          "Aby snímač priamo ukladal jasovú zložku Y a oba farebné rozdiely."
         ],
         "correct": 1,
-        "explanation": "Bayerova mozaika rozdeľuje dopadajúce svetlo na vzorky R, G a B v pravidelnom vzore. Demosaicing dopočíta chýbajúce farebné zložky pre obrazové body z nameraných hodnôt susedných miest.",
+        "explanation": "Jednotlivé filtre Bayerovej mozaiky prepúšťajú príslušné pásma svetla k svetlocitlivým miestam. Každé miesto priamo zaznamenáva intenzitu jednej preferovanej farebnej zložky. Demosaicing odhaduje chýbajúce zložky z nameraných hodnôt v susedstve.",
         "source": "Prezentácia Kamera.pptx, sn. 43–44, 54–55. Zošit, Cameras-03.jpg."
       },
       {
@@ -5678,13 +5770,13 @@ window.SSK_TOPICS = [
         "category": "quiz",
         "question": "Ktorá vlastnosť najlepšie rozlišuje analógový signál a digitálnu reprezentáciu signálu?",
         "answers": [
-          "Analógový signál obsahuje iba 0 a 1, digitálny môže mať ľubovoľnú hodnotu amplitúdy.",
-          "Analógový signál môže v danom rozsahu nadobúdať spojité hodnoty; digitálny je zastúpený postupnosťou diskrétnych kódov.",
-          "Analógový signál nemôže obsahovať šum; digitálny obsahuje iba šum.",
-          "Digitálny signál nemôže reprezentovať obraz ani zvuk."
+          "Analógový signál používa len diskrétne kódy, digitálny spojité amplitúdy.",
+          "Analógový signál môže nadobúdať spojité hodnoty, digitálna reprezentácia používa diskrétne kódy.",
+          "Analógový signál je vždy bez šumu, digitálny je vždy zaťažený šumom.",
+          "Analógový signál je určený iba pre obraz, digitálny iba pre zvuk."
         ],
         "correct": 1,
-        "explanation": "Analógová veličina môže mať spojité hodnoty. Digitálna reprezentácia používa konečnú množinu číselných kódov; pri prevode analógového signálu sa preto zavádza kvantizačná chyba. Analógový aj digitálny systém môžu byť ovplyvnené šumom.",
+        "explanation": "Analógová veličina môže mať spojité hodnoty. Digitálna reprezentácia používa konečnú množinu kódov; pri kvantovaní môže vzniknúť chyba, keď vstup nezodpovedá dostupnej úrovni. Analógový aj digitálny systém môžu byť ovplyvnené šumom.",
         "source": "Prezentácia Kamera.pptx, sn. 60–65. Zošit, Cameras-05.jpg."
       },
       {
@@ -5826,10 +5918,10 @@ window.SSK_TOPICS = [
         "category": "practice",
         "question": "Pri natáčaní jemne vzorovanej košele vznikajú na obraze neželané farebné vlny, ktoré na látke v skutočnosti nie sú. Ktorá úprava môže potlačiť tento moiré efekt ešte pred snímaním a aký je jej typický kompromis?",
         "answers": [
-          "Vyšší frame rate; zvýši hĺbku ostrosti.",
-          "Optický low-pass filter (OLPF); potláča veľmi jemné detaily a môže mierne znížiť ostrosť.",
-          "T-stop; zvýši počet zelených prvkov v Bayerovej mozaike.",
-          "Zmena z SD karty na SSD; zmenší šum optiky."
+          "Odstránenie optického low-pass filtra; jemné detaily sa potlačia bez zmäkčenia.",
+          "Optický low-pass filter (OLPF); potláča jemné detaily a môže mierne znížiť ostrosť.",
+          "Silnejšie doostrenie pred exportom; odstráni pôvodnú priestorovú chybu snímania.",
+          "Vyššia bitová hĺbka ADC; odstráni aliasing bez zmeny priestorových vzoriek."
         ],
         "correct": 1,
         "explanation": "Moiré vzniká pri nevhodnom snímaní jemného opakujúceho sa vzoru. Optický dolnopriepustný filter obmedzí najvyššie priestorové frekvencie, čím môže znížiť aliasing a moiré za cenu jemného zmäkčenia obrazu. Iné usporiadanie farebného filtra (napr. X-Trans) môže tiež znížiť riziko moiré.",
@@ -5914,7 +6006,7 @@ window.SSK_TOPICS = [
       {
         "id": "v2-12-C02",
         "category": "master",
-        "question": "Dve modelové kamery majú 2 000 × 1 000 svetlocitlivých miest na každom snímači. Kamera I má jeden Bayerov snímač, kamera II tri presne zarovnané snímače R, G a B. Každé svetlocitlivé miesto poskytne jednu 10-bitovú vzorku. Aký je objem priamo nameraných dát na jednu snímku bez kompresie, hlavičiek, výplne a demosaicingu?",
+        "question": "Dve modelové kamery majú 2 000 × 1 000 svetlocitlivých miest na každom snímači. Kamera I má jeden Bayerov snímač, kamera II tri presne zarovnané snímače R, G a B. Každé svetlocitlivé miesto poskytne jednu 10-bitovú vzorku. Aký je objem priamo nameraných dát na jednu snímku bez kompresie, hlavičiek, výplne a demosaicingu? Počítaj 1 Mbit = 1 000 000 bitov.",
         "answers": [
           "I. 60 Mbit; II. 20 Mbit.",
           "I. 20 Mbit; II. 60 Mbit.",
@@ -5958,10 +6050,10 @@ window.SSK_TOPICS = [
         "category": "master",
         "question": "Pri testovaní kamier sa objavia dve nezávislé chyby. I: pri rýchlom pohybe sa zvislé tyče nakláňajú, pretože riadky snímača sú exponované postupne v rôznych okamihoch. II: pri statickej jemnej látke vznikajú farebné vlny; po vložení vhodného optického filtra ich intenzita klesne. Ktoré dve opatrenia riešia uvedené príčiny priamo?",
         "answers": [
-          "I: snímač s global shutter (súčasná expozícia riadkov); II: vhodný optický low-pass filter.",
-          "I: vyššia bitová hĺbka ADC; II: objektív s dlhším ohniskom.",
-          "I: optický low-pass filter; II: global shutter.",
-          "I: iný kontajner videa; II: SD karta s vyššou kapacitou."
+          "I: global shutter (súčasná expozícia riadkov); II: optický low-pass filter.",
+          "I: vyššia bitová hĺbka ADC; II: vyššia snímková frekvencia.",
+          "I: optický low-pass filter; II: global shutter (súčasná expozícia riadkov).",
+          "I: zmena formátu kontajnera; II: zosilnenie ostrosti obrazu."
         ],
         "correct": 0,
         "explanation": "V I. časový posun expozície riadkov spôsobuje rolling-shutter deformáciu; global shutter odstráni tento rozdiel načasovania. V II. ide o moiré pri jemnom vzore, ktoré môže optický low-pass filter obmedziť. Vyššia bitová hĺbka, kontajner či médium tieto príčiny priamo neriešia.",

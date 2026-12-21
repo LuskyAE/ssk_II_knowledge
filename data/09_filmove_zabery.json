@@ -2,7 +2,7 @@
   "id": "09",
   "title": "Filmové zábery",
   "description": "Veľkosti a funkcie záberov, kamerové uhly, pohyb kamery, kompozícia a pravidlo 180°.",
-  "version": "2.0-pilot.1",
+  "version": "2.1.0",
   "questions": [
     {
       "id": "v2-09-A01",
@@ -37,10 +37,10 @@
       "category": "quiz",
       "question": "Ktoré tvrdenie správne porovnáva detail (CU) a polodetail (MCU) pri zobrazení postavy?",
       "answers": [
-        "CU zobrazuje celú postavu; MCU predovšetkým krajinu.",
-        "CU musí byť nakrútený z podhľadu; MCU z nadhľadu.",
-        "CU sústreďuje pozornosť na tvár a reakciu; MCU ukazuje aj väčšiu časť hornej časti tela a okolia.",
-        "CU a MCU sa líšia výlučne počtom postáv v zábere."
+        "CU ukazuje postavu od pása vyššie; MCU vypĺňa rám najmä očami.",
+        "CU ukazuje postavu po kolená; MCU ukazuje celú postavu.",
+        "CU zvýrazní tvár; MCU zachytí väčšiu časť hornej polovice tela.",
+        "CU zachytáva širšie okolie postavy než MCU."
       ],
       "correct": 2,
       "explanation": "Detail (Close-Up) sústreďuje pozornosť najmä na tvár alebo dôležitý detail. Polodetail (Medium Close-Up) zvyčajne ukazuje tvár a väčšiu časť hornej časti tela, čo dáva viac kontextu. Oba sa používajú aj pri dialógu.",
@@ -65,10 +65,10 @@
       "category": "quiz",
       "question": "Čo odlišuje extrémny celok (ELS/EWS) od celku (LS) pri zobrazení tej istej postavy?",
       "answers": [
-        "V extrémnom celku dominuje rozsiahle prostredie a postava môže byť veľmi malá; v celku je celá postava výraznejšia.",
-        "V extrémnom celku je viditeľná iba tvár; v celku sú viditeľné iba oči.",
-        "V extrémnom celku je vždy jedna postava; celok musí obsahovať tri.",
-        "Rozdiel medzi nimi určuje výlučne to, či sa kamera pohybuje."
+        "ELS zdôrazňuje rozsiahle prostredie; v LS je celá postava výraznejšia.",
+        "ELS zobrazuje celú postavu výraznejšie než LS; v LS dominuje krajina.",
+        "ELS zobrazuje postavu približne po pás; LS iba jej tvár.",
+        "ELS aj LS majú rovnaké rámovanie, rozdiel je v pohybe kamery."
       ],
       "correct": 0,
       "explanation": "Extrémny celok (Extreme Long/Wide Shot) kladie dôraz na priestor a rozsah prostredia. Celok ukazuje celú postavu a jej konanie v prostredí; úlohu tu hrá aj mizanscéna, čiže usporiadanie prvkov scény.",
@@ -93,10 +93,10 @@
       "category": "quiz",
       "question": "Ktoré tvrdenie správne rozlišuje funkciu úvodného záberu (Establishing Shot) a hlavného záberu (Master Shot)?",
       "answers": [
-        "Úvodný záber je vždy detail; hlavný záber musí byť letecký.",
-        "Úvodný záber zachytáva celú hlavnú akciu; hlavný záber iba predstavuje miesto.",
-        "Úvodný záber predstavuje miesto novej scény; hlavný záber zachytáva hlavnú akciu a slúži ako základ pre striedanie s ďalšími zábermi.",
-        "Úvodný aj hlavný záber sa určujú výlučne podľa počtu postáv."
+        "Establishing určuje počet postáv; Master určuje smer ich pohľadu pri dialógu.",
+        "Establishing pokrýva celú akciu; Master iba predstavuje miesto.",
+        "Establishing predstavuje miesto; Master pokrýva hlavnú akciu pre ďalší strih.",
+        "Establishing určuje čas scény; Master označuje výhradne veľký detail."
       ],
       "correct": 2,
       "explanation": "Establishing Shot pomáha divákovi zorientovať sa v priestore; často je to celok, extrémny celok alebo letecký záber. Master Shot zachytáva hlavnú akciu a možno ho pri strihu kombinovať s doplnkovými zábermi. Jeden záber môže plniť obe funkcie.",
@@ -135,10 +135,10 @@
       "category": "quiz",
       "question": "Ako sa líši žabia a vtáčia perspektíva pri zobrazení stojacej postavy?",
       "answers": [
-        "Žabia perspektíva je pohľad zhora; vtáčia perspektíva je pohľad veľmi nízko od zeme.",
-        "Žabia perspektíva je pohľad z veľmi nízkej polohy smerom nahor; vtáčia perspektíva je pohľad z výrazne vyššej polohy smerom nadol.",
-        "Obe perspektívy vyžadujú horizont vo výške očí človeka.",
-        "Žabia perspektíva je vždy záber z prvej osoby; vtáčia je vždy naklonený záber."
+        "Žabia: vysoko zhora; vtáčia: nízko od zeme.",
+        "Žabia: veľmi nízko nahor; vtáčia: vysoko nadol.",
+        "Žabia: v úrovni očí; vtáčia: rovnaká úroveň s nakloneným horizontom.",
+        "Žabia: naklonený horizont; vtáčia: pohľad z očí človeka."
       ],
       "correct": 1,
       "explanation": "Worm’s-Eye View zdôrazňuje pohľad od zeme nahor. Bird’s-Eye View poskytuje pohľad z výšky nad situáciou. Špecifický záber kolmo zhora sa v zošite označuje Overhead. Letecký záber môže využívať vtáčiu perspektívu.",
@@ -163,10 +163,10 @@
       "category": "quiz",
       "question": "Aký je rozdiel medzi statickým záberom a optickým zoomom pri kamere na pevnom statíve?",
       "answers": [
-        "Statický záber posúva kameru dopredu; zoom otočí kameru do strany.",
-        "Statický záber mení ohniskovú vzdialenosť; zoom ju ponechá rovnakú.",
-        "Pri oboch sa musí kamera fyzicky priblížiť k objektu.",
-        "Pri statickom zábere zostáva nastavenie polohy, smeru a ohniskovej vzdialenosti rovnaké; pri optickom zoome sa mení ohnisková vzdialenosť bez presunu kamery."
+        "Statický: otáča sa smer; zoom: mení sa poloha kamery.",
+        "Statický: mení sa ohnisko; zoom: ohnisko zostáva rovnaké.",
+        "Statický aj zoom: kamera sa fyzicky priblíži k objektu.",
+        "Statický: poloha, smer a ohnisko sú pevné; zoom: mení sa iba ohnisko."
       ],
       "correct": 3,
       "explanation": "Statický záber má pevnú polohu, smer a nastavenie rámovania; postavy sa v ňom môžu pohybovať. Optický zoom mení ohniskovú vzdialenosť objektívu a zorný uhol bez premiestnenia kamery. Digitálny zoom je výrez a zväčšenie obrazu a môže znížiť kvalitu.",
@@ -233,10 +233,10 @@
       "category": "quiz",
       "question": "Čo je hlavným cieľom filmovej kompozície?",
       "answers": [
-        "Usporiadať vizuálne prvky v obraze tak, aby usmerňovali pozornosť diváka, vytvárali atmosféru a podporovali príbeh.",
-        "Vždy umiestniť všetky postavy do geometrického stredu obrazu.",
-        "Určiť výlučne veľkosť záberu a počet postáv bez ohľadu na ich usporiadanie.",
-        "Zabezpečiť, aby bolo celé pozadie na každom zábere rovnako ostré."
+        "Usporiadať vizuálne prvky tak, aby viedli pozornosť a podporili atmosféru a príbeh.",
+        "Umiestniť všetky postavy do stredu, aby každý obraz používal symetriu.",
+        "Určiť iba veľkosť záberu bez ohľadu na rozloženie prvkov v obraze.",
+        "Zachovať rovnakú ostrosť všetkých častí obrazu bez ohľadu na zámer."
       ],
       "correct": 0,
       "explanation": "Filmová kompozícia je usporiadanie prvkov obrazu. Pravidlo tretín, symetria, kontrast, vodiace čiary, negatívny priestor a ďalšie techniky môžu zlepšiť čitateľnosť a podporiť zamýšľaný účinok.",
@@ -310,7 +310,7 @@
       "question": "V zábere je pero v popredí ostré a postava za ním rozmazaná. Počas toho istého záberu má byť pero rozmazané a postava ostrá. Kamera zostane na mieste a nemení rámovanie. Ktorý postup zvolíš?",
       "answers": [
         "Optický zoom.",
-        "Rack Focus – preostrenie.",
+        "Rack Focus.",
         "Dolly Push In.",
         "Roll."
       ],
@@ -471,7 +471,7 @@
         "Pravidlo tretín → hĺbka ostrosti → symetria → kontrast."
       ],
       "correct": 0,
-      "explanation": "Priesečník mriežky tretín zodpovedá pravidlu tretín. Dvere vytvoria prirodzený rám okolo objektu. Zrkadlové rozloženie je symetria, kým konštrukcia založená na hlavnej uhlopriečke a odvodených trojuholníkoch je zlatý trojuholník. Asymetria môže tiež vytvárať rovnováhu bez zrkadlenia a kontrast oddeľuje výrazné prvky od okolia, ale nie sú to zadané techniky.",
+      "explanation": "Vnútorný priesečník mriežky tretín zodpovedá pravidlu tretín. Dvere vytvoria prirodzený rám. Zrkadlové rozloženie je symetria. Zlatý trojuholník využíva hlavnú uhlopriečku a na ňu kolmé línie z ďalších rohov obrazu.",
       "source": "Zošit, FilmShots-06.jpg až -07.jpg – Kompozícia vo filme; odvodená úloha.",
       "title": "Kompozícia podľa zámeru",
       "support": {
@@ -482,7 +482,7 @@
         "rows": [
           [
             "1",
-            "Postava na priesečníku mriežky 3 × 3."
+            "Postava na vnútornom priesečníku deliacich čiar mriežky tretín."
           ],
           [
             "2",
@@ -494,7 +494,7 @@
           ],
           [
             "4",
-            "Kompozícia založená na hlavnej diagonále a trojuholníkovom usporiadaní."
+            "Hlavná uhlopriečka rámu a línie vedené kolmo na ňu z ďalších rohov vytvárajú trojuholníky."
           ]
         ]
       }

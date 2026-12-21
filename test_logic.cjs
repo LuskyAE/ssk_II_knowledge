@@ -71,3 +71,44 @@ assert(!sandbox('?tema=').elements.portal.hidden);
 const vmData={window:{}};vm.createContext(vmData);vm.runInContext(data,vmData);
 assert.equal(JSON.stringify(vmData.window.SSK_TOPICS),JSON.stringify(banks));
 console.log('PASS:',count,'questions across 12 chapters; portal links, direct QR routes, data integrity, shuffled answers, feedback, retry, scoring, MASTER, independent stored progress, theme, exit, reset, invalid routes.');
+
+// Finálny audit: každá zo štyroch možností každej otázky, rotované poradie.
+let auditCount=0;
+const normalized=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();
+const prompts=new Set();
+for(const bank of banks){
+ const env=sandbox('?tema='+bank.id),e=env.elements;
+ for(const q of bank.questions){
+  assert(q.source?.trim(),q.id+' nemá zdroj');
+  assert(!prompts.has(normalized(q.question)),q.id+' opakovaná otázka');
+  prompts.add(normalized(q.question));
+  assert.equal(new Set(q.answers.map(normalized)).size,4,q.id);
+  for(let rotation=0;rotation<4;rotation++) for(let j=0;j<4;j++){
+   env.c.auditQ=q;
+   vm.runInContext('launch(auditQ.category,[auditQ],false)',env.c);
+   const opts=q.answers.map((text,i)=>({text,i}));
+   env.c.auditOpts=opts.slice(rotation).concat(opts.slice(0,rotation));
+   vm.runInContext('session[0].opts=auditOpts;renderQuestion()',env.c);
+   assert.equal(e.questionRef.textContent,q.id.split('-').at(-1));
+   assert.equal(e.question.textContent,q.question);
+   if(q.visual) assert.equal(e.support.children[0].getAttribute('aria-label'),q.alt,q.id);
+   if(q.support) assert(e.support.children.some(x=>x.tagName==='table'));
+   const choice=e.answers.children.find(x=>x.children[1].textContent===q.answers[j]);assert(choice,q.id);
+   choice.onclick();
+   const good=e.answers.children.filter(x=>x.classList.contains('good'));
+   assert.equal(good.length,1,q.id);
+   assert.equal(good[0].children[1].textContent,q.answers[q.correct],q.id);
+   assert.equal(e.answers.children.filter(x=>x.classList.contains('bad')).length,j===q.correct?0:1,q.id);
+   assert(e.answers.children.every(x=>x.disabled),q.id);
+   assert(e.feedback.textContent.includes(q.explanation),q.id);
+   if(j!==q.correct)assert(e.feedback.textContent.includes('Správna odpoveď: '+q.answers[q.correct]),q.id);
+   choice.onclick(); // dvojité kliknutie nesmie pridať druhý výsledok
+   e.next.onclick();
+   assert.equal(e.resultCount.textContent,(j===q.correct?'1':'0')+' / 1 správne',q.id);
+   assert.equal(e.repeatWrong.disabled,j===q.correct,q.id);
+   auditCount++;
+  }
+ }
+}
+assert.equal(auditCount,5568);
+console.log('PASS:',auditCount,'answer paths; all correct positions, correct/incorrect feedback, score, retry state, double-click guard, sources, neutral reference, visual alternatives, unique prompts and options.');

@@ -2,7 +2,7 @@
   "id": "07",
   "title": "SDR a HDR video",
   "description": "Dynamický rozsah, farebné priestory, LOG, LUT a kontrola obrazu pomocou scopes.",
-  "version": "2.0-pilot.1",
+  "version": "2.1.0",
   "questions": [
     {
       "id": "v2-07-A01",
@@ -51,10 +51,10 @@
       "category": "quiz",
       "question": "Aký je rozdiel medzi bežnou technikou HDR fotografie a HDR videom?",
       "answers": [
-        "Obe techniky sú založené výhradne na zvýšení rozlíšenia.",
-        "HDR fotografia pracuje s vyšším fps; HDR video spája statické obrázky.",
-        "HDR video musí vzniknúť vždy spojením troch fotografií.",
-        "HDR fotografia často spája rôzne expozície; HDR video je pripravené na záznam a zobrazenie vyššieho jasového rozsahu."
+        "HDR fotografia aj video vznikajú výlučne zväčšením rozlíšenia obrazu.",
+        "HDR fotografia vyžaduje vysoké fps; HDR video vzniká z jednotlivých statických fotografií.",
+        "HDR fotografia aj video musia vždy vzniknúť spojením troch rôznych expozícií.",
+        "HDR fotografia často spája expozície; HDR video pracuje s vyšším jasovým rozsahom."
       ],
       "correct": 3,
       "explanation": "Pri fotografii sa často kombinujú rôzne expozície do jedného obrázka. HDR video pracuje s vyšším jasovým rozsahom počas pohyblivého záznamu; nemusí sa skladať z viacerých expozícií.",
@@ -65,10 +65,10 @@
       "category": "quiz",
       "question": "Čo vyjadruje gamut (farebný rozsah) videosystému?",
       "answers": [
-        "Rozsah farieb, ktoré dokáže farebný priestor reprezentovať.",
-        "Počet bitov použitých na zápis jednej farebnej hodnoty.",
-        "Rozsah jasu medzi čiernou a bielou.",
-        "Počet snímok za sekundu."
+        "Rozsah farieb reprezentovateľných vo farebnom priestore.",
+        "Počet kódových úrovní na jednu farebnú zložku.",
+        "Rozsah reprodukovateľných detailov od čiernej po bielu.",
+        "Rozsah podporovaných snímkových frekvencií videa."
       ],
       "correct": 0,
       "explanation": "Gamut predstavuje rozsah dostupných farieb, teda veľkosť farebnej palety. Bitová hĺbka určuje jemnosť jej kódovania, dynamický rozsah súvisí s jasom.",
@@ -121,10 +121,10 @@
       "category": "quiz",
       "question": "Záznam A má 8 bitov na kanál, záznam B má 10 bitov na kanál. Ostatné podmienky sú rovnaké. Aká je výhoda záznamu B oproti A?",
       "answers": [
-        "Má jemnejšie úrovne hodnôt na kanál a menšie riziko bandingu.",
-        "Má automaticky väčšie rozlíšenie.",
-        "Má vždy širší dynamický rozsah bez ohľadu na spôsob záznamu.",
-        "Má automaticky menší videosúbor."
+        "Jemnejšie kódové úrovne a menšie riziko bandingu.",
+        "Širší gamut aj bez zmeny farebného priestoru.",
+        "Väčší dynamický rozsah aj bez zmeny profilu.",
+        "Vyššie priestorové rozlíšenie aj bez zmeny rastra."
       ],
       "correct": 0,
       "explanation": "Pri využití všetkých kódov ponúka 8 bitov 256 a 10 bitov 1024 úrovní na kanál. Jemnejšie kroky znižujú riziko viditeľných schodov v prechodoch, samy však nezaručujú HDR.",
@@ -135,10 +135,10 @@
       "category": "quiz",
       "question": "Na čo slúži tone mapping pri prevode HDR videa do SDR?",
       "answers": [
-        "Na zvýšenie snímkovej frekvencie.",
-        "Na prispôsobenie HDR jasových hodnôt rozsahu SDR s čo najlepším zachovaním detailov.",
-        "Na zmenu zvukového kodeku.",
-        "Na orezanie videa na pomer strán 16 : 9."
+        "Na prenos farieb do iného kontajnera bez prekódovania.",
+        "Na prispôsobenie jasových hodnôt cieľovému rozsahu SDR.",
+        "Na zvýšenie zdrojového dynamického rozsahu bez dostupných dát.",
+        "Na zmenu bitovej hĺbky bez úpravy mapovania jasu."
       ],
       "correct": 1,
       "explanation": "Tone mapping prispôsobuje široký rozsah jasov cieľu SDR. Pomáha vyhnúť sa nežiaducim prepalom a zachovať prirodzený vzhľad v rámci možností SDR zobrazenia.",
@@ -149,13 +149,13 @@
       "category": "quiz",
       "question": "Prečo nespracovaný LOG záznam zvyčajne pôsobí plocho, má nízky kontrast a nevýrazné farby?",
       "answers": [
-        "Pretože kamera vždy zaznamenala obraz chybne.",
-        "Pretože pri LOG sa obraz ukladá iba čiernobielo.",
-        "Pretože je určený na následnú normalizáciu a korekciu farieb.",
-        "Pretože LOG vždy znižuje rozlíšenie na SD."
+        "Pretože kamera pri LOG vždy nesprávne nastavila expozíciu.",
+        "Pretože LOG ukladá iba jas a vôbec neukladá farebné zložky.",
+        "Pretože LOG krivka kóduje jas inak než bežný obraz pripravený na zobrazenie.",
+        "Pretože LOG vždy mení obraz na nižšie rozlíšenie."
       ],
       "correct": 2,
-      "explanation": "LOG kóduje jasové hodnoty tak, aby bol záznam vhodný na postprodukciu a zachoval dostupné detaily. Jeho plochý vzhľad pred správnou transformáciou je očakávaný.",
+      "explanation": "LOG krivka prerozdeľuje kódové hodnoty tak, aby bolo možné zachovať dostupný rozsah jasov pre postprodukciu. Pri zobrazení bez vhodnej transformácie je typický nízky kontrast a nevýrazný vzhľad; nejde o automatickú chybu expozície.",
       "source": "Prezentácia, sn. 20–24; Poznámky VII, časť 3. Zošit, SDR_HDR_Video-05.jpg."
     },
     {
@@ -189,7 +189,7 @@
     {
       "id": "v2-07-A14",
       "category": "quiz",
-      "question": "Ktoré priradenie troch typov LUT k ich úlohám je správne?",
+      "question": "Ktoré priradenie troch typov LUT podľa školského rozdelenia k ich úlohám je správne?",
       "answers": [
         "Normalizačná = filmový charakter; filmová = prevod LOG; kreatívna = meranie jasu.",
         "Normalizačná = technický prevod; filmová = napodobnenie filmového charakteru; kreatívna = zvolený štýl.",
@@ -197,7 +197,7 @@
         "Normalizačná = farebný nádych; filmová = technická expozícia; kreatívna = oprava každého zlého záznamu."
       ],
       "correct": 1,
-      "explanation": "Normalizačná LUT vykonáva technickú transformáciu, filmová napodobňuje charakter filmového materiálu a kreatívna vytvára konkrétny vzhľad. Filmový či kreatívny look sa používa až na technicky pripravený obraz.",
+      "explanation": "Podľa školského rozdelenia slúži normalizačná LUT na technický prevod, filmová napodobňuje charakter filmového materiálu a kreatívna tvorí zvolený vzhľad. Tieto skupiny sa v praxi môžu prekrývať; treba dodržať vstupný a výstupný profil konkrétnej LUT.",
       "source": "Prezentácia, sn. 29; Poznámky VII, časť 5. Zošit, SDR_HDR_Video-06.jpg."
     },
     {
@@ -262,13 +262,13 @@
       "category": "practice",
       "question": "Kamera nahrala LOG záznam. Cieľom je prirodzené SDR video Rec.709 bez výrazného kreatívneho štýlu. Čo urobíš?",
       "answers": [
-        "Plochý obraz upravím iba zvýšením saturácie, bez prevodu.",
-        "Na LOG klip priamo použijem kreatívnu LUT určenú pre hotové Rec.709 video.",
-        "Použijem transformáciu zodpovedajúcu LOG profilu do Rec.709 a potom vykonám technickú korekciu.",
-        "Najprv prevediem LOG do HDR, hoci cieľom je SDR."
+        "Upravím iba saturáciu LOG záznamu bez technickej transformácie.",
+        "Použijem kreatívnu Rec.709 LUT na nezmenený LOG záznam.",
+        "Použijem vhodnú transformáciu LOG → Rec.709 a technicky doladím obraz.",
+        "Použijem transformáciu do HDR, výstup označím ako Rec.709."
       ],
       "correct": 2,
-      "explanation": "LOG nie je hotový vzhľad. Vhodná normalizácia pripraví obraz na technickú korekciu expozície, vyváženia bielej a farieb. Kreatívny look tu nie je potrebný.",
+      "explanation": "Technická transformácia musí zodpovedať konkrétnemu LOG profilu a cieľovému Rec.709. Expozíciu a vyváženie bielej podľa pracovného postupu upravujeme pred transformáciou, v jej rámci alebo po nej, pokiaľ sa nestratia dostupné detaily. Kreatívny look nie je potrebný.",
       "source": "Prezentácia, sn. 20–29; Poznámky VII, časť 3 a 5.",
       "title": "Plochý obraz z kamery"
     },
@@ -320,27 +320,27 @@
     {
       "id": "v2-07-B06",
       "category": "practice",
-      "question": "Nakrúcaš záber s plynulým prechodom na oblohe, ktorý budeš výraznejšie farebne upravovať. Kamera ponúka rovnaký profil, rozlíšenie, fps a porovnateľnú kompresiu pri 8 alebo 10 bitoch na kanál. Ktorá voľba lepšie obmedzí riziko bandingu?",
+      "question": "Dostal si HDR PQ (Rec.2100) záznam, no vysielateľ vyžaduje Rec.2100 HLG. Ktorý postup skutočne pripraví video do požadovaného formátu?",
       "answers": [
-        "8 bitov na kanál, lebo majú viac kódových úrovní.",
-        "Obe voľby majú rovnaký počet kódových úrovní.",
-        "10 bitov na kanál, lebo má viac kódových úrovní.",
-        "Rozhoduje iba snímková frekvencia, bitová hĺbka nemá vplyv."
+        "Ponechám PQ a zmením označenie prenosovej charakteristiky na HLG.",
+        "Prevediem video na SDR Rec.709 a označím ho ako Rec.2100 HLG.",
+        "Vykonám vhodný prevod PQ → HLG, skontrolujem obraz a exportujem Rec.2100 HLG.",
+        "Ponechám PQ a zvýšim dátový tok, aby video zodpovedalo HLG."
       ],
       "correct": 2,
-      "explanation": "Pri 10 bitoch je dostupných viac úrovní než pri 8. Plynulé prechody sa dajú reprezentovať jemnejšie, čo dáva väčšiu rezervu pri korekciách.",
-      "source": "Prezentácia, sn. 16–18; Poznámky VII, časť 2. Zošit, SDR_HDR_Video-04.jpg.",
-      "title": "Úprava oblohy"
+      "explanation": "PQ a HLG sú rozdielne HDR prenosové charakteristiky v Rec.2100. Treba vykonať správny prevod a skontrolovať jas, farby aj vzhľad obrazu. Zmena metadát, bitrate ani prevod do SDR samy osebe nevytvoria správne kódovaný HLG výstup.",
+      "source": "Prezentácia, sn. 19; Poznámky VII, časti 1–2; odvodená úloha; ITU-R BT.2100.",
+      "title": "HDR výstup pre vysielanie"
     },
     {
       "id": "v2-07-B07",
       "category": "practice",
       "question": "SDR video je po technickej korekcii v strižni správne, ale na inom prehrávači vyzerá odlišne. Ako zistíš príčinu bez zbytočnej zmeny upraveného obrazu?",
       "answers": [
-        "Prispôsobím expozíciu a farby jedinému prehrávaču bez ďalšej kontroly.",
-        "Vynútim HDR export, aj keď je cieľ určený pre SDR.",
-        "Zmením iba kodek a predpokladám, že rozdiel v jase zmizne.",
-        "Skontrolujem nastavenia cieľového SDR exportu, scopes a krátky test exportu v rôznych prehrávačoch."
+        "Dorovnám farby podľa jediného prehrávača bez kontroly výstupu.",
+        "Zvolím HDR export bez ohľadu na požadovaný SDR cieľ.",
+        "Prekódujem obraz bez kontroly jeho farebnej interpretácie.",
+        "Overím SDR export, merania a krátky test vo viacerých prehrávačoch."
       ],
       "correct": 3,
       "explanation": "Odlišný monitor, prehrávač, interpretácia farebného priestoru alebo nastavenia exportu môžu zmeniť zobrazenie. Najprv preto over výstup a nie automaticky koriguj obraz podľa jediného prehrávača.",
@@ -387,13 +387,13 @@
       "category": "master",
       "question": "Po správnej transformácii LOG klipu do Rec.709 nameriaš stav uvedený v tabuľke. Zdroj ešte obsahuje detaily v svetlách. Klient chce prirodzený obraz bez kreatívneho looku. Ktorý postup rieši všetky zistené problémy?",
       "answers": [
-        "Upravím svetlá podľa Waveformu a vyváženie bielej podľa RGB Parade; saturáciu už nemusím kontrolovať.",
-        "Upravím svetlá podľa Waveformu, vyváženie bielej podľa RGB Parade a saturáciu podľa Vectorscopu; potom všetky merania znovu skontrolujem.",
-        "Upravím svetlá podľa Waveformu a znížim saturáciu podľa Vectorscopu; modrý nádych nezávisle neriešim.",
-        "Aplikujem ešte jednu normalizačnú LUT, potom upravím iba saturáciu podľa Vectorscopu."
+        "Podľa Waveformu upravím svetlá, podľa RGB Parade neutralitu; saturáciu ponechám aj napriek meraniu.",
+        "Podľa Waveformu upravím svetlá v zdroji, podľa RGB Parade neutralitu a podľa Vectorscopu saturáciu; výstup premeriam.",
+        "Podľa Waveformu upravím svetlá a podľa Vectorscopu saturáciu; modrý nádych karty ponechám.",
+        "Pridám druhú normalizačnú LUT, potom podľa Vectorscopu upravím saturáciu; ostatné merania nebudem riešiť."
       ],
       "correct": 1,
-      "explanation": "Každý scope odhaľuje iný druh problému. Waveform pomôže s rozložením jasu, RGB Parade s farebným nádychom neutrálnej plochy a Vectorscope s nadmernou saturáciou. Po úpravách treba výsledok znova skontrolovať, pretože zásahy sa môžu navzájom ovplyvňovať.",
+      "explanation": "Waveform pomôže so svetlami: ak transformácia orezáva detaily, treba pracovať s pôvodným zdrojom pred ňou alebo zmeniť jej mapovanie. RGB Parade pomôže napraviť modrý nádych neutrálnej plochy, Vectorscope nadmernú saturáciu. Všetky merania prekontroluj po úprave.",
       "source": "Prezentácia, sn. 31–40; Poznámky VII, časti 4 a 5; odvodená úloha.",
       "title": "Diagnostika troch meraní",
       "support": {
@@ -424,11 +424,11 @@
       "answers": [
         "Oba zdroje normalizujem LUT pre S-Log3, odlišnosti dorovnám úpravou expozície a saturácie.",
         "Na oba zdroje použijem najprv kreatívnu LUT pre Rec.709 a až potom ich príslušné technické LUT.",
-        "Každý zdroj normalizujem jeho technickou LUT, samostatne ho technicky skorigujem a až potom na oba použijem kreatívnu LUT s prípadným doladením.",
-        "Každý zdroj normalizujem správnou technickou LUT a ihneď aplikujem kreatívnu LUT; samostatnú korekciu vynechám, lebo rovnaká kreatívna LUT zjednotí aj expozíciu a vyváženie bielej."
+        "Každý zdroj technicky pripravím vhodnou transformáciou a korekciou do Rec.709; až na pripravené obrazy použijem spoločnú kreatívnu LUT.",
+        "Každý zdroj normalizujem jeho technickou LUT, ale samostatné ladenie vynechám, lebo rovnaká kreatívna LUT automaticky zjednotí expozíciu aj vyváženie bielej."
       ],
       "correct": 2,
-      "explanation": "LOG profily jednotlivých výrobcov používajú odlišné transformácie. Technická LUT musí zodpovedať vstupnému profilu. Po normalizácii a korekcii oboch záberov do spoločného cieľa je vhodné aplikovať kreatívny vzhľad navrhnutý pre tento cieľ.",
+      "explanation": "S-Log3 a V-Log vyžadujú príslušné technické transformácie. Korekcie možno vykonať aj pred technickou LUT, aby sa zachovali detaily. Oba obrazy treba pripraviť do spoločného cieľového priestoru a vzhľadu pred použitím kreatívnej LUT navrhnutej pre Rec.709.",
       "source": "Poznámky VII, časť 3 (príklady LOG profilov) a 5 (typy LUT, workflow); odvodená úloha.",
       "title": "Dve kamery a spoločný look"
     },

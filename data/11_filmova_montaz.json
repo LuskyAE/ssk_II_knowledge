@@ -2,7 +2,7 @@
   "id": "11",
   "title": "Filmová montáž",
   "description": "Vznik sovietskej filmovej montáže, Kulešovov efekt, kreatívna geografia a päť typov montáže podľa Ejzenštejna.",
-  "version": "2.0-pilot.1",
+  "version": "2.1.0",
   "questions": [
     {
       "id": "v2-11-A01",
@@ -79,10 +79,10 @@
       "category": "quiz",
       "question": "Čo znamená kreatívna geografia vo filmovej montáži?",
       "answers": [
-        "Presné zaznamenanie zemepisných súradníc všetkých miest natáčania.",
-        "Spojenie záberov z rôznych reálnych miest tak, aby film vytváral dojem spoločného alebo nadväzujúceho priestoru.",
-        "Povinnosť nakrútiť všetky zábery jednej scény na rovnakom mieste.",
-        "Striedanie geografických názvov v titulkoch bez zmeny strihovej skladby."
+        "Zostavenie presnej mapy reálnych lokalít pred nakrúcaním.",
+        "Spojenie rôznych reálnych miest do jedného filmového priestoru.",
+        "Zachovanie skutočného priestoru bez zmeny poradia záberov.",
+        "Striedanie súčasných akcií na dvoch odlišných miestach."
       ],
       "correct": 1,
       "explanation": "Vhodným spojením záberov z rozličných miest môže strihač vytvoriť priestor, ktorý v tejto podobe v skutočnosti neexistuje. Divák si jeho súvislosti vytvára pri sledovaní filmu.",
@@ -93,10 +93,10 @@
       "category": "quiz",
       "question": "Aká je hlavná myšlienka filmovej montáže v kontexte Kulešovových experimentov?",
       "answers": [
-        "Zábery sa musia usporiadať podľa času ich nakrútenia.",
-        "Montáž má význam iba pri dokumentovaní skutočného priestoru.",
-        "Z usporiadania a vzájomného pôsobenia záberov môže vzniknúť ďalší význam, ktorý jednotlivé zábery samy nevyjadrujú.",
-        "Každý záber musí samostatne a úplne vysvetliť myšlienku celej scény."
+        "Význam záberov je určený výlučne chronológiou ich nakrúcania.",
+        "Význam záberov je určený výlučne skutočnou polohou kamery.",
+        "Vzťah záberov môže vytvoriť význam, ktorý samostatne nevyjadrujú.",
+        "Každý záber musí samostatne vysvetliť myšlienku celej scény."
       ],
       "correct": 2,
       "explanation": "Filmový príbeh a jeho myšlienka nevznikajú iba z obsahu jednotlivých záberov. Ich výber, poradie a spojenie môžu vytvoriť nový význam, vzťah alebo emocionálny účinok.",
@@ -107,13 +107,13 @@
       "category": "quiz",
       "question": "Ktorý filmár rozpracoval teóriu piatich typov montáže (metrická, rytmická, výrazová, nadvýrazová a intelektuálna)?",
       "answers": [
-        "D. W. Griffith.",
+        "David Wark Griffith.",
         "Louis Lumière.",
         "Georges Méliès.",
-        "Sergej Ejzenštejn (Sergei Eisenstein)."
+        "Sergej Ejzenštejn."
       ],
       "correct": 3,
-      "explanation": "Ejzenštejn rozpracoval päť metód montáže od metrickej až po intelektuálnu. Nadväzoval na skúmanie výrazových možností strihu, ktoré rozvíjali aj Kulešov a ďalší filmári.",
+      "explanation": "Sergej Ejzenštejn (Sergei Eisenstein) rozpracoval päť metód montáže od metrickej až po intelektuálnu. Nadväzoval na skúmanie výrazových možností strihu, ktoré rozvíjali aj Kulešov a ďalší filmári.",
       "source": "Prezentácia, sn. 13–15; zošit, FilmMontage-01.jpg."
     },
     {
@@ -177,10 +177,10 @@
       "category": "quiz",
       "question": "Čo je hlavným cieľom intelektuálnej montáže (Intellectual Montage)?",
       "answers": [
-        "Vytvoriť novú myšlienku alebo význam prostredníctvom spojenia či kontrastu rôznych obrazov.",
-        "Stanoviť rovnakú dĺžku všetkých záberov.",
-        "Zabezpečiť, aby každá scéna zobrazovala jediný reálny priestor.",
-        "Prispôsobiť strih výhradne rytmu krokov postavy."
+        "Vytvoriť novú myšlienku zo spojenia alebo kontrastu obrazov.",
+        "Určiť dĺžky všetkých záberov podľa vopred stanovenej schémy.",
+        "Zjednotiť emocionálnu atmosféru záberov pomocou svetla a nálady.",
+        "Načasovať strihy podľa pohybu a diania vo vnútri záberov."
       ],
       "correct": 0,
       "explanation": "Intelektuálna montáž vytvára význam na základe vzťahu medzi obrazmi. Ich porovnanie alebo kontrast môže diváka viesť k pochopeniu abstraktnej myšlienky, ktorú žiaden záber samostatne úplne nevyjadruje.",
@@ -191,10 +191,10 @@
       "category": "quiz",
       "question": "Ktoré tvrdenie najlepšie rozlišuje hlavný zámer výrazovej a intelektuálnej montáže?",
       "answers": [
-        "Výrazová je založená na dĺžke záberov; intelektuálna na pohybe postáv.",
-        "Výrazová zdôrazňuje emocionálne ladenie; intelektuálna vytvára myšlienku zo vzťahu alebo kontrastu obrazov.",
-        "Výrazová používa iba detaily; intelektuálna iba celky.",
-        "Výrazová vyžaduje hudbu; intelektuálna vyžaduje úplné ticho."
+        "Výrazová zdôrazňuje dĺžku; intelektuálna predovšetkým pohyb v obraze.",
+        "Výrazová zdôrazňuje náladu; intelektuálna myšlienku zo spojenia obrazov.",
+        "Výrazová zdôrazňuje výlučne detaily; intelektuálna výlučne celky.",
+        "Výrazová zdôrazňuje hudbu; intelektuálna vyžaduje úplné ticho."
       ],
       "correct": 1,
       "explanation": "Rozdiel je najmä v dominantnom zámere: výrazová montáž vytvára emocionálnu atmosféru, intelektuálna smeruje k novej myšlienke. Emócia aj myšlienka však môžu vo filme pôsobiť súčasne.",
@@ -247,10 +247,10 @@
       "category": "practice",
       "question": "V oboch sekvenciách vidíme presne ten istý neutrálny detail tváre. Potom nasleduje odlišný obraz podľa schémy. Ktoré vysvetlenie možného účinku na diváka najlepšie zodpovedá Kulešovovmu efektu?",
       "answers": [
-        "Ak sa tvár nezmenila, vnímanie jej výrazu sa nemôže zmeniť.",
-        "V sekvencii I môže tvár pôsobiť radostne, v II znepokojene, pretože význam ovplyvňuje kontext ďalšieho záberu.",
-        "Rozdiel v dojme dokazuje, že herec zmenil výraz tváre.",
-        "Rozdiel v dojme vzniká výlučne z technickej kvality obrazu."
+        "Tvár musí pôsobiť rovnako, keďže jej pôvodný záber ostal nezmenený.",
+        "Dojem z rovnakej tváre sa môže meniť podľa nasledujúceho obrazu.",
+        "Rozdiel v dojme znamená, že herec musel zmeniť výraz tváre.",
+        "Rozdiel v dojme musí vzniknúť úpravou technickej kvality portrétu."
       ],
       "correct": 1,
       "explanation": "Kulešovov efekt vysvetľuje, prečo môže tá istá tvár pôsobiť rôzne v spojení s odlišným kontextom. Narodeninová torta môže navodiť dojem radosti, rozbitý telefón obáv. Nejde o zaručenú rovnakú reakciu všetkých divákov.",
@@ -347,10 +347,10 @@
       "category": "master",
       "question": "Žiak chce experimentálne overiť, či samotné spojenie záberov mení dojem z neutrálnej tváre. Ktorý postup umožní najlepšie porovnať vplyv obsahu druhého záberu bez toho, aby súčasne menil iné podstatné prvky?",
       "answers": [
-        "V oboch verziách použiť totožný záber tváre, rovnaké trvanie a rovnaký zvuk; zmeniť iba nasledujúci obraz a porovnať reakcie divákov.",
-        "V každej verzii použiť iný výraz herca a iný nasledujúci obraz.",
-        "V jednej verzii zmeniť nasledujúci obraz aj hudbu a zrýchliť všetky strihy.",
-        "V druhej verzii použiť rovnaký nasledujúci obraz, ale zmeniť výraz tváre aj jej osvetlenie."
+        "Zachovať totožnú tvár, trvanie aj zvuk; zmeniť iba nasledujúci obraz a porovnať reakcie.",
+        "Zachovať trvanie i zvuk; v každej verzii zmeniť výraz tváre aj nasledujúci obraz.",
+        "Zachovať pôvodnú tvár; spolu s nasledujúcim obrazom meniť hudbu aj tempo strihu.",
+        "Zachovať nasledujúci obraz a trvanie; zmeniť výraz tváre aj osvetlenie portrétu."
       ],
       "correct": 0,
       "explanation": "Pri porovnávacom pokuse sa má meniť iba skúmaný faktor: kontext nasledujúceho obrazu. Ak zmeníme aj výraz tváre, osvetlenie, rytmus či hudbu, nevieme rozdiel v dojme jednoznačne pripísať Kulešovovmu efektu.",

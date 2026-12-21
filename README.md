@@ -1,4 +1,4 @@
-# SSK II Knowledge v2.0.12 – témy 01 až 12
+# SSK II Knowledge v2.1.0 – témy 01 až 12
 
 Spoločný portál, 348 otázok a úloh:
 - 01 Video štandardy: 17 kvíz + 7 prax + 5 MASTER.
@@ -14,9 +14,21 @@ Spoločný portál, 348 otázok a úloh:
 - 11 Filmová montáž: 17 kvíz + 7 prax + 5 MASTER.
 - 12 Kamery: 17 kvíz + 7 prax + 5 MASTER.
 
-Téma 12 je nová, pripravená na učiteľskú kontrolu. Všetky zdrojové JSON
-tém 01 až 11 sú bitovo identické s verziou 2.0.11. Zachované sú aj
-identifikátory existujúcich otázok a lokálny pokrok.
+## Finálny obsahový audit v2.1.0
+
+Všetkých 348 otázok bolo redakčne preskúmaných. Obsahovo je upravených
+81 otázok (4 z nich nahradené novou úlohou v rovnakej téme a kategórii);
+58 získalo zdrojový odkaz (46 bez ďalšej zmeny). Všetky otázky majú zdroj.
+Zachovaných je 12 tém, pôvodné identifikátory otázok, režimy, štýl aj QR
+odkazy. Nadpis otázky v kvíze teraz používa neutrálny identifikátor.
+Predošlé výsledky sa automaticky neprepočítavajú; reset pokroku má význam
+vtedy, ak treba merať výkon výhradne po audite.
+
+Testy: `node test_logic.cjs` (vrátane 5 568 ciest voľby odpovede);
+`python audit_verify.py` (52 číselných a kombinačných kontrol).
+Oba testy úspešne prešli. Ide o simulovaný DOM, nie kontrolu vykreslenia
+v reálnom prehliadači. Pred prvým nasadením overiť mobil a desktop.
+Podrobný samostatný učiteľský protokol obsahuje register všetkých otázok a zmeny.
 
 ## Aktualizácia GitHub Pages
 

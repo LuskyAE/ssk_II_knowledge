@@ -2,7 +2,7 @@
   "id": "04",
   "title": "Kompresia videa",
   "description": "Kodeky, bezstratová a stratová kompresia, GOP, bitrate a praktické exporty.",
-  "version": "2.0-pilot.1",
+  "version": "2.1.0",
   "questions": [
     {
       "id": "v2-04-A01",
@@ -175,7 +175,7 @@
     {
       "id": "v2-04-A13",
       "category": "quiz",
-      "question": "Videá A a B majú rovnakú dĺžku. Video B má dvojnásobný priemerný celkový bitrate oproti videu A. Aká bude približná veľkosť súboru B v porovnaní so súborom A?",
+      "question": "Videá A a B majú rovnakú dĺžku. Video B má dvojnásobný priemerný celkový bitrate oproti videu A. Aká bude približná veľkosť súboru B v porovnaní s A, ak zanedbáš rozdiely v réžii kontajnera?",
       "answers": [
         "Polovičná.",
         "Štvornásobná.",
@@ -320,10 +320,10 @@
     {
       "id": "v2-04-B06",
       "category": "practice",
-      "question": "Tú istú športovú scénu exportuješ raz v 1080p pri 25 fps a druhýkrát v 4K UHD pri 50 fps. Kodek, priemerný video bitrate aj dĺžka sú rovnaké. Ktorý export má k dispozícii menej bitov na jeden pixel a snímku?",
+      "question": "Tú istú športovú scénu exportuješ raz v Full HD (1920 × 1080) pri 25 fps a druhýkrát v 4K UHD (3840 × 2160) pri 50 fps. Kodek, priemerný video bitrate aj dĺžka sú rovnaké. Ktorý export má k dispozícii priemerne menej bitov na jeden pixel a snímku?",
       "answers": [
-        "1080p pri 25 fps.",
-        "Oba majú na pixel a snímku rovnaký objem dát.",
+        "Full HD pri 25 fps.",
+        "Oba majú priemerne rovnaký počet bitov na pixel a snímku.",
         "4K UHD pri 50 fps.",
         "Nedá sa rozhodnúť, pretože nepoznáme dĺžku videozáznamu."
       ],

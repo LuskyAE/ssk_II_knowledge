@@ -2,7 +2,7 @@
   "id": "10",
   "title": "Techniky strihu",
   "description": "Princípy strihu, strihová skladba, strih o podobnosti, odbočenia, krížový a paralelný strih, Jump Cut, Smash Cut, Invisible Cut, J-Cut a L-Cut.",
-  "version": "2.0-pilot.1",
+  "version": "2.1.0",
   "questions": [
     {
       "id": "v2-10-A01",
@@ -51,10 +51,10 @@
       "category": "quiz",
       "question": "Ktorá otázka najlepšie vystihuje princíp ohniska záujmu (Eye Trace)?",
       "answers": [
-        "Sedia postavy na rovnakom mieste v miestnosti?",
-        "Posúva táto scéna príbeh ďalej?",
-        "Zodpovedá tempo strihov tempu scény?",
-        "Kam sa divák pozerá tesne pred strihom a kam ho vedie nasledujúci záber?"
+        "Kde sa vo fyzickom priestore scény nachádzajú postavy a predmety?",
+        "Čo nový záber pridáva k pochopeniu a posunu filmového príbehu?",
+        "Zodpovedá dĺžka záberov a frekvencia strihov tempu scény?",
+        "Kde na obraze je pohľad diváka pred strihom a kam prejde po ňom?"
       ],
       "correct": 3,
       "explanation": "Eye Trace zohľadňuje miesto na obrazovke, na ktoré sa sústreďuje pozornosť diváka, a jej prechod po strihu. Nejde priamo o fyzické rozmiestnenie postáv.",
@@ -121,13 +121,13 @@
       "category": "quiz",
       "question": "Čím je typický odbočujúci záber (Cut Away) z hľadiska strihovej skladby?",
       "answers": [
-        "Hlavná akcia sa dočasne preruší doplnkovým záberom a potom sa k nej obraz vráti.",
+        "Obraz hlavnej akcie sa dočasne nahradí doplnkovým záberom a potom sa k nej vráti.",
         "Dva rôzne obrazy sa postupne prekrývajú.",
         "Medzi dvoma zábermi sa zachová podobný tvar objektu.",
         "Zvuk nasledujúceho záberu začne pred zmenou obrazu."
       ],
       "correct": 0,
-      "explanation": "Cut Away je odbočenie od hlavného záberu a návrat k nemu. Môže ukázať reakciu, súvisiaci detail, spomienku alebo doplniť informáciu.",
+      "explanation": "Cut Away je obrazové odbočenie od hlavnej situácie a návrat k nej, nie nutne k presne tomu istému záberu. Môže ukázať reakciu, súvisiaci detail, spomienku alebo doplniť informáciu, pričom hlavná akcia či zvuk môžu ďalej pokračovať.",
       "source": "Prezentácia, sn. 24–25; zošit, TypesOfEditing-01.jpg."
     },
     {
@@ -149,10 +149,10 @@
       "category": "quiz",
       "question": "Podľa rozlíšenia v našom učive: aký je typický rozdiel medzi krížovým strihom (Cross Cut) a paralelným strihom (Parallel Editing)?",
       "answers": [
-        "Cross Cut spája iba zvuky; Parallel Editing iba obrazy.",
-        "Cross Cut sa používa pri jednej akcii; Parallel Editing vyžaduje rovnaký záber.",
-        "Cross Cut strieda súčasne prebiehajúce akcie na rôznych miestach; Parallel Editing môže spájať tematicky súvisiace akcie aj z odlišných časov.",
-        "Cross Cut vždy spomaľuje dej; Parallel Editing ho vždy zrýchľuje."
+        "Cross Cut spája tematické akcie z rôznych čias; Parallel Editing iba súčasné akcie.",
+        "Cross Cut prepája iba jednu akciu; Parallel Editing len postupné udalosti bez tematickej väzby.",
+        "Cross Cut strieda súčasné akcie na rôznych miestach; Parallel Editing môže spájať tematické akcie aj z rôznych časov.",
+        "Cross Cut prepája graficky podobné zábery; Parallel Editing vyžaduje rovnaký pohyb."
       ],
       "correct": 2,
       "explanation": "Podľa školského rozdelenia je pri Cross Cut dôležitá súčasnosť akcií na odlišných miestach. Parallel Editing môže vyjadrovať tematickú súvislosť aj bez súčasnosti. V praxi sa tieto názvy niekedy používajú aj širšie.",
@@ -177,8 +177,8 @@
       "category": "quiz",
       "question": "Čím sa vyznačuje úderný strih (Smash Cut) z hľadiska zamýšľaného účinku?",
       "answers": [
-        "Prudkou zmenou obrazu alebo situácie, ktorá má diváka prekvapiť či vytvoriť výrazný kontrast.",
-        "Ukrytím spoja medzi dvoma zábermi tak, aby nebol viditeľný.",
+        "Prudkou zmenou situácie pre prekvapenie alebo kontrast.",
+        "Zakrytím spoja, aby zábery pôsobili ako jeden súvislý obraz.",
         "Nadviazaním rovnakého pohybu z ďalšieho uhla bez skoku.",
         "Predĺžením zvuku pôvodného záberu pod nový obraz."
       ],
@@ -203,7 +203,7 @@
     {
       "id": "v2-10-A15",
       "category": "quiz",
-      "question": "Ktorá situácia opisuje L-strih (L-Cut)?",
+      "question": "Pri prechode zo záberu A na záber B: ktorá situácia opisuje L-strih (L-Cut)?",
       "answers": [
         "Obraz aj zvuk sa zmenia v rovnakom okamihu.",
         "Zvuk záberu B už počujeme, ale ešte vidíme záber A.",
@@ -217,7 +217,7 @@
     {
       "id": "v2-10-A16",
       "category": "quiz",
-      "question": "Ktorá situácia opisuje J-strih (J-Cut)?",
+      "question": "Pri prechode zo záberu A na záber B: ktorá situácia opisuje J-strih (J-Cut)?",
       "answers": [
         "Zvuk záberu A pokračuje po zmene obrazu na záber B.",
         "Zvuk aj obraz záberu B sa začnú súčasne.",
@@ -262,9 +262,9 @@
       "question": "V dokumente sa z detailu okrúhleho ciferníka prejde priamym strihom na rovnako veľké kruhové okno. Oba kruhy sú na rovnakom mieste v obraze. Cieľom je využiť ich vizuálnu podobnosť. Ktorú techniku strihač používa?",
       "answers": [
         "Audio Match Cut.",
-        "Jump Cut.",
+        "Skokový strih (Jump Cut).",
         "Grafický Match Cut.",
-        "Cross Cut."
+        "Krížový strih (Cross Cut)."
       ],
       "correct": 2,
       "explanation": "Ciferník a okno spája podobný tvar aj jeho umiestnenie v obraze. Ide o grafickú podobnosť, nie o podobnosť zvuku, časový skok ani striedanie dvoch akcií.",
@@ -275,10 +275,10 @@
       "category": "practice",
       "question": "Postava začne otvárať dvere v celku. Strih je urobený uprostred toho istého pohybu a v detaile ruka plynulo dokončí otvorenie. Žiadna fáza pohybu sa nevynechá ani nezopakuje. Ktorá technika je tu použitá na nadviazanie pohybu?",
       "answers": [
-        "Jump Cut.",
-        "Smash Cut.",
-        "Audio Match Cut.",
-        "Cutting on Action."
+        "Skokový strih (Jump Cut).",
+        "Úderný strih (Smash Cut).",
+        "Zvukový Match Cut.",
+        "Strih na pohyb (Cutting on Action)."
       ],
       "correct": 3,
       "explanation": "Cutting on Action spája dva pohľady v priebehu toho istého pohybu. V zadaní nie je viditeľný časový skok, takže nejde o Jump Cut.",
@@ -287,7 +287,7 @@
     {
       "id": "v2-10-B04",
       "category": "practice",
-      "question": "Počas rozhovoru strihač na chvíľu ukáže reakciu poslucháča a potom sa vráti k hovoriacemu. Ako označíme túto postupnosť hlavný záber – odbočenie – návrat?",
+      "question": "Počas súvislej repliky hovoriaceho a v tej istej miestnosti strihač na chvíľu ukáže reakciu poslucháča a potom sa vráti k hovoriacemu. Ako označíme túto postupnosť hlavný záber – odbočenie – návrat?",
       "answers": [
         "Cut Away.",
         "Cross Cut.",
@@ -345,7 +345,7 @@
     {
       "id": "v2-10-C01",
       "category": "master",
-      "question": "Režisér chce, aby divák cítil ľútosť a správne pochopil rozhodnutie postavy. Strihač vyberá zo štyroch verzií. Ktorá najlepšie rešpektuje poradie Murchových princípov podľa zistení v tabuľke?",
+      "question": "Režisér chce, aby divák cítil ľútosť a správne pochopil rozhodnutie postavy. Strihač vyberá zo štyroch verzií; všetky rovnako zachovávajú 2D a 3D priestor. Ktorá najlepšie rešpektuje poradie Murchových princípov podľa zistení v tabuľke?",
       "answers": [
         "Verzia A.",
         "Verzia B.",
@@ -412,7 +412,7 @@
     {
       "id": "v2-10-C03",
       "category": "master",
-      "question": "Reklama má spojiť záber lopty so záberom rovnako umiestneného kruhového loga výlučne na základe grafickej podobnosti. Zároveň sa má zvukový motív reklamy ozvať o 0,7 s skôr, než sa logo objaví. Ktorá kombinácia splní obe požiadavky?",
+      "question": "Reklama má spojiť záber lopty so záberom rovnako umiestneného kruhového loga výlučne na základe grafickej podobnosti. Zároveň sa má zvuk patriaci k nasledujúcemu záberu loga ozvať o 0,7 s skôr, než sa logo objaví. Ktorá kombinácia splní obe požiadavky?",
       "answers": [
         "Cutting on Action + L-Cut.",
         "Grafický Match Cut + L-Cut.",

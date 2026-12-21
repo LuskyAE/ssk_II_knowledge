@@ -2,7 +2,7 @@
   "id": "06",
   "title": "Farebné modely a vzorkovanie farieb",
   "description": "RGB, YUV/YCbCr, bitová hĺbka, chroma subsampling a výpočty.",
-  "version": "2.0-pilot.1",
+  "version": "2.1.0",
   "questions": [
     {
       "id": "v2-06-A01",
@@ -23,10 +23,10 @@
       "category": "quiz",
       "question": "Čo vyjadruje bitová hĺbka jedného farebného kanála?",
       "answers": [
-        "Počet farebných kanálov v obraze.",
-        "Počet bitov použitých na zápis jednej hodnoty daného kanála.",
-        "Počet pixelov horizontálne.",
-        "Počet farebných snímok za sekundu."
+        "Počet samostatných farebných kanálov v obraze.",
+        "Počet bitov na zápis jednej hodnoty daného kanála.",
+        "Počet vzoriek daného kanála v jednom riadku.",
+        "Celkový počet bitov všetkých pixelov snímky."
       ],
       "correct": 1,
       "explanation": "Bitová hĺbka určuje počet možných úrovní hodnoty kanála. Pri n bitoch je to 2 na n-tú rôznych hodnôt, ak sa využijú všetky kódy.",
@@ -99,7 +99,7 @@
         "Priehľadnosť obrazu."
       ],
       "correct": 2,
-      "explanation": "Y nesie jasovú informáciu. Samotné zobrazenie Y ako sivej škály ukáže svetlé a tmavé detaily scény.",
+      "explanation": "V digitálnom YCbCr ide presnejšie o luma zložku Y′, teda kódovanú jasovú informáciu, nie o priamo meranú fyzikálnu luminanciu. Zobrazenie samotnej Y′ ako sivej škály ukáže svetlé a tmavé detaily.",
       "source": "Prezentácia, sn. 10–12; zošit, s. 1; kvíz, otázky 2 a 4."
     },
     {
@@ -121,10 +121,10 @@
       "category": "quiz",
       "question": "Prečo sa pri videu často znižuje rozlíšenie farebných zložiek, ale jasová zložka sa ponecháva v plnom priestorovom rozlíšení?",
       "answers": [
-        "Ľudské oko je spravidla citlivejšie na jemné zmeny jasu než na jemné farebné detaily.",
-        "Ľudské oko je vždy citlivejšie na farbu než na jas.",
-        "Jasová zložka vôbec neovplyvňuje to, čo vidíme.",
-        "Farebné zložky obsahujú presne tie isté údaje ako jas."
+        "Zrak spravidla rozlišuje jemné zmeny jasu lepšie než jemné farebné detaily.",
+        "Zrak spravidla rozlišuje jemné farebné detaily lepšie než jemné zmeny jasu.",
+        "Pri podvzorkovaní stačí vzorkovať jas a farby možno jednoznačne obnoviť z neho.",
+        "Farebné vzorky vždy zaberajú viac bitov na vzorku než jasové vzorky."
       ],
       "correct": 0,
       "explanation": "V mnohých scénach je časť farebných detailov možné zredukovať s menším viditeľným dopadom. Jasové detaily zostávajú v plnom priestorovom rozlíšení pri samotnom podvzorkovaní.",
@@ -221,10 +221,10 @@
       "category": "quiz",
       "question": "Pri 4 : 2 : 0 má každá farebná zložka o 75 % menej vzoriek než pri 4 : 4 : 4. Čo presne tento údaj znamená?",
       "answers": [
-        "O 75 % sa vždy zmenší celý videosúbor.",
-        "Y stratí 75 % vzoriek a Cb aj Cr zostanú nezmenené.",
-        "Bitová hĺbka každého kanála sa zníži o 75 %.",
-        "Každá zložka Cb a Cr má štvrtinu pôvodného počtu vzoriek, Y ostáva v plnom rozlíšení."
+        "Celý komprimovaný videosúbor sa zmenší na štvrtinu pôvodnej veľkosti.",
+        "Len zložka Y má štvrtinu vzoriek, Cb a Cr sa nemenia.",
+        "Každá vzorka Cb a Cr má štvrtinu pôvodnej bitovej hĺbky.",
+        "Cb aj Cr majú štvrtinu vzoriek, Y sa nemení."
       ],
       "correct": 3,
       "explanation": "Zníži sa počet farebných vzoriek: polovica šírky krát polovica výšky = štvrtina. Nejde o stratu 75 % všetkých dát ani o merateľnú stratu 75 % vnímanej kvality.",
@@ -264,10 +264,10 @@
       "category": "practice",
       "question": "Pri kontrole videa má modré logo a červené pozadie v určitom mieste rovnakú hodnotu Y, ale odlišné Cb a Cr. Zobrazíš iba jasovú zložku Y ako sivú škálu. Ako budú tieto miesta vyzerať?",
       "answers": [
-        "Modré miesto bude vždy tmavšie.",
-        "Červené miesto bude vždy svetlejšie.",
-        "Budú mať rovnaký odtieň sivej, hoci v plnofarebnom obraze sa líšia.",
-        "V sivej škále zostane zachovaná modrá aj červená farba."
+        "Modré miesto bude mať tmavší odtieň sivej.",
+        "Červené miesto bude mať tmavší odtieň sivej.",
+        "Obe miesta budú mať rovnaký odtieň sivej.",
+        "Obe miesta si ponechajú pôvodný farebný odtieň."
       ],
       "correct": 2,
       "explanation": "Pri zobrazení iba Y sa farebné rozdiely Cb a Cr nepoužijú. Miesta s rovnakou hodnotou Y preto v takejto sivej škále vyzerajú rovnako svetlé.",
@@ -387,7 +387,7 @@
     {
       "id": "v2-06-C02",
       "category": "master",
-      "question": "Dve kamery majú rovnaké rozlíšenie a fps. A sníma v 8-bitovom 4 : 2 : 2, B v 10-bitovom 4 : 2 : 0. Ktoré tvrdenie správne porovnáva priestorové farebné vzorky, počet možných hodnôt jednej vzorky a priemerné bity na pixel bez ďalšej kompresie alebo dopĺňania bitov?",
+      "question": "Dve kamery majú rovnaké rozlíšenie a fps. A sníma v 8-bitovom 4 : 2 : 2, B v 10-bitovom 4 : 2 : 0. Ktoré tvrdenie správne porovnáva priestorové farebné vzorky, počet možných kódových hodnôt jednej vzorky pri plnom rozsahu a priemerné bity na pixel bez ďalšej kompresie alebo dopĺňania bitov?",
       "answers": [
         "A má menej farebných vzoriek (16 bitov/pixel); B má viac úrovní na vzorku (15 bitov/pixel).",
         "A má viac farebných vzoriek (16 bitov/pixel); B má viac úrovní na vzorku (15 bitov/pixel).",
@@ -457,7 +457,7 @@
     {
       "id": "v2-06-C04",
       "category": "master",
-      "question": "Na testovacom obraze sa striedajú dva riadky odlišnej farby A a B, ale jas Y je všade rovnaký. Každý riadok má rovnakú farbu po celej šírke. V zjednodušenom modeli podvzorkovania spriemeruješ farebné vzorky v každej skupine. Ktoré vzorkovanie lepšie zachová rozdiel medzi riadkami a ako sa porovná počet farebných vzoriek?",
+      "question": "Na testovacom obraze sa striedajú riadky farby A a B podľa tabuľky, ale jas Y je všade rovnaký. Každý riadok má rovnakú farbu po celej šírke. V zjednodušenom modeli podvzorkovania spriemeruješ farebné vzorky v každej skupine. Ktoré vzorkovanie lepšie zachová rozdiel medzi riadkami a ako sa porovná počet farebných vzoriek?",
       "answers": [
         "4 : 2 : 0 lepšie zachová rozdiel medzi riadkami; obe vzorkovania majú rovnaký počet farebných vzoriek.",
         "4 : 1 : 1 lepšie zachová rozdiel medzi riadkami; má dvojnásobok farebných vzoriek.",
