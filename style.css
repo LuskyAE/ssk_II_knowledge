@@ -35,3 +35,12 @@ main{flex:1;max-width:1120px;width:100%;margin:auto;padding:39px clamp(16px,4vw,
 .topic-card .mode-arrow{flex:none;color:var(--practice)}
 .topic-back{display:inline-block}
 @media(max-width:720px){.topic-grid{grid-template-columns:1fr}}
+
+/* Téma 03 – schematický podklad k tvarom pixelov, rovnaká výška a mierka. */
+.pixel-shapes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;gap:8px;max-width:380px;margin:6px auto}
+.pixel-example{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:0;font-size:13px;color:var(--muted)}
+.pixel-form{display:block;height:clamp(36px,10vw,62px);background:var(--practice-bg);border:2px solid var(--practice);flex:none}
+.pixel-form-0{aspect-ratio:1/1}
+.pixel-form-1{aspect-ratio:1.55/1}
+.pixel-form-2{aspect-ratio:.63/1}
+@media(min-width:950px){.topic-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}

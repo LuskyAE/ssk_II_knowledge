@@ -1,7 +1,7 @@
 /* Spúšťanie: node test_logic.cjs. Testuje aplikačnú logiku s minimálnym DOM modelom,
    nie skutočný vzhľad v prehliadači. */
 const vm=require('vm'),fs=require('fs'),path=require('path'),assert=require('node:assert/strict');
-const root=__dirname,banks=['01_video_standardy.json','02_frame_rate.json'].map(f=>JSON.parse(fs.readFileSync(path.join(root,'data',f)))),html=fs.readFileSync(path.join(root,'index.html'),'utf8'),js=fs.readFileSync(path.join(root,'app.js'),'utf8'),data=fs.readFileSync(path.join(root,'data/topics.js'),'utf8');
+const root=__dirname,banks=['01_video_standardy.json','02_frame_rate.json','03_aspect_ratio.json'].map(f=>JSON.parse(fs.readFileSync(path.join(root,'data',f)))),html=fs.readFileSync(path.join(root,'index.html'),'utf8'),js=fs.readFileSync(path.join(root,'app.js'),'utf8'),data=fs.readFileSync(path.join(root,'data/topics.js'),'utf8');
 class Element{
  constructor(tag='div'){this.tagName=tag;this.children=[];this._text='';this.className='';this.hidden=false;this.disabled=false;this.attrs={};this.dataset={};this.style={setProperty:(name,val)=>{this.style[name]=val}};this.classList={contains:name=>this.className.split(/\s+/).includes(name),add:name=>{if(!this.classList.contains(name))this.className=(this.className+' '+name).trim()},toggle:(name,force)=>{if(force??!this.classList.contains(name))this.classList.add(name);else this.className=this.className.split(/\s+/).filter(x=>x!==name).join(' ')}}}
  append(...nodes){for(const n of nodes){if(n.tagName==='#fragment')this.children.push(...n.children);else this.children.push(typeof n==='string'?new TextNode(n):n)}}
@@ -14,13 +14,14 @@ function sandbox(search='?tema=01'){
  const c={document:doc,window:{scrollTo(){}},location:{search},URLSearchParams,localStorage:{getItem:k=>memory[k]??null,setItem:(k,v)=>memory[k]=v},confirm:()=>true,matchMedia:()=>({matches:false}),console,Math};
  vm.createContext(c);vm.runInContext(data,c);vm.runInContext(js,c);return {elements,c}
 }
-function checkRun(env,bank,id,wrongFirst=false){const e=env.elements;let mode=e.modeCards.children.find(x=>x.dataset.mode===id);assert(mode);mode.onclick();const count=bank.questions.filter(q=>q.category===id).length;for(let i=0;i<count;i++){const q=bank.questions.find(q=>q.question===e.question.textContent);assert(q&&q.category===id);let chosen=wrongFirst&&i===0?(q.correct+1)%4:q.correct;const answer=e.answers.children.find(x=>x.children[1].textContent===q.answers[chosen]);assert(answer);answer.onclick();assert.equal(e.answers.children.filter(x=>x.classList.contains('good')).length,1);assert.equal(e.answers.children.filter(x=>x.classList.contains('bad')).length,wrongFirst&&i===0?1:0);assert(e.feedback.textContent.includes(q.explanation));assert(!e.next.hidden);e.next.onclick()}assert(!e.result.hidden);assert.equal(e.resultCount.textContent,(count-(wrongFirst?1:0))+' / '+count+' správne');return count}
+function checkRun(env,bank,id,wrongFirst=false){const e=env.elements;let mode=e.modeCards.children.find(x=>x.dataset.mode===id);assert(mode);mode.onclick();const count=bank.questions.filter(q=>q.category===id).length;for(let i=0;i<count;i++){const q=bank.questions.find(q=>q.question===e.question.textContent);assert(q&&q.category===id);if(q.visual==='pixel-shapes'){assert.equal(e.support.children[0].getAttribute('aria-label'),q.alt);assert.equal(e.support.children[0].children[0].children.length,3)}if(q.support){assert(e.support.children.some(x=>x.tagName==='table'))}let chosen=wrongFirst&&i===0?(q.correct+1)%4:q.correct;const answer=e.answers.children.find(x=>x.children[1].textContent===q.answers[chosen]);assert(answer);answer.onclick();assert.equal(e.answers.children.filter(x=>x.classList.contains('good')).length,1);assert.equal(e.answers.children.filter(x=>x.classList.contains('bad')).length,wrongFirst&&i===0?1:0);assert(e.feedback.textContent.includes(q.explanation));assert(!e.next.hidden);e.next.onclick()}assert(!e.result.hidden);assert.equal(e.resultCount.textContent,(count-(wrongFirst?1:0))+' / '+count+' správne');return count}
 const portal=sandbox('');
 assert(!portal.elements.portal.hidden);
-assert.equal(portal.elements.topicCards.children.length,2);
-assert.deepEqual(portal.elements.topicCards.children.map(a=>a.getAttribute('href')),['?tema=01','?tema=02']);
+assert.equal(portal.elements.topicCards.children.length,3);
+assert.deepEqual(portal.elements.topicCards.children.map(a=>a.getAttribute('href')),['?tema=01','?tema=02','?tema=03']);
 assert(portal.elements.topicCards.children[0].textContent.includes(banks[0].title));
 assert(portal.elements.topicCards.children[1].textContent.includes(banks[1].title));
+assert(portal.elements.topicCards.children[2].textContent.includes(banks[2].title));
 let count=0;
 for(const bank of banks){
  const search='?tema='+bank.id;
@@ -45,9 +46,10 @@ assert.equal(sandbox('?tema=01').elements.overallCount.textContent,'29 / 29');
 assert.equal(sandbox('?tema=02').elements.overallCount.textContent,'29 / 29');
 let env=sandbox('?tema=01');env.elements.resetProgress.onclick();assert.equal(env.elements.overallCount.textContent,'0 / 29');assert(!env.elements.masterBadge.classList.contains('earned'));
 assert.equal(sandbox('?tema=02').elements.overallCount.textContent,'29 / 29');
-assert(!sandbox('?tema=03').elements.unavailable.hidden);
+assert.equal(sandbox('?tema=03').elements.overallCount.textContent,'29 / 29');
+assert(!sandbox('?tema=04').elements.unavailable.hidden);
 assert(!sandbox('?tema=99').elements.unavailable.hidden);
 assert(!sandbox('?tema=').elements.portal.hidden);
 const vmData={window:{}};vm.createContext(vmData);vm.runInContext(data,vmData);
 assert.equal(JSON.stringify(vmData.window.SSK_TOPICS),JSON.stringify(banks));
-console.log('PASS:',count,'questions across 2 chapters; portal links, direct QR routes, data integrity, shuffled answers, feedback, retry, scoring, MASTER, independent stored progress, theme, exit, reset, invalid routes.');
+console.log('PASS:',count,'questions across 3 chapters; portal links, direct QR routes, data integrity, shuffled answers, feedback, retry, scoring, MASTER, independent stored progress, theme, exit, reset, invalid routes.');
