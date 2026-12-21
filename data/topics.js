@@ -1395,5 +1395,567 @@ window.SSK_TOPICS = [
         }
       }
     ]
+  },
+  {
+    "id": "04",
+    "title": "Kompresia videa",
+    "description": "Kodeky, bezstratová a stratová kompresia, GOP, bitrate a praktické exporty.",
+    "version": "2.0-pilot.1",
+    "questions": [
+      {
+        "id": "v2-04-A01",
+        "category": "quiz",
+        "question": "Prečo sa pri distribúcii videa využíva kompresia?",
+        "answers": [
+          "Aby video zabralo menej miesta a dalo sa ľahšie prenášať.",
+          "Aby sa pri každom exporte zvýšilo rozlíšenie videa.",
+          "Aby video automaticky získalo vyššiu snímkovú frekvenciu.",
+          "Aby sa zmenila dĺžka videa bez zmeny jeho obsahu."
+        ],
+        "correct": 0,
+        "explanation": "Kompresia znižuje objem dát. Menšie súbory šetria úložisko a jednoduchšie sa prenášajú; vhodne nastavená kompresia pomáha plynulému prehrávaniu.",
+        "source": "Prezentácia, sn. 2–3; zošit, s. 1."
+      },
+      {
+        "id": "v2-04-A02",
+        "category": "quiz",
+        "question": "Akú funkciu má video kodek pri exporte a prehrávaní videa?",
+        "answers": [
+          "Pri exporte určuje iba názov a príponu súboru.",
+          "Pri exporte dáta kóduje a pri prehrávaní ich dekóduje.",
+          "Pri prehrávaní mení obsah videa na jednotlivé zvukové stopy.",
+          "Pri exporte určuje iba pomer strán a pri prehrávaní jeho rozlíšenie."
+        ],
+        "correct": 1,
+        "explanation": "Kodek je softvérový alebo hardvérový nástroj na kódovanie a dekódovanie dát. Pri kompresii umožňuje ich úspornejší zápis.",
+        "source": "Prezentácia, sn. 6–9; zošit, s. 1; kvíz V, otázka 1 (A aj B)."
+      },
+      {
+        "id": "v2-04-A03",
+        "category": "quiz",
+        "question": "Čo platí o bezstratovej kompresii?",
+        "answers": [
+          "Po dekódovaní sa obnovia iba viditeľné detaily obrazu.",
+          "Pôvodné dáta sa dajú obnoviť len pri dostatočne vysokej snímkovej frekvencii.",
+          "Po dekódovaní možno presne obnoviť pôvodné dáta.",
+          "Časť pôvodných dát sa pri kódovaní nenávratne odstráni."
+        ],
+        "correct": 2,
+        "explanation": "Bezstratová kompresia zapisuje informácie úspornejšie bez ich straty. Po dekódovaní sa pôvodné dáta obnovia presne.",
+        "source": "Prezentácia, sn. 10–11; zošit, s. 1; kvíz V, 3a (A aj B)."
+      },
+      {
+        "id": "v2-04-A04",
+        "category": "quiz",
+        "question": "Čo sa deje s pôvodnými dátami pri stratovej kompresii?",
+        "answers": [
+          "Všetky údaje sa zachovajú a mení sa iba názov súboru.",
+          "Vynechané údaje sa vždy presne obnovia pri použití správneho kodeku.",
+          "Dáta sa pri dekódovaní nahradia presnou kópiou z nekomprimovaného originálu.",
+          "Časť údajov sa zmení alebo vynechá a nedá sa presne obnoviť."
+        ],
+        "correct": 3,
+        "explanation": "Stratová kompresia umožňuje dosiahnuť menší súbor za cenu straty časti informácií. Pri silnej kompresii sa môžu objaviť viditeľné bloky a strata detailov.",
+        "source": "Prezentácia, sn. 10, 14–15; zošit, s. 2; kvíz V, 3a (B)."
+      },
+      {
+        "id": "v2-04-A05",
+        "category": "quiz",
+        "question": "Čím sa vyznačuje intraframe (priestorové) kódovanie?",
+        "answers": [
+          "Každá snímka sa kóduje samostatne.",
+          "Každá snímka sa kóduje podľa nasledujúcej snímky.",
+          "Kódujú sa iba rozdiely medzi všetkými snímkami videa.",
+          "Každá snímka sa musí rozdeliť na dve polia."
+        ],
+        "correct": 0,
+        "explanation": "Intraframe využíva informácie v rámci jednej snímky. Na jej dekódovanie nie sú potrebné iné obrazové snímky. Môže byť stratové aj bezstratové.",
+        "source": "Prezentácia, sn. 12, 29; zošit, s. 1; kvíz V, 3b (A aj B)."
+      },
+      {
+        "id": "v2-04-A06",
+        "category": "quiz",
+        "question": "Čím sa vyznačuje interframe (časové) kódovanie?",
+        "answers": [
+          "Využíva iba údaje z aktuálnej snímky.",
+          "Využíva podobnosť medzi snímkami videa.",
+          "Znižuje veľkosť videa tým, že vždy odstráni každú druhú snímku.",
+          "Využíva iba zmeny hlasitosti zvukovej stopy."
+        ],
+        "correct": 1,
+        "explanation": "Interframe kódovanie využíva už známe informácie z referenčných snímok. Nemusí opakovane zapisovať všetky podobné časti obrazu.",
+        "source": "Prezentácia, sn. 16, 29; zošit, s. 2; kvíz V, 3f (B)."
+      },
+      {
+        "id": "v2-04-A07",
+        "category": "quiz",
+        "question": "Čo označuje skratka GOP (Group of Pictures)?",
+        "answers": [
+          "Skupinu zvukových stôp.",
+          "Skupinu pixelov jedného riadka.",
+          "Skupinu obrazových snímok.",
+          "Skupinu samostatných videosúborov."
+        ],
+        "correct": 2,
+        "explanation": "GOP je skupina snímok. Môže obsahovať napríklad I, P a B snímky; jej dĺžka závisí od nastavení kódovania.",
+        "source": "Prezentácia, sn. 16, 28; zošit, s. 2; kvíz V, 3f (A), 3e (B)."
+      },
+      {
+        "id": "v2-04-A08",
+        "category": "quiz",
+        "question": "Ktoré tvrdenie správne opisuje I-frame?",
+        "answers": [
+          "Na dekódovanie musí použiť predchádzajúcu P-frame.",
+          "Na dekódovanie musí použiť snímku pred sebou aj za sebou.",
+          "Obsahuje iba rozdiel medzi dvoma inými snímkami.",
+          "Na jej dekódovanie nie je potrebná iná obrazová snímka."
+        ],
+        "correct": 3,
+        "explanation": "I-frame je snímka kódovaná samostatne. To neznamená, že je nekomprimovaná alebo vždy bezstratová.",
+        "source": "Prezentácia, sn. 12, 28; zošit, s. 2; kvíz V, otázka 4 (A aj B)."
+      },
+      {
+        "id": "v2-04-A09",
+        "category": "quiz",
+        "question": "Ktorý opis zodpovedá P-frame v základnej schéme z učiva?",
+        "answers": [
+          "Pri predikcii využíva predchádzajúcu referenčnú snímku.",
+          "Kóduje sa nezávisle od ostatných snímok.",
+          "Predikuje sa výlučne z nasledujúcej snímky.",
+          "Predikuje sa výlučne z dvoch nasledujúcich snímok."
+        ],
+        "correct": 0,
+        "explanation": "P-frame využíva predikciu z referenčnej snímky; v našej základnej schéme leží referencia pred ňou v poradí prehrávania. Kódovať sa môže aj rozdiel oproti predpovedi.",
+        "source": "Prezentácia, sn. 28; zošit, s. 2; kvíz V, otázka 4 (A aj B)."
+      },
+      {
+        "id": "v2-04-A10",
+        "category": "quiz",
+        "question": "Čím sa vyznačuje B-frame v základnej schéme z učiva?",
+        "answers": [
+          "Pri predikcii používa výlučne predchádzajúcu referenčnú snímku.",
+          "Môže využiť referencie pred sebou aj za sebou v poradí prehrávania.",
+          "Pri predikcii používa výlučne nasledujúcu referenčnú snímku.",
+          "Kóduje sa nezávisle od ostatných snímok."
+        ],
+        "correct": 1,
+        "explanation": "B-frame môže využiť obojstrannú predikciu. Referenčné snímky sa musia dekódovať včas, aj keď ich poradie prehrávania je odlišné.",
+        "source": "Prezentácia, sn. 28; zošit, s. 2; kvíz V, otázka 4 (A aj B)."
+      },
+      {
+        "id": "v2-04-A11",
+        "category": "quiz",
+        "question": "Kóder našiel podobný blok v referenčnej snímke na inom mieste. Predpoveď však nie je úplne presná. Ktorá kombinácia údajov umožňuje využiť podobnosť aj opraviť rozdiel?",
+        "answers": [
+          "Odkaz na referenciu a posun, bez údaja o nepresnosti.",
+          "Iba rozdiel, bez určenia referencie a posunu.",
+          "Odkaz na referenciu, údaj o posune a prípadný rozdiel oproti predpovedi.",
+          "Odkaz na referenciu a rozdiel, bez informácie o posune."
+        ],
+        "correct": 2,
+        "explanation": "Kóder hľadá podobné oblasti, zohľadňuje ich posun a podľa potreby uloží aj rozdiel, aby sa aktuálny blok dal zrekonštruovať.",
+        "source": "Prezentácia, sn. 19–27."
+      },
+      {
+        "id": "v2-04-A12",
+        "category": "quiz",
+        "question": "Čo vyjadruje bitrate videa udávaný napríklad v Mbps?",
+        "answers": [
+          "Počet obrazových snímok za sekundu.",
+          "Počet pixelov v jednej snímke.",
+          "Veľkosť celého súboru v megabajtoch.",
+          "Množstvo bitov prenesených alebo uložených za sekundu."
+        ],
+        "correct": 3,
+        "explanation": "Mbps znamená megabit za sekundu. Bitrate je dátový tok, nie rozlíšenie, fps ani celková veľkosť súboru.",
+        "source": "Prezentácia, sn. 33; zošit, s. 3; kvíz V, 3g (A aj B)."
+      },
+      {
+        "id": "v2-04-A13",
+        "category": "quiz",
+        "question": "Dve videá majú rovnakú dĺžku. Aké bude pri zanedbaní réžie kontajnera video s dvojnásobným priemerným celkovým bitrate?",
+        "answers": [
+          "Približne dvojnásobne veľké.",
+          "Približne polovične veľké.",
+          "Rovnako veľké.",
+          "Približne štyrikrát väčšie."
+        ],
+        "correct": 0,
+        "explanation": "Objem uložených dát je priemerný dátový tok krát čas. Pri rovnakej dĺžke teda dvojnásobný celkový bitrate znamená dvojnásobný objem dát.",
+        "source": "Prezentácia, sn. 33, 36; zošit, s. 3; kvíz V, 3d (B)."
+      },
+      {
+        "id": "v2-04-A14",
+        "category": "quiz",
+        "question": "Čo je charakteristické pre režim CBR (Constant Bitrate)?",
+        "answers": [
+          "Dátový tok sa zámerne výrazne mení podľa náročnosti scén.",
+          "Kóder sa snaží držať približne rovnaký dátový tok.",
+          "Snímková frekvencia sa mení podľa náročnosti scén.",
+          "Každá snímka sa musí kódovať samostatne."
+        ],
+        "correct": 1,
+        "explanation": "CBR je režim s konštantným cieľovým dátovým tokom. V praxi nemusia mať všetky jednotlivé snímky rovnaký počet bitov.",
+        "source": "Prezentácia, sn. 34; zošit, s. 3; kvíz V, otázka 2 (B)."
+      },
+      {
+        "id": "v2-04-A15",
+        "category": "quiz",
+        "question": "Čo je charakteristické pre režim VBR (Variable Bitrate)?",
+        "answers": [
+          "Kóder sa snaží držať rovnaký dátový tok bez ohľadu na scénu.",
+          "Video vždy mení rozlíšenie, keď sa v zábere objaví pohyb.",
+          "Dátový tok sa môže prispôsobovať náročnosti scén.",
+          "Zvuková stopa sa vždy uloží bez kompresie."
+        ],
+        "correct": 2,
+        "explanation": "VBR umožňuje použiť menej dát pre jednoduchú scénu a viac pre zložitú. Výslednú veľkosť určuje najmä priemerný celkový bitrate a dĺžka.",
+        "source": "Prezentácia, sn. 34; zošit, s. 3; kvíz V, otázka 2 (A)."
+      },
+      {
+        "id": "v2-04-A16",
+        "category": "quiz",
+        "question": "Ktorá kombinácia zmien spravidla zvyšuje potrebný bitrate pri porovnateľnej kvalite a rovnakom kodeku?",
+        "answers": [
+          "Nižšie rozlíšenie, nižšie fps a menej pohybu.",
+          "Nižšie rozlíšenie, nižšie fps a rovnaký obsah scény.",
+          "Rovnaké rozlíšenie, rovnaké fps a jednoduchšia statická scéna.",
+          "Vyššie rozlíšenie, vyššie fps a náročnejší pohyb v obraze."
+        ],
+        "correct": 3,
+        "explanation": "Vyššie rozlíšenie a fps znamenajú viac obrazových dát a pohyb, detaily alebo šum môžu sťažiť kompresiu. Potrebný bitrate ovplyvňuje aj kodek a jeho nastavenia.",
+        "source": "Prezentácia, sn. 35; zošit, s. 3; kvíz V, 3d, 3e (A), 3c (B)."
+      },
+      {
+        "id": "v2-04-A17",
+        "category": "quiz",
+        "question": "Ktorý kodek je v tabuľke v pracovnom zošite zaradený medzi distribučné kodeky pre bežný finálny export a prehrávanie?",
+        "answers": [
+          "H.264 / AVC",
+          "FFV1",
+          "Apple ProRes",
+          "AVC-Intra"
+        ],
+        "correct": 0,
+        "explanation": "H.264 / AVC je v zošite uvedený ako bežný distribučný kodek. FFV1 je bezstratové archivačné riešenie; ProRes a AVC-Intra sú uvedené pri produkcii a postprodukcii.",
+        "source": "Zošit, s. 5 – výber kodeku podľa účelu."
+      },
+      {
+        "id": "v2-04-B01",
+        "category": "practice",
+        "question": "Exportuješ reportáž s dlhými statickými rozhovormi a krátkymi športovými zábermi. Chceš, aby náročnejšie scény mohli dostať viac dát a jednoduchšie menej. Čo nastavíš?",
+        "answers": [
+          "CBR s rovnakým cieľovým tokom pre celý klip.",
+          "VBR s vhodným cieľovým priemerným bitrate.",
+          "Pevnú snímkovú frekvenciu namiesto nastavenia bitrate.",
+          "Zmenu pomeru strán namiesto nastavenia bitrate."
+        ],
+        "correct": 1,
+        "explanation": "VBR dovoľuje prerozdeliť dátový tok podľa náročnosti scény. Pri rovnakom priemernom bitrate môže takto efektívnejšie využívať dostupný objem dát.",
+        "source": "Prezentácia, sn. 34–35; zošit, s. 3; aplikácia na reportáž.",
+        "title": "Export reportáže"
+      },
+      {
+        "id": "v2-04-B02",
+        "category": "practice",
+        "question": "Technik pripravuje prenos pre zariadenie, ktoré vyžaduje približne stály cieľový dátový tok 6 Mbps. Ktorý režim je určený práve na takúto požiadavku?",
+        "answers": [
+          "VBR s priemerom 6 Mbps, bez obmedzenia maxima.",
+          "VBR s maximom 6 Mbps, ale bez požiadavky na stály tok.",
+          "CBR s cieľovým bitrate 6 Mbps.",
+          "Nastavenie fps na 6 snímok za sekundu."
+        ],
+        "correct": 2,
+        "explanation": "CBR sa snaží udržiavať približne stály tok na nastavenej hodnote. Pri VBR môže tok počas videa kolísať. Dátový tok je niečo iné než fps.",
+        "source": "Prezentácia, sn. 34; zošit, s. 3; aplikácia na prenos.",
+        "title": "Prenos s pevným dátovým tokom"
+      },
+      {
+        "id": "v2-04-B03",
+        "category": "practice",
+        "question": "Digitalizuješ vzácny školský videoarchív. Po dekódovaní sa musia presne obnoviť všetky zaznamenané obrazové dáta a chceš pritom využiť kompresiu. Ktorý z uvedených kodekov podľa tabuľky v zošite vyberieš?",
+        "answers": [
+          "H.264 / AVC v bežnom stratovom exporte.",
+          "Apple ProRes v bežnom stratovom produkčnom exporte.",
+          "VP9 v bežnom stratovom exporte.",
+          "FFV1."
+        ],
+        "correct": 3,
+        "explanation": "FFV1 je v tabuľke uvedený ako bezstratový archivačný kodek. Zadané stratové distribučné a produkčné režimy nezaručujú presné obnovenie pôvodných dát.",
+        "source": "Zošit, s. 5; prezentácia, sn. 10–11; aplikácia na archív.",
+        "title": "Zachovanie archívneho záznamu"
+      },
+      {
+        "id": "v2-04-B04",
+        "category": "practice",
+        "question": "Školský portál povoľuje súbor najviac 90 MB. Tvoje video trvá 2 minúty a 24 sekúnd. Aký najvyšší priemerný video bitrate môžeš nastaviť v zjednodušenom výpočte bez audia a réžie kontajnera? Počítaj 1 MB = 8 Mb.",
+        "answers": [
+          "5 Mbps.",
+          "0,625 Mbps.",
+          "7,2 Mbps.",
+          "6 Mbps."
+        ],
+        "correct": 0,
+        "explanation": "Video trvá 2 × 60 + 24 = 144 s. Limit je 90 × 8 = 720 Mb. Maximálny priemer je 720 ÷ 144 = 5 Mbps. Pri skutočnom exporte treba vyhradiť priestor pre zvuk a réžiu.",
+        "source": "Prezentácia, sn. 36; zošit, s. 3; nový príklad podľa kvízu V, otázka 5.",
+        "title": "Limit veľkosti súboru"
+      },
+      {
+        "id": "v2-04-B05",
+        "category": "practice",
+        "question": "Exportovaná animácia bez zvuku trvá 2 minúty a 30 sekúnd. Priemerný video bitrate je 6,4 Mbps. Akú veľkosť súboru odhadneš bez réžie kontajnera? Počítaj 1 MB = 8 Mb.",
+        "answers": [
+          "96 MB.",
+          "120 MB.",
+          "960 MB.",
+          "40 MB."
+        ],
+        "correct": 1,
+        "explanation": "Dĺžka je 150 s. Objem dát je 6,4 × 150 = 960 Mb. Po vydelení ôsmimi dostaneme 120 MB.",
+        "source": "Prezentácia, sn. 33, 36; zošit, s. 3; obrátený výpočet.",
+        "title": "Odhad veľkosti exportu"
+      },
+      {
+        "id": "v2-04-B06",
+        "category": "practice",
+        "question": "Tú istú športovú scénu exportuješ raz v 1080p pri 25 fps a druhýkrát v 4K UHD pri 50 fps. Kodek, priemerný video bitrate aj dĺžka sú rovnaké. Ktorý export má k dispozícii menej bitov na jeden pixel a snímku?",
+        "answers": [
+          "1080p pri 25 fps.",
+          "Oba majú na pixel a snímku rovnaký objem dát.",
+          "4K UHD pri 50 fps.",
+          "Nedá sa rozhodnúť, pretože nepoznáme dĺžku videozáznamu."
+        ],
+        "correct": 2,
+        "explanation": "Pri rovnakom dátovom toku obsahuje 4K UHD štyrikrát viac pixelov na snímku a pri 50 fps aj dvojnásobný počet snímok za sekundu. Priemerne tak pripadá na pixel a snímku menej bitov, čo môže náročnejší export obmedzovať.",
+        "source": "Prezentácia, sn. 33, 35; aplikácia rozlíšenia a fps z tém 01–02.",
+        "title": "Športové video pri rovnakom bitrate"
+      },
+      {
+        "id": "v2-04-B07",
+        "category": "practice",
+        "question": "Pri strihaní potrebuješ ľahko pristupovať k jednotlivým snímkam. Klient povoľuje väčšie pracovné súbory. Ktorý princíp kódovania najlepšie zodpovedá požiadavke, aby na dekódovanie snímky neboli potrebné iné obrazové snímky?",
+        "answers": [
+          "Interframe – snímky využívajú časové referencie.",
+          "VBR – dátový tok sa prispôsobuje scénam.",
+          "CBR – kóder sa snaží držať rovnaký dátový tok.",
+          "Intraframe – každá snímka kódovaná samostatne."
+        ],
+        "correct": 3,
+        "explanation": "Intraframe umožňuje dekódovať snímku bez rekonštrukcie iných obrazových snímok. Je preto typickým vhodným riešením pre strih, hoci môže viesť k väčším súborom. CBR a VBR riešia tok dát, nie závislosti snímok.",
+        "source": "Prezentácia, sn. 12, 29; zošit, s. 5; aplikácia na strih.",
+        "title": "Pracovné video pre strih"
+      },
+      {
+        "id": "v2-04-C01",
+        "category": "master",
+        "question": "Klient vyžaduje video do 75 MB. Dĺžka je 96 s, audio má 256 kbps a 3 MB musíš ponechať ako rezervu na réžiu kontajnera. Ktorý NAJVYŠŠÍ z ponúkaných priemerných video bitrate sa zmestí do limitu? Počítaj 1 MB = 8 Mb a 1000 kbps = 1 Mbps.",
+        "answers": [
+          "5,7 Mbps.",
+          "5,8 Mbps.",
+          "6,0 Mbps.",
+          "5,5 Mbps."
+        ],
+        "correct": 0,
+        "explanation": "Po rezerve ostáva 72 MB = 576 Mb. Celkový priemerný tok pre video a audio môže byť 576 ÷ 96 = 6 Mbps. Audio zaberie 0,256 Mbps, pre obraz tak ostane najviac 5,744 Mbps. Najvyššia ponúkaná hodnota pod limitom je 5,7 Mbps.",
+        "source": "Prezentácia, sn. 33–36; zošit, s. 3–4; odvodená úloha.",
+        "title": "Export na hranici dátového limitu",
+        "support": {
+          "headers": [
+            "Parameter",
+            "Hodnota"
+          ],
+          "rows": [
+            [
+              "Limit súboru",
+              "75 MB"
+            ],
+            [
+              "Dĺžka",
+              "96 s"
+            ],
+            [
+              "Audio",
+              "256 kbps"
+            ],
+            [
+              "Rezerva",
+              "3 MB"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-04-C02",
+        "category": "master",
+        "question": "V zjednodušenej postupnosti snímok sa poškodili dáta P3. Všetky ostatné zakódované dáta sú nepoškodené. Každá predikovaná snímka potrebuje všetky uvedené referencie správne dekódované. Ktoré ďalšie snímky sa preto nedajú presne obnoviť? Poškodené dáta nenahrádzame.",
+        "answers": [
+          "I0, B1 a B2.",
+          "B1, B2, B4, B5 a P6.",
+          "B4, B5 a P6; B1 a B2 zostanú v poriadku.",
+          "B1, B2, B4, B5, I7 a P8."
+        ],
+        "correct": 1,
+        "explanation": "B1 a B2 používajú P3, ktorá nasleduje v poradí prehrávania. P6 používa P3, a preto tiež nie je správne obnoviteľná. B4 a B5 používajú P3 aj P6. I0 a I7 sú samostatné a P8 používa nepoškodenú I7, preto ich porucha P3 v tomto modeli neovplyvní.",
+        "source": "Prezentácia, sn. 16, 23–28; zošit, s. 2; zjednodušený model závislostí (odvodená úloha).",
+        "title": "Poškodená referenčná snímka",
+        "support": {
+          "headers": [
+            "Snímka (poradie prehrávania)",
+            "Potrebné referencie"
+          ],
+          "rows": [
+            [
+              "I0",
+              "Žiadne"
+            ],
+            [
+              "B1, B2",
+              "I0 a P3"
+            ],
+            [
+              "P3 (poškodená)",
+              "I0"
+            ],
+            [
+              "B4, B5",
+              "P3 a P6"
+            ],
+            [
+              "P6",
+              "P3"
+            ],
+            [
+              "I7",
+              "Žiadne"
+            ],
+            [
+              "P8",
+              "I7"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-04-C03",
+        "category": "master",
+        "question": "Video má 24 fps a trvá presne jednu minútu. Každá skupina GOP má 12 snímok podľa tabuľky, skupiny sú rovnaké. Aký video bitrate a objem obrazových dát dostaneš? Počítaj 1000 KB = 1 MB a 1 MB = 8 Mb, bez audia a réžie.",
+        "answers": [
+          "8,8 Mbps; 66 MB.",
+          "2,2 Mbps; 16,5 MB.",
+          "17,6 Mbps; 132 MB.",
+          "17,6 Mbps; 264 MB."
+        ],
+        "correct": 2,
+        "explanation": "Jedna skupina zaberie 600 + 3 × 100 + 8 × 25 = 1100 KB. Pri 24 fps a 12 snímkach v skupine sú to 2 skupiny za sekundu, teda 2200 KB/s = 2,2 MB/s = 17,6 Mbps. Za 60 s vznikne 2,2 × 60 = 132 MB. Veľkosti snímok sú tu zámerne zjednodušené.",
+        "source": "Prezentácia, sn. 16, 28, 33, 36; zošit, s. 1–3; odvodená úloha.",
+        "title": "Dátový tok z veľkosti GOP",
+        "support": {
+          "headers": [
+            "Typ snímky",
+            "Počet v GOP",
+            "Veľkosť jednej"
+          ],
+          "rows": [
+            [
+              "I",
+              "1",
+              "600 KB"
+            ],
+            [
+              "P",
+              "3",
+              "100 KB"
+            ],
+            [
+              "B",
+              "8",
+              "25 KB"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-04-C04",
+        "category": "master",
+        "question": "Dvojminútová reportáž má limit 120 MB vrátane rezervy 3 MB. Audio má počas celého videa 200 kbps. Prvých 40 sekúnd je akčných a musí mať priemerný video bitrate 12 Mbps. Aký najvyšší priemerný video bitrate môže mať zvyšných 80 sekúnd? Počítaj 1 MB = 8 Mb a 1000 kbps = 1 Mbps.",
+        "answers": [
+          "6,0 Mbps.",
+          "7,6 Mbps.",
+          "5,7 Mbps.",
+          "5,4 Mbps."
+        ],
+        "correct": 3,
+        "explanation": "Po odpočítaní rezervy ostáva 117 MB = 936 Mb. Audio spotrebuje 0,2 × 120 = 24 Mb. Video má k dispozícii 912 Mb. Akčná časť spotrebuje 12 × 40 = 480 Mb, zostane 432 Mb. Pre zvyšných 80 s je maximum 432 ÷ 80 = 5,4 Mbps. Pri VBR rozhoduje časovo vážený priemer.",
+        "source": "Prezentácia, sn. 33–36; zošit, s. 3–4; odvodená úloha.",
+        "title": "Dátový rozpočet pre VBR",
+        "support": {
+          "headers": [
+            "Parameter",
+            "Hodnota"
+          ],
+          "rows": [
+            [
+              "Celkový limit",
+              "120 MB"
+            ],
+            [
+              "Rezerva",
+              "3 MB"
+            ],
+            [
+              "Audio",
+              "200 kbps"
+            ],
+            [
+              "Akčná časť",
+              "40 s / 12 Mbps"
+            ],
+            [
+              "Zvyšok reportáže",
+              "80 s / ? Mbps"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-04-C05",
+        "category": "master",
+        "question": "Klient chce dvojminútové SDR športové video s aspoň 50 fps a čo najvyšším rozlíšením. Limit súboru je 120 MB, audio má 192 kbps a rezerva na kontajner je 3 MB. Vyber z predvolieb podľa tabuľky v zošite tak, aby boli splnené všetky požiadavky. Počítaj 1 MB = 8 Mb a 1000 kbps = 1 Mbps.",
+        "answers": [
+          "720p / 60 fps / 7,5 Mbps.",
+          "1080p / 60 fps / 12 Mbps.",
+          "1080p / 30 fps / 8 Mbps.",
+          "720p / 30 fps / 5 Mbps."
+        ],
+        "correct": 0,
+        "explanation": "1080p pri 60 fps by zabralo (12 + 0,192) × 120 ÷ 8 + 3 = 185,88 MB, čo je nad limitom. 720p pri 60 fps vyjde na (7,5 + 0,192) × 120 ÷ 8 + 3 = 118,38 MB a zachová aspoň 50 fps. Obe predvoľby pri 30 fps nespĺňajú požiadavku na pohyb.",
+        "source": "Zošit, s. 4 – tabuľka odporúčaného video bitrate pre SDR; prezentácia, sn. 33–36; odvodená úloha.",
+        "title": "Športové video s obmedzenou veľkosťou",
+        "support": {
+          "headers": [
+            "Predvoľba",
+            "Priemerný video bitrate"
+          ],
+          "rows": [
+            [
+              "1080p / 60 fps",
+              "12 Mbps"
+            ],
+            [
+              "1080p / 30 fps",
+              "8 Mbps"
+            ],
+            [
+              "720p / 60 fps",
+              "7,5 Mbps"
+            ],
+            [
+              "720p / 30 fps",
+              "5 Mbps"
+            ]
+          ]
+        }
+      }
+    ]
   }
 ];
