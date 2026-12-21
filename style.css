@@ -56,3 +56,33 @@ main{flex:1;max-width:1120px;width:100%;margin:auto;padding:39px clamp(16px,4vw,
 .luma .chroma-cell:nth-child(4n){background:#edf0f3}
 .cb .chroma-cell{background:#77badc}.cb .chroma-cell:nth-child(2){background:#4582b8}
 .cr .chroma-cell{background:#e5a19c}.cr .chroma-cell:nth-child(2){background:#c96d72}
+
+/* Téma 09 – originálne didaktické schémy veľkostí záberov a osi 180°. */
+.shot-framing-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:480px;margin:auto}
+.shot-framing-item{min-width:0;text-align:center}
+.shot-frame{position:relative;overflow:hidden;aspect-ratio:16/9;background:linear-gradient(to bottom,#d8e6e9 0 74%,#b1bfc5 74%);border:1px solid #6c8492;border-radius:4px}
+.shot-frame-label{display:block;font-size:13px;margin:4px 0 0}
+.sf-person{position:absolute;top:5%;left:50%;transform:translateX(-50%);height:var(--sf-h);width:var(--sf-w)}
+.sf-frame-0{--sf-h:180%;--sf-w:30.4%}
+.sf-frame-1{--sf-h:88%;--sf-w:14.85%}
+.sf-frame-2{--sf-h:128%;--sf-w:21.6%}
+.sf-frame-3{--sf-h:310%;--sf-w:52.3%}
+.sf-person span{position:absolute;display:block}
+.sf-head{left:34%;top:0;width:32%;height:14%;border-radius:46%;background:#c78d70;z-index:3;box-shadow:inset 0 3px #634b45}
+.sf-neck{left:42%;top:12%;width:16%;height:7%;background:#c78d70}
+.sf-torso{left:24%;top:18%;width:52%;height:34%;border-radius:16% 16% 8% 8%;background:#457b79;z-index:2;border-bottom:1px solid #234c50}
+.sf-arm-l,.sf-arm-r{top:20%;width:14%;height:35%;border-radius:50px;background:linear-gradient(#457b79 0 45%,#c78d70 45%)}
+.sf-arm-l{left:12%;transform:rotate(8deg);transform-origin:top}.sf-arm-r{right:12%;transform:rotate(-8deg);transform-origin:top}
+.sf-leg-l,.sf-leg-r{top:51%;height:45%;width:23%;border-radius:0 0 8% 8%;background:linear-gradient(to bottom,#35485d 0 50%,#708090 50% 52%,#35485d 52%)}
+.sf-leg-l{left:25%}.sf-leg-r{right:25%}
+.sf-foot-l,.sf-foot-r{top:95%;height:5%;width:30%;border-radius:2px;background:#23303c}
+.sf-foot-l{left:18%}.sf-foot-r{right:18%}
+.shot-axis-diagram{position:relative;max-width:480px;aspect-ratio:16/9;margin:auto;border:1px solid #6c8492;border-radius:6px;overflow:hidden;background:linear-gradient(to bottom,#e0e9ef 0 50%,#c7dce2 50%);color:#152d3c}
+.shot-axis-line{position:absolute;top:50%;left:5%;width:90%;border-top:2px dashed #416378}
+.shot-axis-text{position:absolute;top:50%;left:50%;transform:translate(-50%,-145%);font-size:clamp(10px,2.4vw,14px);font-weight:750;background:#e0e9ef;padding:1px 5px}
+.shot-axis-person{position:absolute;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:11%;aspect-ratio:1;border:2px solid #244e60;border-radius:50%;background:#f8f6ea;font-size:clamp(11px,3vw,16px);font-weight:800;z-index:2}
+.actor-x{left:34%}.actor-y{left:66%}
+.shot-axis-camera{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;width:12%;aspect-ratio:1.55;border:1px solid #183a4a;background:#41677b;color:white;border-radius:4px;font-size:clamp(10px,2.8vw,15px);font-weight:800;box-shadow:0 1px 0 #183a4a}
+.shot-axis-camera.cam-a{left:20%;top:79%}.shot-axis-camera.cam-b{left:20%;top:21%}
+.shot-axis-camera.cam-c{left:80%;top:79%}.shot-axis-camera.cam-d{left:80%;top:21%}
+.shot-axis-camera.cam-k{left:50%;top:83%;background:#273c53}

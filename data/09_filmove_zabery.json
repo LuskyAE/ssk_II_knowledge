@@ -1,0 +1,503 @@
+{
+  "id": "09",
+  "title": "Filmové zábery",
+  "description": "Veľkosti a funkcie záberov, kamerové uhly, pohyb kamery, kompozícia a pravidlo 180°.",
+  "version": "2.0-pilot.1",
+  "questions": [
+    {
+      "id": "v2-09-A01",
+      "category": "quiz",
+      "question": "Čo je filmový záber podľa učiva?",
+      "answers": [
+        "Najmenšia dynamická jednotka filmu, z ktorej sa skladajú scény.",
+        "Jediná statická obrazová snímka (frame).",
+        "Celá scéna vytvorená vždy z viacerých záberov.",
+        "Výhradne prechod medzi dvoma scénami."
+      ],
+      "correct": 0,
+      "explanation": "Záber je súvislá obrazová jednotka filmu. Jednotlivé snímky tvoria záber a zábery sa spájajú do scén. Význam záberu môže byť ovplyvnený jeho spojením s ďalšími zábermi.",
+      "source": "Prezentácia, sn. 3; zošit, FilmShots-01.jpg; kvíz, otázka 3."
+    },
+    {
+      "id": "v2-09-A02",
+      "category": "quiz",
+      "question": "Ktorý záber sa podľa školského rozdelenia zameriava na veľmi malú časť objektu, napríklad na jediný prsteň alebo oko?",
+      "answers": [
+        "Veľký detail (BCU).",
+        "Extrémny detail (ECU).",
+        "Polodetail (MCU).",
+        "Polocelok (MS)."
+      ],
+      "correct": 1,
+      "explanation": "Extrémny detail (Extreme Close-Up) upriamuje pozornosť na drobnú časť predmetu alebo postavy. Môže prezradiť dôležitý detail alebo zdôrazniť emóciu. Veľký detail zasa zobrazuje tvár veľmi zblízka.",
+      "source": "Prezentácia, sn. 4–6; Filmové zábery.docx, Extrémny detail a Veľký detail; zošit, FilmShots-01.jpg a -08.jpg; kvíz, otázka 4."
+    },
+    {
+      "id": "v2-09-A03",
+      "category": "quiz",
+      "question": "Ktoré tvrdenie správne porovnáva detail (CU) a polodetail (MCU) pri zobrazení postavy?",
+      "answers": [
+        "CU zobrazuje celú postavu; MCU predovšetkým krajinu.",
+        "CU musí byť nakrútený z podhľadu; MCU z nadhľadu.",
+        "CU sústreďuje pozornosť na tvár a reakciu; MCU ukazuje aj väčšiu časť hornej časti tela a okolia.",
+        "CU a MCU sa líšia výlučne počtom postáv v zábere."
+      ],
+      "correct": 2,
+      "explanation": "Detail (Close-Up) sústreďuje pozornosť najmä na tvár alebo dôležitý detail. Polodetail (Medium Close-Up) zvyčajne ukazuje tvár a väčšiu časť hornej časti tela, čo dáva viac kontextu. Oba sa používajú aj pri dialógu.",
+      "source": "Prezentácia, sn. 7–9; Filmové zábery.docx, Detail a Polodetail; zošit, FilmShots-01.jpg a -08.jpg; kvíz, otázka 4."
+    },
+    {
+      "id": "v2-09-A04",
+      "category": "quiz",
+      "question": "Ktoré priradenie veľkostí záberov k zobrazeniu stojacej postavy je podľa učiva správne?",
+      "answers": [
+        "MS: po kolená; MLS: celá postava; LS: približne po pás.",
+        "MS: celá postava; MLS: približne po pás; LS: po kolená.",
+        "MS: približne po pás; MLS: celá postava; LS: po kolená.",
+        "MS: približne po pás; MLS: približne po kolená; LS: celá postava."
+      ],
+      "correct": 3,
+      "explanation": "Polocelok (MS) zobrazuje postavu približne do polovice tela. Americký záber (MLS) siaha približne ku kolenám; celok (LS) ukazuje celú postavu aj jej prostredie.",
+      "source": "Prezentácia, sn. 11, 13, 15; zošit, FilmShots-02.jpg a -08.jpg; kvíz, otázka 4."
+    },
+    {
+      "id": "v2-09-A05",
+      "category": "quiz",
+      "question": "Čo odlišuje extrémny celok (ELS/EWS) od celku (LS) pri zobrazení tej istej postavy?",
+      "answers": [
+        "V extrémnom celku dominuje rozsiahle prostredie a postava môže byť veľmi malá; v celku je celá postava výraznejšia.",
+        "V extrémnom celku je viditeľná iba tvár; v celku sú viditeľné iba oči.",
+        "V extrémnom celku je vždy jedna postava; celok musí obsahovať tri.",
+        "Rozdiel medzi nimi určuje výlučne to, či sa kamera pohybuje."
+      ],
+      "correct": 0,
+      "explanation": "Extrémny celok (Extreme Long/Wide Shot) kladie dôraz na priestor a rozsah prostredia. Celok ukazuje celú postavu a jej konanie v prostredí; úlohu tu hrá aj mizanscéna, čiže usporiadanie prvkov scény.",
+      "source": "Prezentácia, sn. 15, 18; Filmové zábery.docx, Extrémny celok; zošit, FilmShots-02.jpg a -08.jpg."
+    },
+    {
+      "id": "v2-09-A06",
+      "category": "quiz",
+      "question": "Čo určujú označenia Single Shot, Two Shot a Three Shot v školskom rozdelení?",
+      "answers": [
+        "Sú to tri presné veľkosti záberu: detail, polocelok a celok.",
+        "Počet postáv zobrazených v zábere: jedna, dve alebo tri.",
+        "Sú to tri typy pohybu kamery pri dialógu.",
+        "Počet samostatných kamier, ktoré musia nakrúcať scénu."
+      ],
+      "correct": 1,
+      "explanation": "Single Shot zobrazuje jednu postavu, Two Shot dve a Three Shot tri. Ide o počet postáv v obraze, nie o počet kamier ani presnú veľkosť rámovania.",
+      "source": "Prezentácia, sn. 21; zošit, FilmShots-03.jpg a -09.jpg; kvíz, otázka 4."
+    },
+    {
+      "id": "v2-09-A07",
+      "category": "quiz",
+      "question": "Ktoré tvrdenie správne rozlišuje funkciu úvodného záberu (Establishing Shot) a hlavného záberu (Master Shot)?",
+      "answers": [
+        "Úvodný záber je vždy detail; hlavný záber musí byť letecký.",
+        "Úvodný záber zachytáva celú hlavnú akciu; hlavný záber iba predstavuje miesto.",
+        "Úvodný záber predstavuje miesto novej scény; hlavný záber zachytáva hlavnú akciu a slúži ako základ pre striedanie s ďalšími zábermi.",
+        "Úvodný aj hlavný záber sa určujú výlučne podľa počtu postáv."
+      ],
+      "correct": 2,
+      "explanation": "Establishing Shot pomáha divákovi zorientovať sa v priestore; často je to celok, extrémny celok alebo letecký záber. Master Shot zachytáva hlavnú akciu a možno ho pri strihu kombinovať s doplnkovými zábermi. Jeden záber môže plniť obe funkcie.",
+      "source": "Prezentácia, sn. 22, 24–25; zošit, FilmShots-03.jpg a -09.jpg; kvíz, otázka 4."
+    },
+    {
+      "id": "v2-09-A08",
+      "category": "quiz",
+      "question": "Čo je charakteristické pre záber cez rameno (Over-the-Shoulder, OTS)?",
+      "answers": [
+        "Kamera ukazuje svet presne z očí postavy bez jej viditeľného ramena.",
+        "Kamera musí byť umiestnená priamo kolmo nad postavami.",
+        "Postava musí byť v obraze zobrazená celá aj s budovou v pozadí.",
+        "V popredí vidíme časť ramena alebo hlavy jednej postavy a za ňou druhú postavu."
+      ],
+      "correct": 3,
+      "explanation": "OTS sa často používa pri dialógu. Časť jednej postavy v popredí vytvára priestorový a emocionálny vzťah k druhej. Pri striedaní protizáberov treba sledovať pravidlo 180°.",
+      "source": "Prezentácia, sn. 23; zošit, FilmShots-03.jpg a -09.jpg; kvíz, otázka 4."
+    },
+    {
+      "id": "v2-09-A09",
+      "category": "quiz",
+      "question": "Ktoré priradenie kamerových uhlov k polohe a smeru pohľadu kamery je správne?",
+      "answers": [
+        "Low Angle: kamera pozerá zdola nahor; High Angle: zhora nadol; Eye Level: z úrovne očí.",
+        "Low Angle: zhora nadol; High Angle: z úrovne očí; Eye Level: zdola nahor.",
+        "Low Angle: z úrovne očí; High Angle: zdola nahor; Eye Level: zhora nadol.",
+        "Low Angle: kamera má šikmý horizont; High Angle: pohľad z očí postavy; Eye Level: letecký záber."
+      ],
+      "correct": 0,
+      "explanation": "Podhľad (Low Angle) môže zvýrazniť silu či výšku, nadhľad (High Angle) môže postavu oslabiť a priamy záber (Eye Level) z úrovne očí často pôsobí neutrálne. Účinok vždy závisí aj od kontextu.",
+      "source": "Prezentácia, sn. 28–30; zošit, FilmShots-04.jpg a -10.jpg; kvíz, otázka 5."
+    },
+    {
+      "id": "v2-09-A10",
+      "category": "quiz",
+      "question": "Ako sa líši žabia a vtáčia perspektíva pri zobrazení stojacej postavy?",
+      "answers": [
+        "Žabia perspektíva je pohľad zhora; vtáčia perspektíva je pohľad veľmi nízko od zeme.",
+        "Žabia perspektíva je pohľad z veľmi nízkej polohy smerom nahor; vtáčia perspektíva je pohľad z výrazne vyššej polohy smerom nadol.",
+        "Obe perspektívy vyžadujú horizont vo výške očí človeka.",
+        "Žabia perspektíva je vždy záber z prvej osoby; vtáčia je vždy naklonený záber."
+      ],
+      "correct": 1,
+      "explanation": "Worm’s-Eye View zdôrazňuje pohľad od zeme nahor. Bird’s-Eye View poskytuje pohľad z výšky nad situáciou. Špecifický záber kolmo zhora sa v zošite označuje Overhead. Letecký záber môže využívať vtáčiu perspektívu.",
+      "source": "Prezentácia, sn. 24, 32–33; zošit, FilmShots-04.jpg a -10.jpg; kvíz, otázky 4–5."
+    },
+    {
+      "id": "v2-09-A11",
+      "category": "quiz",
+      "question": "Ktoré priradenie dvoch odlišných spôsobov zobrazenia je správne?",
+      "answers": [
+        "POV zobrazuje naklonený horizont; Canted Angle presne to, čo vidí postava.",
+        "POV je výhradne letecký záber; Canted Angle vyžaduje kameru v úrovni očí.",
+        "POV napodobňuje pohľad postavy; Canted Angle využíva naklonený obrazový horizont.",
+        "POV musí obsahovať rameno druhej postavy; Canted Angle je vždy zhora."
+      ],
+      "correct": 2,
+      "explanation": "Point of View (POV) ukazuje dianie z pohľadu postavy, akoby sa divák pozeral jej očami. Canted/Dutch Angle je naklonený záber, ktorý môže vyjadrovať neistotu alebo dezorientáciu.",
+      "source": "Prezentácia, sn. 31, 34; zošit, FilmShots-04.jpg a -10.jpg; kvíz, otázka 5."
+    },
+    {
+      "id": "v2-09-A12",
+      "category": "quiz",
+      "question": "Aký je rozdiel medzi statickým záberom a optickým zoomom pri kamere na pevnom statíve?",
+      "answers": [
+        "Statický záber posúva kameru dopredu; zoom otočí kameru do strany.",
+        "Statický záber mení ohniskovú vzdialenosť; zoom ju ponechá rovnakú.",
+        "Pri oboch sa musí kamera fyzicky priblížiť k objektu.",
+        "Pri statickom zábere zostáva nastavenie polohy, smeru a ohniskovej vzdialenosti rovnaké; pri optickom zoome sa mení ohnisková vzdialenosť bez presunu kamery."
+      ],
+      "correct": 3,
+      "explanation": "Statický záber má pevnú polohu, smer a nastavenie rámovania; postavy sa v ňom môžu pohybovať. Optický zoom mení ohniskovú vzdialenosť objektívu a zorný uhol bez premiestnenia kamery. Digitálny zoom je výrez a zväčšenie obrazu a môže znížiť kvalitu.",
+      "source": "Prezentácia, sn. 37–41; zošit, FilmShots-05.jpg."
+    },
+    {
+      "id": "v2-09-A13",
+      "category": "quiz",
+      "question": "Ako sa líšia pohyby Pan a Tilt, ak je kamera na pevnom statíve?",
+      "answers": [
+        "Pan otáča kameru doľava alebo doprava; Tilt otáča kameru nahor alebo nadol.",
+        "Pan posúva celý statív doprava; Tilt posúva celý statív vyššie.",
+        "Pan otáča kameru okolo osi objektívu; Tilt mení ohniskovú vzdialenosť.",
+        "Pan posúva kameru dopredu; Tilt posúva kameru dozadu."
+      ],
+      "correct": 0,
+      "explanation": "Pri Pan (panoramatický pohyb) sa kamera otáča vodorovne okolo pevného bodu. Tilt (náklon) je zvislé otáčanie. Veľmi rýchly Pan s pohybovým rozmazaním sa označuje Whip Pan.",
+      "source": "Prezentácia, sn. 42–47; zošit, FilmShots-05.jpg až -06.jpg."
+    },
+    {
+      "id": "v2-09-A14",
+      "category": "quiz",
+      "question": "Ktoré priradenie skutočných presunov kamery v priestore je správne podľa použitej terminológie?",
+      "answers": [
+        "Truck: dopredu/dozadu; Dolly: do strán; Crane/Pedestal: otáčanie na mieste.",
+        "Truck: do strán; Dolly: dopredu/dozadu; Crane/Pedestal: pohyb hore/dole.",
+        "Truck: hore/dole; Dolly: optický zoom; Crane/Pedestal: do strán.",
+        "Truck: otáčanie do strán; Dolly: otáčanie hore/dole; Crane/Pedestal: zmena zaostrenia."
+      ],
+      "correct": 1,
+      "explanation": "V školských podkladoch Truck znamená bočný posun, Dolly jazdu dopredu alebo dozadu a Crane/Pedestal zmenu výšky kamery. Na rozdiel od Pan a Tilt sa mení jej poloha v priestore.",
+      "source": "Prezentácia, sn. 48–51 a 57–59; zošit, FilmShots-05.jpg až -06.jpg."
+    },
+    {
+      "id": "v2-09-A15",
+      "category": "quiz",
+      "question": "Čo v učive znamená Dolly Push In a Dolly Pull Out?",
+      "answers": [
+        "Push In je optické priblíženie; Pull Out je digitálne oddialenie bez pohybu kamery.",
+        "Push In je jazda od objektu; Pull Out je jazda k objektu.",
+        "Push In je jazda kamery k objektu; Pull Out je jazda kamery od objektu.",
+        "Push In je náklon kamery nahor; Pull Out je náklon nadol."
+      ],
+      "correct": 2,
+      "explanation": "Push In znamená fyzické priblíženie kamery k objektu, čo môže sústrediť pozornosť na postavu. Pull Out znamená fyzické vzdialenie a môže postupne odhaliť viac priestoru.",
+      "source": "Prezentácia, sn. 51, 53; zošit, FilmShots-05.jpg."
+    },
+    {
+      "id": "v2-09-A16",
+      "category": "quiz",
+      "question": "Ktorá skupina správne priraďuje štyri ďalšie postupy k tomu, čo sa pri nich mení?",
+      "answers": [
+        "Arc = zaostrenie; Roll = bočný posun; Handheld = pevný statív; Rack Focus = obchádzanie objektu.",
+        "Arc = naklonenie horizontu; Roll = optický zoom; Handheld = zmena zaostrenia; Rack Focus = jazda dopredu.",
+        "Arc = zvislé otáčanie; Roll = jazda dozadu; Handheld = automatické priblíženie; Rack Focus = zmena výšky kamery.",
+        "Arc = pohyb po oblúku okolo objektu; Roll = otáčanie okolo osi objektívu; Handheld = snímanie z ruky; Rack Focus = preostrenie medzi objektmi."
+      ],
+      "correct": 3,
+      "explanation": "Arc obchádza objekt po oblúku, Roll otáča obraz okolo pozdĺžnej osi kamery, Handheld znamená ručné snímanie a Rack Focus presúva pozornosť preostrením medzi rôznymi vzdialenosťami. Preostrenie nie je fyzický presun kamery.",
+      "source": "Prezentácia, sn. 60–64 (ukážky); zošit, FilmShots-06.jpg a -09.jpg."
+    },
+    {
+      "id": "v2-09-A17",
+      "category": "quiz",
+      "question": "Čo je hlavným cieľom filmovej kompozície?",
+      "answers": [
+        "Usporiadať vizuálne prvky v obraze tak, aby usmerňovali pozornosť diváka, vytvárali atmosféru a podporovali príbeh.",
+        "Vždy umiestniť všetky postavy do geometrického stredu obrazu.",
+        "Určiť výlučne veľkosť záberu a počet postáv bez ohľadu na ich usporiadanie.",
+        "Zabezpečiť, aby bolo celé pozadie na každom zábere rovnako ostré."
+      ],
+      "correct": 0,
+      "explanation": "Filmová kompozícia je usporiadanie prvkov obrazu. Pravidlo tretín, symetria, kontrast, vodiace čiary, negatívny priestor a ďalšie techniky môžu zlepšiť čitateľnosť a podporiť zamýšľaný účinok.",
+      "source": "Zošit, FilmShots-06.jpg až -07.jpg – Kompozícia vo filme."
+    },
+    {
+      "id": "v2-09-B01",
+      "category": "practice",
+      "question": "V ktorom z rámov označených A, B, C a D vidíš americký záber (Medium Long Shot)?",
+      "answers": [
+        "Rám A.",
+        "Rám C.",
+        "Rám B.",
+        "Rám D."
+      ],
+      "correct": 1,
+      "explanation": "Rám C zobrazuje postavu približne od hlavy po kolená, čo je typické pre americký záber. A siaha približne k pásu, B ukazuje celú postavu a D ukazuje iba hornú časť tela.",
+      "source": "Prezentácia, sn. 11, 13, 15; zošit, FilmShots-02.jpg; vlastná schéma.",
+      "title": "Rozpoznávanie veľkosti záberu",
+      "visual": "shot-framing",
+      "alt": "Štyri rámovania tej istej stojacej postavy: A od hlavy približne po pás, B celá postava vrátane nôh, C od hlavy približne po kolená, D hlava a plecia."
+    },
+    {
+      "id": "v2-09-B02",
+      "category": "practice",
+      "question": "Divák má v napätej scéne spozorovať jemné škrabnutie na kovovom kľúči. Režisér chce, aby rám vypĺňala práve táto drobná časť kľúča, nie tvár herca ani celé prostredie. Ktorá veľkosť najlepšie spĺňa požiadavku?",
+      "answers": [
+        "Polodetail (MCU).",
+        "Polocelok (MS).",
+        "Extrémny detail (ECU).",
+        "Veľký detail tváre (BCU)."
+      ],
+      "correct": 2,
+      "explanation": "Extrémny detail upriamuje pozornosť na veľmi malú časť predmetu. V tejto situácii má informačnú funkciu: umožní divákovi všimnúť si stopu, ktorá môže byť dôležitá pre dej.",
+      "source": "Prezentácia, sn. 4; Filmové zábery.docx, Extrémny detail; zošit, FilmShots-01.jpg a -08.jpg.",
+      "title": "Dôležitá stopa"
+    },
+    {
+      "id": "v2-09-B03",
+      "category": "practice",
+      "question": "Na začiatku novej scény ukazuješ budovu školy, aby divák vedel, kam sa dej presunul. Potom vo vnútri nakrútiš súvislý hlavný záber rozhovoru dvoch žiakov, ktorý pri strihu doplníš ich detailmi. Ako sa nazývajú zábery podľa ich funkcie?",
+      "answers": [
+        "Budova = Master Shot; celý rozhovor = Establishing Shot.",
+        "Budova = Two Shot; celý rozhovor = Aerial Shot.",
+        "Budova = POV; celý rozhovor = Canted Angle.",
+        "Budova = Establishing Shot; celý rozhovor = Master Shot."
+      ],
+      "correct": 3,
+      "explanation": "Budova plní funkciu úvodného záberu, pretože predstavuje nové miesto. Hlavný záber rozhovoru pokrýva kľúčovú akciu a tvorí základ pri striedaní s detailmi. Je zároveň možné, aby v ňom boli dve postavy (Two Shot).",
+      "source": "Prezentácia, sn. 21–25; zošit, FilmShots-03.jpg a -09.jpg.",
+      "title": "Úvod a hlavná akcia"
+    },
+    {
+      "id": "v2-09-B04",
+      "category": "practice",
+      "question": "Kamera má pri nakrúcaní kráčajúcej postavy plynulo meniť svoju polohu do strany spolu s postavou. Stále je otočená rovnakým smerom, vzdialenosť od postavy sa približne nemení. Aký pohyb zvolíš?",
+      "answers": [
+        "Truck – bočný posun.",
+        "Pan – otáčanie na mieste.",
+        "Dolly Push In – jazdu k postave.",
+        "Tilt – náklon kamery."
+      ],
+      "correct": 0,
+      "explanation": "Truck presúva kameru do strany v priestore a môže sledovať postavu približne rovnakou rýchlosťou. Pan by kameru iba otáčal, pričom jej poloha by sa nemenila.",
+      "source": "Prezentácia, sn. 42, 48–50; zošit, FilmShots-05.jpg až -06.jpg.",
+      "title": "Sledovanie pohybu"
+    },
+    {
+      "id": "v2-09-B05",
+      "category": "practice",
+      "question": "V zábere je pero v popredí ostré a postava za ním rozmazaná. Počas toho istého záberu má byť pero rozmazané a postava ostrá. Kamera zostane na mieste a nemení rámovanie. Ktorý postup zvolíš?",
+      "answers": [
+        "Optický zoom.",
+        "Rack Focus – preostrenie.",
+        "Dolly Push In.",
+        "Roll."
+      ],
+      "correct": 1,
+      "explanation": "Rack Focus zmení vzdialenosť, na ktorú je zaostrené. Divákova pozornosť sa môže presunúť z pera na postavu bez premiestnenia kamery alebo zmeny ohniskovej vzdialenosti objektívu. Malá hĺbka ostrosti pomáha oddeliť ostrú časť obrazu od rozmazaných častí.",
+      "source": "Prezentácia, sn. 60, 63–64; zošit, FilmShots-07.jpg – Hĺbka ostrosti.",
+      "title": "Pohľad na ďalší objekt"
+    },
+    {
+      "id": "v2-09-B06",
+      "category": "practice",
+      "question": "V zábere A majú hrany stien a podlahy viesť pohľad k postave na konci chodby. V zábere B má postava v svetlom oblečení výrazne vystúpiť z tmavého pozadia. Ktorá dvojica kompozičných techník opisuje tieto konkrétne zámery?",
+      "answers": [
+        "A – negatívny priestor; B – symetria.",
+        "A – hĺbka ostrosti; B – rámovanie.",
+        "A – vodiace čiary; B – svetelný kontrast.",
+        "A – zlatý trojuholník; B – pravidlo tretín."
+      ],
+      "correct": 2,
+      "explanation": "Vodiace čiary A usmerňujú pohľad pozdĺž prirodzených línií prostredia. V B svetlo-tmavý kontrast oddeľuje postavu od pozadia a zvýrazňuje ju.",
+      "source": "Zošit, FilmShots-07.jpg – Vodiace čiary a Kontrast.",
+      "title": "Nasmerovanie pohľadu a zvýraznenie"
+    },
+    {
+      "id": "v2-09-B07",
+      "category": "practice",
+      "question": "V zábere A osamelú postavu obklopuje veľká vizuálne prázdna plocha. V zábere B sú rôzne veľké prvky rozmiestnené nerovnomerne na oboch stranách, no vytvárajú vyvážený obraz bez zrkadlenia. Ktorá dvojica techník najpresnejšie vystihuje tieto zámery?",
+      "answers": [
+        "A – symetria; B – rámovanie.",
+        "A – pravidlo tretín; B – symetria.",
+        "A – zlatý trojuholník; B – hĺbka ostrosti.",
+        "A – negatívny priestor; B – asymetrická rovnováha."
+      ],
+      "correct": 3,
+      "explanation": "Negatívny priestor A využíva vizuálne prázdnu plochu okolo objektu, ktorá môže podporiť pocit osamelosti. Asymetrická rovnováha B vzniká nerovnakým usporiadaním prvkov, ktoré si napriek tomu udržujú vyváženosť.",
+      "source": "Zošit, FilmShots-07.jpg – Negatívny priestor a Asymetria.",
+      "title": "Dve kompozičné riešenia"
+    },
+    {
+      "id": "v2-09-C01",
+      "category": "master",
+      "question": "Pre scénu príchodu do neznámeho mesta režisér zadal tri presné vizuálne úlohy v tabuľke. Ktorá postupnosť typov a veľkostí záberov splní všetky tri požiadavky?",
+      "answers": [
+        "ELS/EWS ako Establishing Shot → Two Shot v polocelku (MS) → BCU jednej postavy.",
+        "ELS/EWS ako Establishing Shot → dve postavy v extrémnom celku → BCU jednej postavy.",
+        "BCU ako hlavný záber → Two Shot v polocelku (MS) → BCU jednej postavy.",
+        "ELS/EWS ako Establishing Shot → Two Shot v polocelku (MS) → ECU samotných očí."
+      ],
+      "correct": 0,
+      "explanation": "Na predstavenie mesta je vhodný extrémny celok vo funkcii úvodného záberu. Two Shot v polocelku ukáže oboch od pása vyššie. Veľký detail jednej postavy vyplní rám tvárou, nie iba jej drobnou časťou. Zadanie kombinuje veľkosť, počet postáv a účel záberu.",
+      "source": "Prezentácia, sn. 6, 11, 18, 21–22; zošit, FilmShots-01.jpg až -03.jpg; odvodená úloha.",
+      "title": "Od prostredia k emócii",
+      "support": {
+        "headers": [
+          "Krok",
+          "Požiadavka režiséra"
+        ],
+        "rows": [
+          [
+            "1",
+            "Ukázať mesto s malými postavami a predstaviť nové miesto."
+          ],
+          [
+            "2",
+            "Zobraziť oboch aktérov zároveň, približne od pása vyššie."
+          ],
+          [
+            "3",
+            "Tvár jednej postavy má vyplniť takmer celý rám; nemajú to byť iba oči."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "v2-09-C02",
+      "category": "master",
+      "question": "Postava stojí na mieste. Režisér vyžaduje Hitchcockov efekt (Dolly Zoom): kamera sa fyzicky vzďaľuje od postavy, ale jej zobrazená veľkosť v ráme má zostať približne rovnaká. V ktorom smere musíš súčasne meniť optický zoom?",
+      "answers": [
+        "Opticky oddialiť obraz (zoom out) počas jazdy dozadu.",
+        "Opticky približovať obraz (zoom in) počas jazdy dozadu.",
+        "Ponechať ohniskovú vzdialenosť nezmenenú počas jazdy dozadu.",
+        "Vykonať iba optický zoom in a ponechať kameru na mieste."
+      ],
+      "correct": 1,
+      "explanation": "Dolly Pull Out postavu v obraze zmenšuje. Opačný optický zoom in toto zmenšenie priebežne kompenzuje. Fyzický presun kamery zmení perspektívu, takže sa môže meniť vzhľad pozadia vzhľadom na postavu, aj keď je jej obrazová veľkosť približne rovnaká. Samotný zoom z pevného miesta nemení perspektívu.",
+      "source": "Prezentácia, sn. 39, 51, 53–54; zošit, FilmShots-05.jpg; odvodená úloha. Odborné spresnenie: Adobe, How to film the Vertigo effect (https://www.adobe.com/sk/creativecloud/video/production/cinematography/camera-shots-and-angles/dolly-zoom-shot.html); Tamron, Understanding Focal Length (https://tamron-americas.com/blog/what-is-focal-length/).",
+      "title": "Dolly Zoom"
+    },
+    {
+      "id": "v2-09-C03",
+      "category": "master",
+      "question": "Pri štyroch záberoch musíš splniť pohybové podmienky v tabuľke. Ktorá postupnosť zodpovedá všetkým štyrom požiadavkám bez zámeny otáčania za fyzický presun kamery?",
+      "answers": [
+        "Truck → Tilt → Pan → Crane/Pedestal.",
+        "Pan → Crane/Pedestal → Truck → Tilt.",
+        "Pan → Tilt → Truck → Crane/Pedestal.",
+        "Pan → Tilt → Dolly → Crane/Pedestal."
+      ],
+      "correct": 2,
+      "explanation": "Pan je otáčanie doprava/doľava na mieste, Tilt je otáčanie nahor/nadol na mieste. Truck presúva kameru doprava/doľava v priestore a Crane/Pedestal mení jej výšku. Dolly by znamenal pohyb dopredu alebo dozadu, nie požadovaný bočný presun.",
+      "source": "Prezentácia, sn. 42–48, 51, 57–59; zošit, FilmShots-05.jpg až -06.jpg; odvodená úloha.",
+      "title": "Štyri pohyby kamery",
+      "support": {
+        "headers": [
+          "Záber",
+          "Poloha kamery",
+          "Zmena"
+        ],
+        "rows": [
+          [
+            "1",
+            "Nemení sa",
+            "Otočenie doprava"
+          ],
+          [
+            "2",
+            "Nemení sa",
+            "Otočenie nahor"
+          ],
+          [
+            "3",
+            "Mení sa",
+            "Presun doľava"
+          ],
+          [
+            "4",
+            "Mení sa",
+            "Zdvihnutie nahor bez náklonu"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "v2-09-C04",
+      "category": "master",
+      "question": "Hlavný záber dialógu nakrúca kamera K. Os medzi postavami X a Y je vyznačená na schéme. Chceš dva protizábery cez rameno, jeden z polohy pri X a druhý pri Y. Bez zámernej zmeny osi či preorientovania diváka musia obe kamery zostať na rovnakej strane osi ako K. Ktoré dve polohy vyberieš?",
+      "answers": [
+        "B a D.",
+        "A a D.",
+        "B a C.",
+        "A a C."
+      ],
+      "correct": 3,
+      "explanation": "Kamera K je na spodnej strane osi. Polohy A a C sú na tej istej strane, ale bližšie k opačným postavám, takže sa dajú použiť pre dva protizábery pri zachovaní orientácie. Prekročenie osi bez prípravy môže prevrátiť smer pohľadov v obraze.",
+      "source": "Prezentácia, sn. 23; zošit, FilmShots-03.jpg – Pravidlo 180°; vlastná schéma, odvodená úloha.",
+      "title": "Priestorová kontinuita dialógu",
+      "visual": "shot-axis",
+      "alt": "Pohľad zhora: postava X je vľavo, Y vpravo, spája ich vodorovná os. Kamera K je pod osou v strede. A je pod osou vľavo pri X, C pod osou vpravo pri Y. B je nad osou vľavo, D nad osou vpravo."
+    },
+    {
+      "id": "v2-09-C05",
+      "category": "master",
+      "question": "V štyroch záberoch chce režisér cielene použiť rozdielne kompozičné techniky opísané v tabuľke. Ktorá postupnosť ich názvov zodpovedá všetkým zadaným podmienkam?",
+      "answers": [
+        "Pravidlo tretín → rámovanie → symetria → zlatý trojuholník.",
+        "Symetria → rámovanie → pravidlo tretín → zlatý trojuholník.",
+        "Pravidlo tretín → negatívny priestor → asymetria → vodiace čiary.",
+        "Pravidlo tretín → hĺbka ostrosti → symetria → kontrast."
+      ],
+      "correct": 0,
+      "explanation": "Priesečník mriežky tretín zodpovedá pravidlu tretín. Dvere vytvoria prirodzený rám okolo objektu. Zrkadlové rozloženie je symetria, kým konštrukcia založená na hlavnej uhlopriečke a odvodených trojuholníkoch je zlatý trojuholník. Asymetria môže tiež vytvárať rovnováhu bez zrkadlenia a kontrast oddeľuje výrazné prvky od okolia, ale nie sú to zadané techniky.",
+      "source": "Zošit, FilmShots-06.jpg až -07.jpg – Kompozícia vo filme; odvodená úloha.",
+      "title": "Kompozícia podľa zámeru",
+      "support": {
+        "headers": [
+          "Záber",
+          "Požadované usporiadanie"
+        ],
+        "rows": [
+          [
+            "1",
+            "Postava na priesečníku mriežky 3 × 3."
+          ],
+          [
+            "2",
+            "Postava v obraze orámovaná dverovým otvorom."
+          ],
+          [
+            "3",
+            "Prvky sú rozložené zrkadlovo okolo stredovej osi."
+          ],
+          [
+            "4",
+            "Kompozícia založená na hlavnej diagonále a trojuholníkovom usporiadaní."
+          ]
+        ]
+      }
+    }
+  ]
+}

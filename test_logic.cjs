@@ -1,7 +1,7 @@
 /* Spúšťanie: node test_logic.cjs. Testuje aplikačnú logiku s minimálnym DOM modelom,
    nie skutočný vzhľad v prehliadači. */
 const vm=require('vm'),fs=require('fs'),path=require('path'),assert=require('node:assert/strict');
-const root=__dirname,banks=['01_video_standardy.json','02_frame_rate.json','03_aspect_ratio.json','04_kompresia.json','05_formaty_kontajnery.json','06_farebne_modely.json','07_sdr_hdr.json','08_scenar.json'].map(f=>JSON.parse(fs.readFileSync(path.join(root,'data',f)))),html=fs.readFileSync(path.join(root,'index.html'),'utf8'),js=fs.readFileSync(path.join(root,'app.js'),'utf8'),data=fs.readFileSync(path.join(root,'data/topics.js'),'utf8');
+const root=__dirname,banks=['01_video_standardy.json','02_frame_rate.json','03_aspect_ratio.json','04_kompresia.json','05_formaty_kontajnery.json','06_farebne_modely.json','07_sdr_hdr.json','08_scenar.json','09_filmove_zabery.json'].map(f=>JSON.parse(fs.readFileSync(path.join(root,'data',f)))),html=fs.readFileSync(path.join(root,'index.html'),'utf8'),js=fs.readFileSync(path.join(root,'app.js'),'utf8'),data=fs.readFileSync(path.join(root,'data/topics.js'),'utf8');
 class Element{
  constructor(tag='div'){this.tagName=tag;this.children=[];this._text='';this.className='';this.hidden=false;this.disabled=false;this.attrs={};this.dataset={};this.style={setProperty:(name,val)=>{this.style[name]=val}};this.classList={contains:name=>this.className.split(/\s+/).includes(name),add:name=>{if(!this.classList.contains(name))this.className=(this.className+' '+name).trim()},toggle:(name,force)=>{if(force??!this.classList.contains(name))this.classList.add(name);else this.className=this.className.split(/\s+/).filter(x=>x!==name).join(' ')}}}
  append(...nodes){for(const n of nodes){if(n.tagName==='#fragment')this.children.push(...n.children);else this.children.push(typeof n==='string'?new TextNode(n):n)}}
@@ -14,11 +14,11 @@ function sandbox(search='?tema=01'){
  const c={document:doc,window:{scrollTo(){}},location:{search},URLSearchParams,localStorage:{getItem:k=>memory[k]??null,setItem:(k,v)=>memory[k]=v},confirm:()=>true,matchMedia:()=>({matches:false}),console,Math};
  vm.createContext(c);vm.runInContext(data,c);vm.runInContext(js,c);return {elements,c}
 }
-function checkRun(env,bank,id,wrongFirst=false){const e=env.elements;let mode=e.modeCards.children.find(x=>x.dataset.mode===id);assert(mode);mode.onclick();const count=bank.questions.filter(q=>q.category===id).length;for(let i=0;i<count;i++){const q=bank.questions.find(q=>q.question===e.question.textContent);assert(q&&q.category===id);if(q.visual==='pixel-shapes'){assert.equal(e.support.children[0].getAttribute('aria-label'),q.alt);assert.equal(e.support.children[0].children[0].children.length,3)}if(q.visual==='chroma-420'){const fig=e.support.children[0];assert.equal(fig.getAttribute('aria-label'),q.alt);const diagram=fig.children[0];assert.deepEqual([diagram.children[1].children.length,diagram.children[3].children.length,diagram.children[5].children.length],[8,2,2]);}if(q.support){assert(e.support.children.some(x=>x.tagName==='table'))}let chosen=wrongFirst&&i===0?(q.correct+1)%4:q.correct;const answer=e.answers.children.find(x=>x.children[1].textContent===q.answers[chosen]);assert(answer);answer.onclick();assert.equal(e.answers.children.filter(x=>x.classList.contains('good')).length,1);assert.equal(e.answers.children.filter(x=>x.classList.contains('bad')).length,wrongFirst&&i===0?1:0);assert(e.feedback.textContent.includes(q.explanation));assert(!e.next.hidden);e.next.onclick()}assert(!e.result.hidden);assert.equal(e.resultCount.textContent,(count-(wrongFirst?1:0))+' / '+count+' správne');return count}
+function checkRun(env,bank,id,wrongFirst=false){const e=env.elements;let mode=e.modeCards.children.find(x=>x.dataset.mode===id);assert(mode);mode.onclick();const count=bank.questions.filter(q=>q.category===id).length;for(let i=0;i<count;i++){const q=bank.questions.find(q=>q.question===e.question.textContent);assert(q&&q.category===id);if(q.visual==='pixel-shapes'){assert.equal(e.support.children[0].getAttribute('aria-label'),q.alt);assert.equal(e.support.children[0].children[0].children.length,3)}if(q.visual==='chroma-420'){const fig=e.support.children[0];assert.equal(fig.getAttribute('aria-label'),q.alt);const diagram=fig.children[0];assert.deepEqual([diagram.children[1].children.length,diagram.children[3].children.length,diagram.children[5].children.length],[8,2,2]);}if(q.visual==='shot-framing'){const fig=e.support.children[0];assert.equal(fig.getAttribute('aria-label'),q.alt);const grid=fig.children[0];assert.deepEqual(grid.children.map(x=>x.children[1].textContent),['A','B','C','D']);assert(grid.children.every(x=>x.children[0].children[0].children.length===9))}if(q.visual==='shot-axis'){const fig=e.support.children[0];assert.equal(fig.getAttribute('aria-label'),q.alt);assert.deepEqual(fig.children[0].children.slice(2).map(x=>x.textContent),['X','Y','A','B','C','D','K'])}if(q.support){assert(e.support.children.some(x=>x.tagName==='table'))}let chosen=wrongFirst&&i===0?(q.correct+1)%4:q.correct;const answer=e.answers.children.find(x=>x.children[1].textContent===q.answers[chosen]);assert(answer);answer.onclick();assert.equal(e.answers.children.filter(x=>x.classList.contains('good')).length,1);assert.equal(e.answers.children.filter(x=>x.classList.contains('bad')).length,wrongFirst&&i===0?1:0);assert(e.feedback.textContent.includes(q.explanation));assert(!e.next.hidden);e.next.onclick()}assert(!e.result.hidden);assert.equal(e.resultCount.textContent,(count-(wrongFirst?1:0))+' / '+count+' správne');return count}
 const portal=sandbox('');
 assert(!portal.elements.portal.hidden);
-assert.equal(portal.elements.topicCards.children.length,8);
-assert.deepEqual(portal.elements.topicCards.children.map(a=>a.getAttribute('href')),['?tema=01','?tema=02','?tema=03','?tema=04','?tema=05','?tema=06','?tema=07','?tema=08']);
+assert.equal(portal.elements.topicCards.children.length,9);
+assert.deepEqual(portal.elements.topicCards.children.map(a=>a.getAttribute('href')),['?tema=01','?tema=02','?tema=03','?tema=04','?tema=05','?tema=06','?tema=07','?tema=08','?tema=09']);
 assert(portal.elements.topicCards.children[0].textContent.includes(banks[0].title));
 assert(portal.elements.topicCards.children[1].textContent.includes(banks[1].title));
 assert(portal.elements.topicCards.children[2].textContent.includes(banks[2].title));
@@ -27,6 +27,7 @@ assert(portal.elements.topicCards.children[4].textContent.includes(banks[4].titl
 assert(portal.elements.topicCards.children[5].textContent.includes(banks[5].title));
 assert(portal.elements.topicCards.children[6].textContent.includes(banks[6].title));
 assert(portal.elements.topicCards.children[7].textContent.includes(banks[7].title));
+assert(portal.elements.topicCards.children[8].textContent.includes(banks[8].title));
 let count=0;
 for(const bank of banks){
  const search='?tema='+bank.id;
@@ -57,9 +58,10 @@ assert.equal(sandbox('?tema=05').elements.overallCount.textContent,'29 / 29');
 assert.equal(sandbox('?tema=06').elements.overallCount.textContent,'29 / 29');
 assert.equal(sandbox('?tema=07').elements.overallCount.textContent,'29 / 29');
 assert.equal(sandbox('?tema=08').elements.overallCount.textContent,'29 / 29');
-assert(!sandbox('?tema=09').elements.unavailable.hidden);
+assert.equal(sandbox('?tema=09').elements.overallCount.textContent,'29 / 29');
+assert(!sandbox('?tema=10').elements.unavailable.hidden);
 assert(!sandbox('?tema=99').elements.unavailable.hidden);
 assert(!sandbox('?tema=').elements.portal.hidden);
 const vmData={window:{}};vm.createContext(vmData);vm.runInContext(data,vmData);
 assert.equal(JSON.stringify(vmData.window.SSK_TOPICS),JSON.stringify(banks));
-console.log('PASS:',count,'questions across 8 chapters; portal links, direct QR routes, data integrity, shuffled answers, feedback, retry, scoring, MASTER, independent stored progress, theme, exit, reset, invalid routes.');
+console.log('PASS:',count,'questions across 9 chapters; portal links, direct QR routes, data integrity, shuffled answers, feedback, retry, scoring, MASTER, independent stored progress, theme, exit, reset, invalid routes.');

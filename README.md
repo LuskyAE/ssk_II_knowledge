@@ -1,6 +1,6 @@
-# SSK II Knowledge v2.0.8 – témy 01 až 08
+# SSK II Knowledge v2.0.9 – témy 01 až 09
 
-Spoločný portál, 232 otázok a úloh:
+Spoločný portál, 261 otázok a úloh:
 - 01 Video štandardy: 17 kvíz + 7 prax + 5 MASTER.
 - 02 Frame rate a metódy snímania: 17 kvíz + 7 prax + 5 MASTER.
 - 03 Pomer strán a tvar pixelu: 17 kvíz + 7 prax + 5 MASTER.
@@ -9,9 +9,10 @@ Spoločný portál, 232 otázok a úloh:
 - 06 Farebné modely a vzorkovanie farieb: 17 kvíz + 7 prax + 5 MASTER.
 - 07 SDR a HDR video: 17 kvíz + 7 prax + 5 MASTER.
 - 08 Scenár: 17 kvíz + 7 prax + 5 MASTER.
+- 09 Filmové zábery: 17 kvíz + 7 prax + 5 MASTER.
 
-Téma 08 je nová, pripravená na učiteľskú kontrolu. Všetky zdrojové JSON
-tém 01 až 07 sú bitovo identické s verziou 2.0.7. Zachované sú aj
+Téma 09 je nová, pripravená na učiteľskú kontrolu. Všetky zdrojové JSON
+tém 01 až 08 sú bitovo identické s verziou 2.0.8. Zachované sú aj
 identifikátory existujúcich otázok a lokálny pokrok.
 
 ## Aktualizácia GitHub Pages
@@ -30,9 +31,10 @@ identifikátory existujúcich otázok a lokálny pokrok.
    - https://luskyae.github.io/ssk_II_knowledge/?tema=06
    - https://luskyae.github.io/ssk_II_knowledge/?tema=07
    - https://luskyae.github.io/ssk_II_knowledge/?tema=08
+   - https://luskyae.github.io/ssk_II_knowledge/?tema=09
 
 Pôvodný topics.json môže v repozitári zostať. Nové rozhranie ho
-enačítava. Build skript vyberá len explicitne povolené kapitoly 01 až 08. Keď pribudne ďalšia skontrolovaná kapitola, pridaj
+enačítava. Build skript vyberá len explicitne povolené kapitoly 01 až 09. Keď pribudne ďalšia skontrolovaná kapitola, pridaj
 ju do zoznamu enabled v build.py a spusti python3 build.py. Nenahrávaj balík,
 ktorý obsahuje len novú tému – vždy generuj spoločný data/topics.js.
 
@@ -40,8 +42,8 @@ ktorý obsahuje len novú tému – vždy generuj spoločný data/topics.js.
 
 - index.html – spoločné rozhranie, výber tém a kategórií.
 - style.css, app.js – štýly a aplikácia.
-- data/01_video_standardy.json, data/02_frame_rate.json, data/03_aspect_ratio.json, data/04_kompresia.json, data/05_formaty_kontajnery.json, data/06_farebne_modely.json, data/07_sdr_hdr.json, data/08_scenar.json – otázky.
-- data/topics.js – spoločný dátový balík obsahujúci všetkých osem tém.
+- data/01_video_standardy.json, data/02_frame_rate.json, data/03_aspect_ratio.json, data/04_kompresia.json, data/05_formaty_kontajnery.json, data/06_farebne_modely.json, data/07_sdr_hdr.json, data/08_scenar.json, data/09_filmove_zabery.json – otázky.
+- data/topics.js – spoločný dátový balík obsahujúci všetkých deväť tém.
 - build.py – generuje dátový balík a samostatný offline HTML súbor.
 - test_logic.cjs – automatická kontrola aplikačnej logiky.
 - README.md – tento návod.
@@ -242,10 +244,52 @@ Redakčné a didaktické spresnenia:
 - Nepýtame sa na aktuálne licencie, ceny a dostupnosť programov
   na tvorbu scenárov. Zdrojové učivo sa neupravovalo.
 
+## Téma 09 – zdroje a obsahová kontrola
+
+Podklady učiteľa: 02_Video.zip, zložka 12_14 Záber.
+- Filmove zabery.pptx, snímky 3–64.
+- Filmové zábery.docx, rozšírené poznámky k ECU, BCU, CU, MCU a ELS.
+- FilmShots-01.jpg až -10.jpg, pracovný zošit vrátane kompozície.
+- Quiz Zaber.docx, otázky 3–5; otázky 1–2 patria k téme 08 (Scenár),
+  preto sa tu neopakujú.
+
+Všetkých 29 nových otázok má pole source. Pokryté sú základné veľkosti
+a pokročilé typy záberov, kamerové uhly, pohyby kamery, pravidlo 180°
+a filmová kompozícia. V praxi a MASTER sa používajú nové situácie,
+nie prepis ostrého kvízu.
+
+Redakčné a didaktické spresnenia:
+- Názvy celok, veľký celok a extrémny celok nie sú v každom školskom
+  materiáli úplne zhodné. Otázky uvádzajú anglické názvy a skratky
+  LS, ELS/EWS; nehodnotia samotný nejednoznačný slovenský názov.
+- Veľkosť, počet postáv, funkcia, uhol a pohyb sú samostatné hľadiská.
+  Jeden záber môže byť napríklad celok, Two Shot a Master Shot zároveň.
+  Establishing a Master Shot sa môžu prekrývať svojou funkciou.
+- Účinky kamerových uhlov a kompozície závisia od kontextu.
+  Aplikačné úlohy vymedzujú cieľ a konkrétne vizuálne podmienky,
+  nie subjektívne hodnotenie filmového vkusu.
+- Pri pravidle 180° je os aj pôvodná poloha kamery výslovne zadaná.
+  Nehodnotíme zámerné prekročenie osi, ktoré je možné filmársky pripraviť.
+- Optický zoom mení ohniskovú vzdialenosť a zorný uhol bez fyzického
+  presunu kamery. Perspektíva sa mení pri zmene polohy kamery.
+  Tvrdenie na snímke 55 o meniacej sa vzdialenosti medzi hercom
+  a pozadím pri zoome je nepresné; v otázkach sa nepoužíva.
+  Pri Dolly Zoom ide o skutočný presun kamery a opačnú zmenu zoomu,
+  čo približne zachová veľkosť hlavného objektu.
+  Odborné spresnenie:
+  https://www.adobe.com/sk/creativecloud/video/production/cinematography/camera-shots-and-angles/dolly-zoom-shot.html
+  https://tamron-americas.com/blog/what-is-focal-length/
+- Ďalšie názvy (napr. Bridging Shot, Money Shot) sú v prezentácii
+  iba okrajovo uvedené, preto sa samostatne neskúšajú.
+- Dve originálne schémy – rámovanie postavy a os 180° – sú vykreslené
+  priamo v aplikácii a majú textové alternatívy. Balík neobsahuje
+  prevzaté filmové fotografie ani videá. Závislosť od siete nevzniká.
+- Pôvodný učebný materiál nebol menený.
+
 ## Kontrola
 
-node test_logic.cjs – úspešne otestovaných všetkých 232 otázok, zobrazenie
-ôsmich tém, QR trasy 01 až 08, premiešavanie odpovedí, vyhodnotenie, tréning
+node test_logic.cjs – úspešne otestovaných všetkých 261 otázok, zobrazenie
+deviatich tém, QR trasy 01 až 09, premiešavanie odpovedí, vyhodnotenie, tréning
 chybných odpovedí, MASTER, nezávislý pokrok, reset, neplatné trasy, podporné
 tabuľky, schéma tvaru pixelu a schéma chroma subsamplingu. Výpočty aj závislosti referenčných snímok
 v téme 04 boli overené nezávisle od logiky aplikácie. V téme 05 boli
@@ -259,6 +303,10 @@ výpočty v MASTER a integrita ZIP i samostatného HTML. Overený bol
 aj presný rozsah štyroch zmien v témach 01–06. V téme 08 boli
 overení všetci členovia požadovanej kombinácie záberov a jedinečné
 riešenie natáčacieho plánu nezávislým vyhodnotením obmedzení.
-Prvých sedem zdrojových JSON je bitovo identických s v2.0.7. Vizuálny test v reálnom
+Prvých sedem zdrojových JSON bolo bitovo identických s v2.0.7.
+V téme 09 boli overené štruktúra oboch nových schém, správne označenia
+rámov a pozícií kamery, jednoznačnosť odpovedí pri zadaných obmedzeniach,
+počet otázok a integrita balíka. Prvých osem zdrojových JSON je bitovo
+identických s v2.0.8. Vizuálny test v reálnom
 prehliadači nebol vykonaný (spúšťací skript Chromium je dostupný,
 ale jeho binárka chýba).
