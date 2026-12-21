@@ -44,3 +44,15 @@ main{flex:1;max-width:1120px;width:100%;margin:auto;padding:39px clamp(16px,4vw,
 .pixel-form-1{aspect-ratio:1.55/1}
 .pixel-form-2{aspect-ratio:.63/1}
 
+
+/* Téma 06 – rovnaká zobrazovaná plocha, rôzny počet vzoriek. */
+.chroma-diagram{display:grid;grid-template-columns:30px minmax(0,1fr);align-items:center;gap:12px 8px;max-width:330px;margin:6px auto}
+.chroma-plane-label{font-size:clamp(12px,3vw,16px);color:inherit;text-align:left}
+.chroma-grid{display:grid;aspect-ratio:2/1;border:1px solid var(--practice);gap:1px;background:var(--practice);border-radius:3px;overflow:hidden}
+.chroma-grid.luma{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}
+.chroma-grid.cb,.chroma-grid.cr{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:1fr}
+.chroma-cell{display:block;min-width:0;min-height:0;background:#d1d5db}
+.luma .chroma-cell:nth-child(3n){background:#a9b0ba}
+.luma .chroma-cell:nth-child(4n){background:#edf0f3}
+.cb .chroma-cell{background:#77badc}.cb .chroma-cell:nth-child(2){background:#4582b8}
+.cr .chroma-cell{background:#e5a19c}.cr .chroma-cell:nth-child(2){background:#c96d72}

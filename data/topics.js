@@ -1957,5 +1957,1090 @@ window.SSK_TOPICS = [
         }
       }
     ]
+  },
+  {
+    "id": "05",
+    "title": "Video formáty a kontajnery",
+    "description": "Kontajnery, kodeky, kompatibilita, transparentnosť a audio formáty.",
+    "version": "2.0-pilot.1",
+    "questions": [
+      {
+        "id": "v2-05-A01",
+        "category": "quiz",
+        "question": "Čo je úlohou multimediálneho kontajnera pri videu?",
+        "answers": [
+          "Združovať video, zvuk, titulky a metadáta do jedného súboru.",
+          "Určovať iba rozlíšenie a snímkovú frekvenciu videa.",
+          "Kódovať zvuk tak, aby bol vždy bezstratový.",
+          "Zabezpečiť, aby každá obrazová snímka mala rovnakú veľkosť."
+        ],
+        "correct": 0,
+        "explanation": "Kontajner funguje ako obal (wrapper). Môže obsahovať obrazové a zvukové stopy, titulky, metadáta a podľa typu aj ďalšie údaje. Nemusí obsahovať všetky zložky naraz.",
+        "source": "Prezentácia, sn. 2; zošit, s. 1; kvízy I a IV, otázka 1."
+      },
+      {
+        "id": "v2-05-A02",
+        "category": "quiz",
+        "question": "Čo nám zvyčajne napovie prípona súboru .mp4?",
+        "answers": [
+          "Presný video kodek, pričom kontajner nepoznáme.",
+          "Aký je pravdepodobný typ kontajnera, nie presný kodek každej stopy.",
+          "Že video je určite kódované pomocou H.264.",
+          "Že všetky stopy v súbore sú určite bezstratové."
+        ],
+        "correct": 1,
+        "explanation": "Prípona často označuje kontajner. MP4 môže obsahovať video kódované napríklad pomocou H.264 alebo H.265. Skutočný typ súboru a kodeky overíme z informácií o médiu.",
+        "source": "Prezentácia, sn. 2–3; kvíz II, otázka 1."
+      },
+      {
+        "id": "v2-05-A03",
+        "category": "quiz",
+        "question": "Ktoré tvrdenie správne odlišuje kontajner od video kodeku?",
+        "answers": [
+          "Kontajner komprimuje pixely; kodek určuje príponu súboru.",
+          "Kontajner určuje fps; kodek určuje rozlíšenie obrazovky.",
+          "Kontajner združuje stopy; kodek určuje spôsob kódovania a dekódovania obrazových dát.",
+          "Kontajner a kodek označujú rovnakú vec."
+        ],
+        "correct": 2,
+        "explanation": "Napríklad MP4 je kontajner a H.264 je video kodek. Audio v rovnakom súbore môže používať vlastný kodek.",
+        "source": "Prezentácia, sn. 2–3; zošit, s. 2 – schéma; kvíz III, otázka 1."
+      },
+      {
+        "id": "v2-05-A04",
+        "category": "quiz",
+        "question": "Prečo je MP4 obľúbeným kontajnerom pre bežnú distribúciu videa?",
+        "answers": [
+          "Každé MP4 video je bezstratové a má rovnakú veľkosť.",
+          "Je určený predovšetkým na profesionálny prenos medzi televíznymi štúdiami.",
+          "Podporuje vždy iba jeden konkrétny video kodek.",
+          "Má široké možnosti prehrávania a podporuje kombinácie kodekov vhodné na internet."
+        ],
+        "correct": 3,
+        "explanation": "MP4 je bežný a praktický formát pre distribúciu. S vhodným kodekom môže mať dobrý pomer kvality a veľkosti. Prehrávanie však závisí aj od podpory konkrétnych kodekov.",
+        "source": "Prezentácia, sn. 3; zošit, s. 1; kvíz I, otázka 2; kvíz II, otázka 4."
+      },
+      {
+        "id": "v2-05-A05",
+        "category": "quiz",
+        "question": "Ktorá skupina video kodekov je v prezentácii uvedená pri kontajneri WebM?",
+        "answers": [
+          "VP8, VP9, AV1.",
+          "H.264, H.265, ProRes.",
+          "DNxHD, AVC-Intra, ProRes.",
+          "MPEG-2, H.264, DV."
+        ],
+        "correct": 0,
+        "explanation": "WebM je otvorený multimediálny kontajner určený najmä pre web. V učive sú pri ňom VP8, VP9 a AV1. Vhodná kombinácia kontajnera a kodeku závisí od prehrávača.",
+        "source": "Prezentácia, sn. 4; kvíz II, otázka 2; kvíz III, otázky 4–5."
+      },
+      {
+        "id": "v2-05-A06",
+        "category": "quiz",
+        "question": "Ktorý kontajner vytvorila spoločnosť Apple a je typický aj pre produkciu a strih videa?",
+        "answers": [
+          "MKV (Matroska).",
+          "MOV (QuickTime).",
+          "MXF.",
+          "TS."
+        ],
+        "correct": 1,
+        "explanation": "MOV (QuickTime) vznikol v spoločnosti Apple a môže obsahovať aj produkčné kodeky, napríklad ProRes. Využíva sa aj pri odovzdávaní pracovných videí.",
+        "source": "Prezentácia, sn. 5; zošit, s. 1; kvíz III, otázka 2."
+      },
+      {
+        "id": "v2-05-A07",
+        "category": "quiz",
+        "question": "Na aký účel sa používa kontajner MXF podľa učiva?",
+        "answers": [
+          "Najmä na animácie s priehľadným pozadím v bežnom webovom prehliadači.",
+          "Najmä na prehrávanie DVD-Video v domácom DVD prehrávači.",
+          "Na profesionálnu výmenu médií, produkciu a televízne vysielanie.",
+          "Najmä na video pre staršie mobilné telefóny s nízkym dátovým tokom."
+        ],
+        "correct": 2,
+        "explanation": "MXF je profesionálny kontajner využívaný pri kamerových záznamoch, produkcii, broadcastingu a archivácii. Nie je typickou voľbou na priamu bežnú webovú distribúciu.",
+        "source": "Prezentácia, sn. 6; zošit, s. 2; kvíz I, otázka 4; kvíz III, otázka 3."
+      },
+      {
+        "id": "v2-05-A08",
+        "category": "quiz",
+        "question": "Ktorý kontajner je v učive typický pre multimediálne kolekcie s viacerými jazykovými stopami, titulkami a kapitolami?",
+        "answers": [
+          "3GP.",
+          "TS.",
+          "FLV.",
+          "MKV."
+        ],
+        "correct": 3,
+        "explanation": "MKV (Matroska) je flexibilný kontajner vhodný napríklad pre filmy so zvukom vo viacerých jazykoch, titulkami a kapitolami. Skutočné možnosti prehrávania závisia aj od používaného softvéru.",
+        "source": "Prezentácia, sn. 7; zošit, s. 2; kvíz I, otázka 5; kvíz IV, otázka 2."
+      },
+      {
+        "id": "v2-05-A09",
+        "category": "quiz",
+        "question": "Ktorý kontajner sa v učive spája s digitálnym televíznym vysielaním, IPTV a živým prenosom?",
+        "answers": [
+          "TS (MPEG Transport Stream).",
+          "MOV.",
+          "WebM.",
+          "AVI."
+        ],
+        "correct": 0,
+        "explanation": "Transport Stream je určený na prenos multimediálnych dát, napríklad pri satelitnom, káblovom a IPTV vysielaní. V učive sú pri ňom uvedené MPEG-2 a AVC.",
+        "source": "Prezentácia, sn. 8; zošit, s. 2; kvíz II, otázka 3; kvíz IV, otázka 4."
+      },
+      {
+        "id": "v2-05-A10",
+        "category": "quiz",
+        "question": "Čo umožňuje alfa kanál vo videu, ak ho zvolený kodek aj spôsob prehrávania podporujú?",
+        "answers": [
+          "Uložiť samostatnú zvukovú stopu pre každý jazyk.",
+          "Uložiť informáciu o priehľadnosti jednotlivých pixelov.",
+          "Rozdeliť video na kapitoly bez ďalšieho kódovania.",
+          "Zmeniť rozlíšenie bez zmeny veľkosti súboru."
+        ],
+        "correct": 1,
+        "explanation": "Alfa kanál určuje mieru priehľadnosti. Vhodne kódované video s alfa kanálom možno položiť na iný obraz bez nepriehľadného pozadia. V učive sa táto možnosť uvádza pri WebM a MOV; rozhoduje aj zvolený kodek.",
+        "source": "Prezentácia, sn. 4–5; zošit, s. 1; kvíz I, otázka 3; kvíz IV, otázka 3."
+      },
+      {
+        "id": "v2-05-A11",
+        "category": "quiz",
+        "question": "Ktorá dvojica starších video formátov je správne priradená k svojmu použitiu alebo pôvodu?",
+        "answers": [
+          "VOB – Flash video; AVI – DVD-Video.",
+          "VOB – HD kamery; AVI – kontajner vytvorený spoločnosťou Apple.",
+          "VOB – DVD-Video; AVI – starší kontajner od Microsoftu.",
+          "VOB – mobilné video; AVI – digitálne satelitné vysielanie."
+        ],
+        "correct": 2,
+        "explanation": "VOB sa používa pri DVD-Video a AVI je starší multimediálny kontajner vytvorený spoločnosťou Microsoft.",
+        "source": "Prezentácia, sn. 9; zošit, s. 2; kvíz II, otázka 5; kvíz IV, otázka 5."
+      },
+      {
+        "id": "v2-05-A12",
+        "category": "quiz",
+        "question": "S ktorým záznamovým formátom sa stretávame pri HD kamerách a súboroch .MTS alebo .M2TS podľa pracovného zošita?",
+        "answers": [
+          "FLV.",
+          "3GP.",
+          "AVI.",
+          "AVCHD."
+        ],
+        "correct": 3,
+        "explanation": "AVCHD je záznamový formát HD videa používaný najmä v kamerách. Prípony .mts a .m2ts sú v zošite uvedené pri AVCHD.",
+        "source": "Prezentácia, sn. 9; zošit, s. 2."
+      },
+      {
+        "id": "v2-05-A13",
+        "category": "quiz",
+        "question": "Ktoré priradenie ďalších starších alebo špecializovaných formátov je správne?",
+        "answers": [
+          "3GP – staršie mobilné video; FLV – Flash video; MPEG-PS – starší programový stream.",
+          "3GP – Flash video; FLV – DVD-Video; MPEG-PS – profesionálna výmena médií.",
+          "3GP – záznam HD kamier; FLV – mobilné video; MPEG-PS – otvorený webový kontajner.",
+          "3GP – digitálne televízne vysielanie; FLV – pracovné video od Apple; MPEG-PS – hudobný archív."
+        ],
+        "correct": 0,
+        "explanation": "3GP sa využíval najmä pri mobilných zariadeniach s menšími nárokmi na prenos. FLV súvisí so starším Flash webom a MPEG-PS s MPEG Program Stream. Zošit uvádza aj ASF/WMV, multimediálne technológie Microsoftu.",
+        "source": "Prezentácia, sn. 9; zošit, s. 2."
+      },
+      {
+        "id": "v2-05-A14",
+        "category": "quiz",
+        "question": "Ktorá skupina patrí podľa učiva medzi nekomprimované audio v uvedených kombináciách?",
+        "answers": [
+          "WAV (PCM), AIFF (PCM), MP3.",
+          "WAV (PCM), AIFF (PCM), nekomprimovaný DSD v DSF/DFF.",
+          "M4A (AAC), AIFF (PCM), Ogg (Vorbis).",
+          "MP3, AAC, Opus."
+        ],
+        "correct": 1,
+        "explanation": "PCM vo WAV alebo AIFF je nekomprimované audio. Zošit zaraďuje do nekomprimovaných/bezstratových aj DSD, napríklad v DSF/DFF. Pri WAV, AIFF a ďalších kontajneroch je dôležitý konkrétny spôsob uloženia zvuku.",
+        "source": "Prezentácia, sn. 10; zošit, s. 3; kvízy I–IV, otázka 6."
+      },
+      {
+        "id": "v2-05-A15",
+        "category": "quiz",
+        "question": "Ktorá dvojica audio kodekov využíva bezstratovú kompresiu?",
+        "answers": [
+          "AAC a MP3.",
+          "Opus a Vorbis.",
+          "FLAC a ALAC.",
+          "FLAC a AAC."
+        ],
+        "correct": 2,
+        "explanation": "FLAC aj ALAC zapisujú zvuk úspornejšie bez straty pôvodných dekódovaných audio dát. ALAC môže byť uložený napríklad v súbore M4A.",
+        "source": "Prezentácia, sn. 10; zošit, s. 3; kvízy I–IV, otázka 6."
+      },
+      {
+        "id": "v2-05-A16",
+        "category": "quiz",
+        "question": "Ktorá skupina obsahuje iba stratové audio kodeky uvedené v učive?",
+        "answers": [
+          "AAC, MP3, Opus, FLAC, AC-3.",
+          "PCM, MP3, Vorbis, ALAC, AC-3.",
+          "FLAC, ALAC, AAC, Vorbis, PCM.",
+          "AAC, MP3, Opus, Vorbis, AC-3."
+        ],
+        "correct": 3,
+        "explanation": "AAC, MP3, Opus, Vorbis aj AC-3 sú stratové. Ogg je kontajner; napríklad Ogg s kodekom Vorbis obsahuje stratovo komprimovaný zvuk.",
+        "source": "Prezentácia, sn. 10–11; zošit, s. 3; kvízy I–IV, otázka 6."
+      },
+      {
+        "id": "v2-05-A17",
+        "category": "quiz",
+        "question": "Dva audio súbory majú príponu .m4a. Jeden obsahuje AAC, druhý ALAC. Ktoré tvrdenie je správne?",
+        "answers": [
+          "AAC je stratový, ALAC je bezstratový.",
+          "Oba sú stratové, pretože majú rovnakú príponu.",
+          "Oba sú bezstratové, pretože majú rovnakú príponu.",
+          "AAC je bezstratový, ALAC je stratový."
+        ],
+        "correct": 0,
+        "explanation": "M4A môže obsahovať rôzne spôsoby kódovania audia. Prípona sama neurčuje stratovosť; rozhoduje kodek, v tomto prípade AAC alebo ALAC.",
+        "source": "Prezentácia, sn. 10–11; zošit, s. 3."
+      },
+      {
+        "id": "v2-05-B01",
+        "category": "practice",
+        "question": "Odovzdávaš školské promo video na telefóny, počítače a internet. Klient pre tieto zariadenia požaduje MP4 s H.264 a AAC. Ktorý export spĺňa všetky tri technické požiadavky?",
+        "answers": [
+          "MP4, video H.265, audio AAC.",
+          "MP4, video H.264, audio AAC.",
+          "MOV, video ProRes, audio PCM.",
+          "MXF, video DNxHD, audio PCM."
+        ],
+        "correct": 1,
+        "explanation": "MP4 s H.264 a AAC je presne tá kombinácia, ktorú cieľové zariadenia podporujú. Samotná prípona .mp4 nestačí; dôležitý je aj kodek obrazu a zvuku.",
+        "source": "Prezentácia, sn. 2–5, 11; aplikácia na distribúciu.",
+        "title": "Promo video pre rôzne zariadenia"
+      },
+      {
+        "id": "v2-05-B02",
+        "category": "practice",
+        "question": "Tvoríš pohyblivé logo, ktoré má na webovej stránke prekryť iné video. Prehrávač má pre tento účel určený WebM s VP9 a alfa kanálom. Ako exportuješ logo, aby zostalo jeho pozadie priehľadné?",
+        "answers": [
+          "WebM s VP9, pri exporte nahradíš priehľadnosť čiernym pozadím.",
+          "MP4 s H.264 a nepriehľadným pozadím.",
+          "WebM s VP9, pri exporte zachováš alfa kanál.",
+          "WebM s VP9 bez alfa kanála, názov doplníš o slovo „transparent“."
+        ],
+        "correct": 2,
+        "explanation": "Prekrytie potrebuje informáciu o priehľadnosti. Zadaný prehrávač podporuje WebM s VP9 a alfa kanálom. Samotný kontajner ani názov súboru nezaručujú, že alfa kanál ostal zachovaný.",
+        "source": "Prezentácia, sn. 4; zošit, s. 1; aplikácia na webovú grafiku.",
+        "title": "Transparentné logo pre web"
+      },
+      {
+        "id": "v2-05-B03",
+        "category": "practice",
+        "question": "Kolega má v strihovom programe použiť animované titulky bez pozadia. Jeho program prijíma MOV so zvoleným produkčným kodekom podporujúcim alfa kanál. Čo mu odovzdáš?",
+        "answers": [
+          "MOV s kodekom bez alfa kanála.",
+          "WebM s priehľadnosťou, ktorý jeho program podľa zadania neprijíma.",
+          "MOV s priehľadnosťou nahradenou bielym pozadím.",
+          "MOV s kompatibilným kodekom a zachovanou priehľadnosťou."
+        ],
+        "correct": 3,
+        "explanation": "MOV môže obsahovať obraz s alfa kanálom pri vhodnom kodeku. Pri odovzdávaní do strihu musí fungovať konkrétna kombinácia a alfa kanál musí zostať súčasťou exportu.",
+        "source": "Prezentácia, sn. 5; aplikácia na produkciu.",
+        "title": "Titulková grafika pre strih"
+      },
+      {
+        "id": "v2-05-B04",
+        "category": "practice",
+        "question": "Televízne štúdio preberá materiál výhradne ako MXF s video kodekom DNxHD. Ktorú z predvolieb vyberieš pri odovzdávaní pracovného materiálu?",
+        "answers": [
+          "MXF / DNxHD.",
+          "MOV / DNxHD.",
+          "MXF / AVC-Intra.",
+          "MP4 / AVC."
+        ],
+        "correct": 0,
+        "explanation": "Štúdio vyžaduje konkrétny kontajner aj konkrétny kodek. MOV s DNxHD má správny kodek, ale nesprávny kontajner; MXF s AVC-Intra má správny kontajner, no iný kodek.",
+        "source": "Prezentácia, sn. 5–6; aplikácia na profesionálnu výmenu.",
+        "title": "Odovzdanie materiálu do televízie"
+      },
+      {
+        "id": "v2-05-B05",
+        "category": "practice",
+        "question": "Pripravuješ filmovú kolekciu s viacerými jazykovými stopami, titulkami a kapitolami. Prehrávač podporuje všetky uvedené kontajnery a vyžaduješ najmä flexibilný kontajner typický pre takéto zbierky podľa učiva. Ktorý vyberieš?",
+        "answers": [
+          "3GP.",
+          "MKV.",
+          "FLV.",
+          "VOB."
+        ],
+        "correct": 1,
+        "explanation": "MKV je typický pre multimediálne kolekcie s viacerými stopami a kapitolami. Počet a typ skutočne prehrateľných stôp však závisí aj od zvoleného programu.",
+        "source": "Prezentácia, sn. 7–9; zošit, s. 2; aplikácia na kolekciu.",
+        "title": "Film vo viacerých jazykoch"
+      },
+      {
+        "id": "v2-05-B06",
+        "category": "practice",
+        "question": "Klientovi nehrá obraz v MP4 súbore, zvuk AAC funguje. Z informácií o médiu zistíš, že obraz je v H.265. Prehrávač podporuje MP4 s H.264 a AAC, ale nepodporuje H.265. Ako problém vyriešiš?",
+        "answers": [
+          "Premenuješ príponu .mp4 na .mov bez zmeny obrazových dát.",
+          "Prekóduješ iba funkčné audio do AAC a H.265 ponecháš.",
+          "Prekóduješ obraz do H.264 a zachováš kompatibilné audio AAC v MP4.",
+          "Zmeníš kontajner na iný, ale H.265 ponecháš, hoci ho prehrávač nedokáže dekódovať."
+        ],
+        "correct": 2,
+        "explanation": "Nejde o problém prípony, ale nepodporovaného video kodeku. Zmena kontajnera sama o sebe neodstráni problém s dekódovaním H.265.",
+        "source": "Prezentácia, sn. 2–3; téma 04, kodek; aplikácia na prehrávanie.",
+        "title": "Prečo nejde obraz, keď zvuk funguje?"
+      },
+      {
+        "id": "v2-05-B07",
+        "category": "practice",
+        "question": "Nahrávaš školský podcast. Chceš uchovať presné dáta zo záznamu pre neskorší strih a vytvoriť menšiu verziu pre poslucháčov. Ktoré riešenie je najvhodnejšie?",
+        "answers": [
+          "Pracovný originál MP3, distribučná kópia WAV (PCM).",
+          "Jediná verzia M4A (AAC), bez uchovania pôvodných dát.",
+          "Pracovný originál M4A (AAC), potom FLAC na obnovenie pôvodných dát.",
+          "Pracovný originál WAV (PCM), distribučná kópia M4A (AAC)."
+        ],
+        "correct": 3,
+        "explanation": "PCM vo WAV zachová zaznamenané dáta pre ďalšiu prácu. AAC je typická stratová distribučná voľba s menšou veľkosťou pri vhodnom bitrate. Prevod AAC do bezstratového kodeku neobnoví stratené údaje.",
+        "source": "Prezentácia, sn. 10–11; zošit, s. 3; aplikácia na audio workflow.",
+        "title": "Podcast pre strih aj distribúciu"
+      },
+      {
+        "id": "v2-05-C01",
+        "category": "master",
+        "question": "Dostal si tri videá s rovnakou príponou .mp4, ale s odlišnými kodekmi. Prehrávač prijíma iba MP4 s obrazom H.264 a zvukom AAC. Nástroj vie kompatibilné stopy skopírovať bez nového kódovania. Ktoré stopy musíš minimálne prekódovať v jednotlivých súboroch?",
+        "answers": [
+          "A: iba obraz; B: žiadna; C: iba zvuk.",
+          "A: iba zvuk; B: žiadna; C: iba obraz.",
+          "A: obraz aj zvuk; B: žiadna; C: obraz aj zvuk.",
+          "A, B aj C: žiadna úprava, pretože všetky majú príponu .mp4."
+        ],
+        "correct": 0,
+        "explanation": "A má nepodporované H.265, no audio AAC je v poriadku. B už spĺňa všetky požiadavky. C má kompatibilný obraz, ale audio AC-3 treba prekódovať na AAC. Kompatibilné stopy možno v tomto zadaní ponechať bez ďalšieho kódovania.",
+        "source": "Prezentácia, sn. 2–3, 11; téma 04; odvodená úloha kontroly formátov.",
+        "title": "Tri MP4, tri rôzne výsledky",
+        "support": {
+          "headers": [
+            "Súbor",
+            "Obraz",
+            "Zvuk"
+          ],
+          "rows": [
+            [
+              "A.mp4",
+              "H.265",
+              "AAC"
+            ],
+            [
+              "B.mp4",
+              "H.264",
+              "AAC"
+            ],
+            [
+              "C.mp4",
+              "H.264",
+              "AC-3"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-05-C02",
+        "category": "master",
+        "question": "Klient chce odovzdať animované logo do strižne, použiť ho ako priehľadnú vrstvu na webe a zároveň vytvoriť finálnu MP4 reklamu na pevnom pozadí. Ktorý postup splní všetky tri požiadavky bez predčasnej straty priehľadnosti?",
+        "answers": [
+          "Najprv pripraviť nepriehľadný MP4; z neho jednoduchým prevodom vytvoriť MOV aj WebM s pôvodnou priehľadnosťou.",
+          "Uchovať MOV s alfa kanálom; z neho pripraviť WebM s alfa kanálom; pre reklamu logo zložiť s pozadím a exportovať MP4.",
+          "Vytvoriť iba WebM s alfa kanálom a pre ostatné dva výstupy len zmeniť príponu súboru.",
+          "Uchovať MOV s alfa kanálom; pre web pripraviť WebM bez alfa kanála; reklamu exportovať s pozadím ako MP4."
+        ],
+        "correct": 1,
+        "explanation": "Pracovná animácia musí zachovať alfa kanál, aby sa dala opakovane použiť na rôznych pozadiach. Pre web vznikne kompatibilná priehľadná verzia; pri finálnej reklame sa logo najprv spojí s konkrétnym pozadím. Raz odstránenú priehľadnosť obyčajná zmena kontajnera neobnoví.",
+        "source": "Prezentácia, sn. 2–5; zošit, s. 1; odvodená úloha produkčného workflow.",
+        "title": "Jedno logo, tri výstupy",
+        "support": {
+          "headers": [
+            "Cieľ",
+            "Požadovaná kombinácia"
+          ],
+          "rows": [
+            [
+              "Strižňa",
+              "MOV s kompatibilným alfa kodekom"
+            ],
+            [
+              "Web",
+              "WebM / VP9 s alfa kanálom"
+            ],
+            [
+              "Finálna reklama",
+              "MP4 / H.264, logo spojené s pozadím"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-05-C03",
+        "category": "master",
+        "question": "Z pracovného MOV s obrazom H.264 a zvukom AAC máš pripraviť tri súbory podľa tabuľky. Exportný nástroj dokáže podporované existujúce stopy skopírovať do iného kontajnera bez prekódovania. Obsah ani parametre sa inak nemenia. Koľko nových kódovaní obrazu a koľko zvuku minimálne potrebuješ pre všetky tri výstupy?",
+        "answers": [
+          "Obraz trikrát, zvuk trikrát.",
+          "Obraz dvakrát, zvuk dvakrát, pretože sa menia dva kontajnery.",
+          "Obraz raz (do VP9), zvuk raz (do Opus).",
+          "Obraz ani zvuk vôbec, stačí zmeniť kontajnery."
+        ],
+        "correct": 2,
+        "explanation": "MP4 aj zadaný TS prijímajú pôvodné H.264 a AAC; stačí uložiť existujúce stopy do nových kontajnerov. WebM podľa požiadavky potrebuje VP9 a Opus, preto treba iba preň raz prekódovať obraz a raz zvuk. Výmena obalu sama o sebe nemusí znamenať nové kódovanie.",
+        "source": "Prezentácia, sn. 2–5, 8, 11; zošit, s. 2 – schéma; odvodená úloha, podpora je daná zadaním.",
+        "title": "Tri výstupy s minimom prekódovania",
+        "support": {
+          "headers": [
+            "Výstup",
+            "Kontajner / obraz / zvuk"
+          ],
+          "rows": [
+            [
+              "A – prehrávanie",
+              "MP4 / H.264 / AAC"
+            ],
+            [
+              "B – živý prenos",
+              "TS / H.264 / AAC"
+            ],
+            [
+              "C – web",
+              "WebM / VP9 / Opus"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-05-C04",
+        "category": "master",
+        "question": "Tri audio kópie vznikli z toho istého pôvodného WAV (PCM) podľa tabuľky. Všetky prevody prebehli bez zmeny vzorkovacej frekvencie alebo ďalšej úpravy, pri bezstratových prevodoch sa zachovali všetky dekódované vzorky. Ktorá kópia zaručuje obnovu presných audio dát pôvodného WAV?",
+        "answers": [
+          "Kópie A a B.",
+          "Kópie B a C.",
+          "Všetky tri, lebo výsledné formáty sú bezstratové alebo nekomprimované.",
+          "Iba kópia B."
+        ],
+        "correct": 3,
+        "explanation": "B prešla iba bezstratovými prevodmi PCM → FLAC → ALAC. Pri A sa informácie stratili už pri AAC, pri C pri MP3. Následný FLAC alebo WAV zachová iba zvuk dekódovaný zo stratovej kópie, nie pôvodné stratené dáta.",
+        "source": "Prezentácia, sn. 10–11; téma 04, stratová a bezstratová kompresia; odvodená úloha.",
+        "title": "Ktorá kópia je naozaj verná originálu?",
+        "support": {
+          "headers": [
+            "Kópia",
+            "Postup prevodov"
+          ],
+          "rows": [
+            [
+              "A",
+              "WAV (PCM) → AAC → FLAC"
+            ],
+            [
+              "B",
+              "WAV (PCM) → FLAC → ALAC"
+            ],
+            [
+              "C",
+              "WAV (PCM) → MP3 → WAV (PCM)"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-05-C05",
+        "category": "master",
+        "question": "Klient chce šesťminútový film v MKV s tromi povinnými jazykovými stopami. Každá audio stopa má priemerne 192 kbps. Súbor musí mať najviac 380 MB; 2 MB vyhradíš na titulky, kapitoly a réžiu. Ktorý najvyšší z ponúkaných priemerných video bitrate sa zmestí do limitu? Počítaj 1 MB = 8 Mb, 1000 kbps = 1 Mbps.",
+        "answers": [
+          "7,8 Mbps.",
+          "8,0 Mbps.",
+          "7,9 Mbps.",
+          "7,5 Mbps."
+        ],
+        "correct": 0,
+        "explanation": "Dĺžka je 360 s. Po odpočítaní rezervy ostáva 378 MB = 3024 Mb. Celkový priemerný tok pre video a audio je najviac 3024 ÷ 360 = 8,4 Mbps. Tri audio stopy spolu zaberú 3 × 0,192 = 0,576 Mbps. Na obraz ostáva 7,824 Mbps, preto zvolíš najviac 7,8 Mbps. Nesmieš zabudnúť započítať každú zvukovú stopu.",
+        "source": "Prezentácia, sn. 2, 7; téma 04, sn. 33–36; odvodená úloha s viacstopovým kontajnerom.",
+        "title": "Multijazyčný film v dátovom limite",
+        "support": {
+          "headers": [
+            "Parameter",
+            "Hodnota"
+          ],
+          "rows": [
+            [
+              "Kontajner",
+              "MKV"
+            ],
+            [
+              "Dĺžka",
+              "6 min"
+            ],
+            [
+              "Audio",
+              "3 × 192 kbps"
+            ],
+            [
+              "Maximálna veľkosť",
+              "380 MB"
+            ],
+            [
+              "Rezerva",
+              "2 MB"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "title": "Farebné modely a vzorkovanie farieb",
+    "description": "RGB, YUV/YCbCr, bitová hĺbka, chroma subsampling a výpočty.",
+    "version": "2.0-pilot.1",
+    "questions": [
+      {
+        "id": "v2-06-A01",
+        "category": "quiz",
+        "question": "Na akom princípe funguje farebný model RGB?",
+        "answers": [
+          "Na miešaní červeného, zeleného a modrého svetla.",
+          "Na miešaní červenej, zelenej a modrej tlačovej farby.",
+          "Na oddelenom ukladaní jasu a dvoch farebných rozdielov.",
+          "Na miešaní azúrovej, purpurovej a žltej tlačovej farby."
+        ],
+        "correct": 0,
+        "explanation": "RGB je aditívny model: pridávaním a miešaním farebného svetla R, G a B vytvárame odtiene farieb. Používa sa napríklad v monitoroch, televízoroch a mobiloch.",
+        "source": "Prezentácia, sn. 3; zošit, s. 1; kvíz, otázka 4."
+      },
+      {
+        "id": "v2-06-A02",
+        "category": "quiz",
+        "question": "Čo vyjadruje bitová hĺbka jedného farebného kanála?",
+        "answers": [
+          "Počet farebných kanálov v obraze.",
+          "Počet bitov použitých na zápis jednej hodnoty daného kanála.",
+          "Počet pixelov horizontálne.",
+          "Počet farebných snímok za sekundu."
+        ],
+        "correct": 1,
+        "explanation": "Bitová hĺbka určuje počet možných úrovní hodnoty kanála. Pri n bitoch je to 2 na n-tú rôznych hodnôt, ak sa využijú všetky kódy.",
+        "source": "Prezentácia, sn. 4–6; zošit, s. 1."
+      },
+      {
+        "id": "v2-06-A03",
+        "category": "quiz",
+        "question": "RGB obraz používa 8 bitov na každý z troch kanálov. Koľko bitov pripadá na jeden pixel a koľko farebných kombinácií možno zakódovať pri plnom rozsahu?",
+        "answers": [
+          "8 bitov; 256 kombinácií.",
+          "24 bitov; 256 kombinácií.",
+          "24 bitov; 16 777 216 kombinácií.",
+          "30 bitov; približne 1 miliardu kombinácií."
+        ],
+        "correct": 2,
+        "explanation": "Každý kanál môže mať 2⁸ = 256 hodnôt. Tri kanály spolu potrebujú 8 × 3 = 24 bitov a umožňujú 256³ = 16 777 216 kombinácií.",
+        "source": "Prezentácia, sn. 5–6; Farebné Modely pre Video – Poznámky."
+      },
+      {
+        "id": "v2-06-A04",
+        "category": "quiz",
+        "question": "Koľko rôznych hodnôt môže mať jeden 10-bitový farebný kanál, ak využíva celý rozsah kódov?",
+        "answers": [
+          "256.",
+          "1000.",
+          "1 073 741 824.",
+          "1024."
+        ],
+        "correct": 3,
+        "explanation": "2¹⁰ = 1024 možných hodnôt (0 až 1023). RGB s 10 bitmi na každý z troch kanálov používa 30 bitov na pixel, teda vyše miliardu možných farebných kombinácií.",
+        "source": "Prezentácia, sn. 4–6; zošit, s. 1."
+      },
+      {
+        "id": "v2-06-A05",
+        "category": "quiz",
+        "question": "Ak RGB používa 12 bitov na každý kanál a nemá alfa kanál, koľko bitov pripadá na pixel? A pri 16 bitoch na kanál?",
+        "answers": [
+          "36 bitov; 48 bitov.",
+          "12 bitov; 16 bitov.",
+          "24 bitov; 32 bitov.",
+          "48 bitov; 64 bitov."
+        ],
+        "correct": 0,
+        "explanation": "RGB má tri kanály. 12 × 3 = 36 bitov (približne 68,7 miliardy kombinácií) a 16 × 3 = 48 bitov (približne 281 biliónov kombinácií). Ide o matematicky možné kombinácie pri plnom rozsahu.",
+        "source": "Prezentácia, sn. 6; zošit, s. 1."
+      },
+      {
+        "id": "v2-06-A06",
+        "category": "quiz",
+        "question": "V čom je základný rozdiel medzi RGB a modelom YUV/YCbCr, ktorý sa využíva pri spracovaní videa?",
+        "answers": [
+          "RGB oddeľuje jas od farby, zatiaľ čo YUV/YCbCr má iba tri základné farby.",
+          "YUV/YCbCr oddeľuje jasovú informáciu od farebnej.",
+          "RGB obsahuje iba jas a YUV/YCbCr iba farbu.",
+          "YUV/YCbCr ukladá iba čiernobiely obraz."
+        ],
+        "correct": 1,
+        "explanation": "RGB priamo pracuje s intenzitami R, G a B. Model YUV/YCbCr má samostatnú jasovú zložku Y a samostatné farebné rozdielové zložky, čo uľahčuje vzorkovanie farieb.",
+        "source": "Prezentácia, sn. 9–14, 19; kvíz, otázky 1 a 5."
+      },
+      {
+        "id": "v2-06-A07",
+        "category": "quiz",
+        "question": "Čo vyjadruje zložka Y v modeli YUV/YCbCr?",
+        "answers": [
+          "Červenú farebnú zložku mínus jas.",
+          "Modrú farebnú zložku mínus jas.",
+          "Jasovú informáciu – svetlosť a tmavosť obrazu.",
+          "Priehľadnosť obrazu."
+        ],
+        "correct": 2,
+        "explanation": "Y nesie jasovú informáciu. Samotné zobrazenie Y ako sivej škály ukáže svetlé a tmavé detaily scény.",
+        "source": "Prezentácia, sn. 10–12; zošit, s. 1; kvíz, otázky 2 a 4."
+      },
+      {
+        "id": "v2-06-A08",
+        "category": "quiz",
+        "question": "Ktoré priradenie farebných zložiek je podľa učiva správne?",
+        "answers": [
+          "U (Cb) – červená mínus jas; V (Cr) – modrá mínus jas.",
+          "U (Cb) – zelená mínus jas; V (Cr) – čierna mínus jas.",
+          "U (Cb) – jas; V (Cr) – informácia o priehľadnosti.",
+          "U (Cb) – informácia o modrej mínus jas; V (Cr) – informácia o červenej mínus jas."
+        ],
+        "correct": 3,
+        "explanation": "V zjednodušenom vyjadrení sú U/Cb odvodené od rozdielu modrej zložky a jasu, V/Cr od rozdielu červenej zložky a jasu. V digitálnom YCbCr sa tieto rozdiely ďalej škálujú a kódujú.",
+        "source": "Prezentácia, sn. 12, 17; zošit, s. 1; kvíz, otázka 2."
+      },
+      {
+        "id": "v2-06-A09",
+        "category": "quiz",
+        "question": "Prečo sa pri videu často znižuje rozlíšenie farebných zložiek, ale jasová zložka sa ponecháva v plnom priestorovom rozlíšení?",
+        "answers": [
+          "Ľudské oko je spravidla citlivejšie na jemné zmeny jasu než na jemné farebné detaily.",
+          "Ľudské oko je vždy citlivejšie na farbu než na jas.",
+          "Jasová zložka vôbec neovplyvňuje to, čo vidíme.",
+          "Farebné zložky obsahujú presne tie isté údaje ako jas."
+        ],
+        "correct": 0,
+        "explanation": "V mnohých scénach je časť farebných detailov možné zredukovať s menším viditeľným dopadom. Jasové detaily zostávajú v plnom priestorovom rozlíšení pri samotnom podvzorkovaní.",
+        "source": "Prezentácia, sn. 13–14; kvíz, otázky 3 a 5."
+      },
+      {
+        "id": "v2-06-A10",
+        "category": "quiz",
+        "question": "Ktoré priradenie názvov farebných modelov a ich používania je správne podľa prezentácie?",
+        "answers": [
+          "YUV – digitálne video; YCbCr – analógový TV signál; YPbPr – digitálna RGB paleta.",
+          "YUV – analógový TV signál; YCbCr – digitálne video; YPbPr – analógové komponentné video.",
+          "YUV – model tlače; YCbCr – monochromatický obraz; YPbPr – digitálna paleta.",
+          "YUV – analógový TV signál; YCbCr – analógové komponentné video; YPbPr – digitálne video."
+        ],
+        "correct": 1,
+        "explanation": "YUV sa spája s analógovým farebným TV signálom. YCbCr je digitálne kódovanie jasu a farby; YPbPr sa používa pri analógovom komponentnom videu. Vo videopraxi sa názov YUV často používa aj voľne pre YCbCr.",
+        "source": "Prezentácia, sn. 17; zošit, s. 2; Farebné Modely pre Video – Poznámky."
+      },
+      {
+        "id": "v2-06-A11",
+        "category": "quiz",
+        "question": "Čo robí technika chroma subsampling (podvzorkovanie farieb)?",
+        "answers": [
+          "Znižuje počet všetkých snímok za sekundu.",
+          "Zväčšuje počet farebných vzoriek bez zmeny objemu dát.",
+          "Znižuje počet farebných vzoriek, Y ponecháva v plnom priestorovom rozlíšení.",
+          "Znižuje rozlíšenie jasovej zložky Y a zachováva všetky farebné vzorky."
+        ],
+        "correct": 2,
+        "explanation": "Menej vzoriek Cb a Cr znamená menej dát potrebných na zápis farieb. Podvzorkovanie je iné než zníženie bitovej hĺbky či fps.",
+        "source": "Prezentácia, sn. 20–23; kvíz, otázky 3–4."
+      },
+      {
+        "id": "v2-06-A12",
+        "category": "quiz",
+        "question": "Čo znamená označenie farebného vzorkovania 4 : 4 : 4?",
+        "answers": [
+          "Farebné zložky majú polovicu vzoriek v každom riadku.",
+          "Farebné zložky majú štvrtinu pôvodných vzoriek.",
+          "Jasová zložka Y má polovicu pôvodných vzoriek.",
+          "Každý pixel má vlastnú vzorku Y, Cb aj Cr; farba nie je podvzorkovaná."
+        ],
+        "correct": 3,
+        "explanation": "Pri 4 : 4 : 4 majú všetky tri zložky rovnaké priestorové rozlíšenie. Samotné označenie však neznamená, že celé video je bezstratové alebo nekomprimované.",
+        "source": "Prezentácia, sn. 23; zošit, s. 2; kvíz, otázka 3."
+      },
+      {
+        "id": "v2-06-A13",
+        "category": "quiz",
+        "question": "Ako sú vzorkované farebné zložky pri 4 : 2 : 2 v porovnaní s 4 : 4 : 4?",
+        "answers": [
+          "Majú polovičný počet vzoriek vodorovne, ale počet riadkov je rovnaký.",
+          "Majú polovičný počet vzoriek zvisle, ale plnú šírku.",
+          "Majú polovičný počet vzoriek vodorovne aj zvisle.",
+          "Majú štvrtinový počet vzoriek vodorovne, ale plnú výšku."
+        ],
+        "correct": 0,
+        "explanation": "Pri 4 : 2 : 2 pripadá jedna Cb a jedna Cr vzorka na dvojicu susedných pixelov v jednom riadku. Každá farebná zložka tak má polovicu počtu vzoriek oproti 4 : 4 : 4.",
+        "source": "Prezentácia, sn. 23; zošit, s. 2; Vzorkovanie.docx."
+      },
+      {
+        "id": "v2-06-A14",
+        "category": "quiz",
+        "question": "Ktorý zápis zodpovedá schéme, v ktorej má Y vzorku pre každý pixel a každá farebná vzorka pokrýva blok 2 × 2 pixelov?",
+        "answers": [
+          "4 : 4 : 4.",
+          "4 : 2 : 0.",
+          "4 : 2 : 2.",
+          "4 : 1 : 1."
+        ],
+        "correct": 1,
+        "explanation": "V bežnom progresívnom modeli 4 : 2 : 0 sa znižuje počet farebných vzoriek na polovicu vodorovne aj zvisle. Na blok 2 × 2 pixelov pripadá jedna Cb a jedna Cr vzorka.",
+        "source": "Prezentácia, sn. 21–23; zošit, s. 2; Vzorkovanie.docx.",
+        "visual": "chroma-420",
+        "alt": "Schéma 4 × 2 pixelov: Y má osem jednotlivých vzoriek; Cb aj Cr majú po dve vzorky, každá pokrýva dva stĺpce a dva riadky."
+      },
+      {
+        "id": "v2-06-A15",
+        "category": "quiz",
+        "question": "Ako sú vzorkované farebné zložky pri 4 : 1 : 1?",
+        "answers": [
+          "Majú polovičný počet vzoriek vodorovne aj zvisle.",
+          "Majú polovičný počet vzoriek vodorovne a plný počet riadkov.",
+          "Majú štvrtinový počet vzoriek vodorovne a plný počet riadkov.",
+          "Majú plné rozlíšenie v oboch smeroch."
+        ],
+        "correct": 2,
+        "explanation": "Pri 4 : 1 : 1 pripadá jedna Cb a jedna Cr vzorka na štyri susedné pixely v jednom riadku. Každá farebná zložka má štvrtinu vzoriek 4 : 4 : 4. Tento spôsob sa používal napríklad v niektorých starších digitálnych videoformátoch.",
+        "source": "Prezentácia, sn. 23; Vzorkovanie.docx; zošit, s. 2."
+      },
+      {
+        "id": "v2-06-A16",
+        "category": "quiz",
+        "question": "Pri 4 : 2 : 0 má každá farebná zložka o 75 % menej vzoriek než pri 4 : 4 : 4. Čo presne tento údaj znamená?",
+        "answers": [
+          "O 75 % sa vždy zmenší celý videosúbor.",
+          "Y stratí 75 % vzoriek a Cb aj Cr zostanú nezmenené.",
+          "Bitová hĺbka každého kanála sa zníži o 75 %.",
+          "Každá zložka Cb a Cr má štvrtinu pôvodného počtu vzoriek, Y ostáva v plnom rozlíšení."
+        ],
+        "correct": 3,
+        "explanation": "Zníži sa počet farebných vzoriek: polovica šírky krát polovica výšky = štvrtina. Nejde o stratu 75 % všetkých dát ani o merateľnú stratu 75 % vnímanej kvality.",
+        "source": "Prezentácia, sn. 23; Farebné Modely pre Video – Poznámky; kvíz, otázka 3."
+      },
+      {
+        "id": "v2-06-A17",
+        "category": "quiz",
+        "question": "Ktoré priradenie farebného vzorkovania k jeho typickému využitiu je podľa učiva správne?",
+        "answers": [
+          "4 : 4 : 4 – náročná postprodukcia; 4 : 2 : 2 – televízna produkcia; 4 : 2 : 0 – bežná distribúcia a streamovanie.",
+          "4 : 4 : 4 – bežná distribúcia; 4 : 2 : 2 – televízna produkcia; 4 : 2 : 0 – náročná postprodukcia.",
+          "4 : 4 : 4 – televízna produkcia; 4 : 2 : 2 – bežná distribúcia; 4 : 2 : 0 – náročná postprodukcia.",
+          "4 : 4 : 4 – bežná distribúcia; 4 : 2 : 2 – náročná postprodukcia; 4 : 2 : 0 – televízna produkcia."
+        ],
+        "correct": 0,
+        "explanation": "4 : 4 : 4 zachováva najviac priestorových farebných vzoriek. 4 : 2 : 2 je bežná profesionálna voľba a 4 : 2 : 0 šetrí dáta pri bežnej distribúcii. Ide o typické použitie, nie výlučné pravidlo.",
+        "source": "Prezentácia, sn. 23–25; zošit, s. 2."
+      },
+      {
+        "id": "v2-06-B01",
+        "category": "practice",
+        "question": "Pri úprave videa potrebuješ plynulo meniť farebný prechod na oblohe. Kamera umožňuje 8-bitový alebo 10-bitový záznam na kanál. Ostatné vlastnosti záznamu sú rovnaké. Ktorá voľba ti poskytne viac jemných úrovní pre úpravy?",
+        "answers": [
+          "8-bitový záznam.",
+          "10-bitový záznam.",
+          "Obe voľby majú rovnaký počet úrovní.",
+          "Rozhoduje iba snímková frekvencia."
+        ],
+        "correct": 1,
+        "explanation": "8 bitov poskytuje 256 možných hodnôt na kanál, 10 bitov 1024. Vyššia bitová hĺbka umožňuje jemnejšie prechody a môže znížiť riziko viditeľných skokov v odtieňoch.",
+        "source": "Prezentácia, sn. 4–6; zošit, s. 1; aplikácia na farebné úpravy.",
+        "title": "Plynulý farebný prechod"
+      },
+      {
+        "id": "v2-06-B02",
+        "category": "practice",
+        "question": "Pri kontrole videa má modré logo a červené pozadie v určitom mieste rovnakú hodnotu Y, ale odlišné Cb a Cr. Zobrazíš iba jasovú zložku Y ako sivú škálu. Ako budú tieto miesta vyzerať?",
+        "answers": [
+          "Modré miesto bude vždy tmavšie.",
+          "Červené miesto bude vždy svetlejšie.",
+          "Budú mať rovnaký odtieň sivej, hoci v plnofarebnom obraze sa líšia.",
+          "V sivej škále zostane zachovaná modrá aj červená farba."
+        ],
+        "correct": 2,
+        "explanation": "Pri zobrazení iba Y sa farebné rozdiely Cb a Cr nepoužijú. Miesta s rovnakou hodnotou Y preto v takejto sivej škále vyzerajú rovnako svetlé.",
+        "source": "Prezentácia, sn. 9–14; zošit, s. 1; aplikácia na kontrolu zložiek.",
+        "title": "Kontrola jasovej zložky"
+      },
+      {
+        "id": "v2-06-B03",
+        "category": "practice",
+        "question": "Natáčaš postavu pred zeleným pozadím a budeš presne oddeľovať jemné vlasy od pozadia. Kamera ponúka 4 : 4 : 4, 4 : 2 : 2, 4 : 2 : 0 aj 4 : 1 : 1 pri rovnakej bitovej hĺbke a ostatných podmienkach. Ktoré vzorkovanie poskytne najviac priestorových farebných detailov pre kľúčovanie?",
+        "answers": [
+          "4 : 2 : 0.",
+          "4 : 1 : 1.",
+          "4 : 2 : 2.",
+          "4 : 4 : 4."
+        ],
+        "correct": 3,
+        "explanation": "Pri 4 : 4 : 4 nie sú Cb a Cr podvzorkované. Zachovanie jemných farebných hraníc je pri oddeľovaní zeleného pozadia výhodné. Výsledok závisí aj od osvetlenia, záznamu a ďalšej kompresie.",
+        "source": "Prezentácia, sn. 23–25; aplikácia na kľúčovanie farby.",
+        "title": "Green screen a jemné hrany"
+      },
+      {
+        "id": "v2-06-B04",
+        "category": "practice",
+        "question": "Pracuješ s Full HD videom 1920 × 1080 vo vzorkovaní 4 : 2 : 2. Jasová zložka Y má 1920 × 1080 vzoriek. Aké rozmery má každá z farebných zložiek Cb a Cr v tomto modeli?",
+        "answers": [
+          "960 × 1080.",
+          "960 × 540.",
+          "1920 × 540.",
+          "480 × 1080."
+        ],
+        "correct": 0,
+        "explanation": "4 : 2 : 2 znižuje počet farebných vzoriek vodorovne na polovicu. 1920 ÷ 2 = 960; počet riadkov zostáva 1080.",
+        "source": "Prezentácia, sn. 21–23; Vzorkovanie.docx; aplikácia na Full HD.",
+        "title": "Farebné vzorky Full HD"
+      },
+      {
+        "id": "v2-06-B05",
+        "category": "practice",
+        "question": "Pri kontrole 4K UHD videa vidíš v zjednodušených údajoch o vzorkách tieto rozmery: Y = 3840 × 2160, Cb = 1920 × 1080 a Cr = 1920 × 1080. Ktoré vzorkovanie tomu zodpovedá?",
+        "answers": [
+          "4 : 2 : 2.",
+          "4 : 2 : 0.",
+          "4 : 1 : 1.",
+          "4 : 4 : 4."
+        ],
+        "correct": 1,
+        "explanation": "Každá farebná zložka má polovičnú šírku aj výšku jasovej zložky. To zodpovedá bežnému progresívnemu 4 : 2 : 0.",
+        "source": "Prezentácia, sn. 21–23; Vzorkovanie.docx; aplikácia na 4K UHD.",
+        "title": "Rozpoznanie vzorkovania zo vzoriek"
+      },
+      {
+        "id": "v2-06-B06",
+        "category": "practice",
+        "question": "Chceš odhadnúť objem nekomprimovaných obrazových dát pri 8 bitoch na každú vzorku. V režime 4 : 2 : 0 obsahuje blok 2 × 2 pixelov štyri vzorky Y, jednu Cb a jednu Cr. Koľko bitov priemerne pripadá na jeden pixel bez dopĺňania bitov a ďalšej kompresie?",
+        "answers": [
+          "24 bitov na pixel.",
+          "16 bitov na pixel.",
+          "12 bitov na pixel.",
+          "48 bitov na pixel."
+        ],
+        "correct": 2,
+        "explanation": "Štyri pixely potrebujú spolu 4 + 1 + 1 = 6 vzoriek. Pri 8 bitoch na vzorku je to 48 bitov. Na jeden pixel pripadá priemerne 48 ÷ 4 = 12 bitov.",
+        "source": "Vzorkovanie.docx (počet bitov na pixel); prezentácia, sn. 21–23; odvodený výpočet.",
+        "title": "Objem dát farebných vzoriek"
+      },
+      {
+        "id": "v2-06-B07",
+        "category": "practice",
+        "question": "Pri kontrole neutrálnej sivej plochy máš RGB hodnoty R = G = B = 100. Použi uvedené vzorce z učiva pre 8-bitové YCbCr v plnom rozsahu. Ktoré výsledné hodnoty dostaneš?",
+        "answers": [
+          "Y = 100, Cb = 0, Cr = 0.",
+          "Y = 128, Cb = 100, Cr = 100.",
+          "Y = 100, Cb = 100, Cr = 100.",
+          "Y = 100, Cb = 128, Cr = 128."
+        ],
+        "correct": 3,
+        "explanation": "Koeficienty Y sa sčítajú na 1, preto Y = 100. Koeficienty farebných rozdielov sa pri rovnakých R, G a B vyrušia. Pripočítanie 128 posunie neutrálnu hodnotu Cb aj Cr na 128.",
+        "source": "Vzorkovanie.docx, časť Konverzia z RGB do YCbCr; aplikácia na testovaciu plochu.",
+        "title": "Neutrálna sivá v YCbCr",
+        "support": {
+          "headers": [
+            "Zložka",
+            "Vzorec"
+          ],
+          "rows": [
+            [
+              "Y",
+              "0,299R + 0,587G + 0,114B"
+            ],
+            [
+              "Cb",
+              "−0,1687R − 0,3313G + 0,5B + 128"
+            ],
+            [
+              "Cr",
+              "0,5R − 0,4187G − 0,0813B + 128"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-06-C01",
+        "category": "master",
+        "question": "Porovnávaš dva RGB záznamy s rovnakým rozlíšením a fps, bez alfa kanála. Jeden má 8 bitov na kanál, druhý 10 bitov na kanál. Koľkokrát viac možných farebných kombinácií má 10-bitový záznam a o koľko percent narastie teoretický nekomprimovaný objem obrazových dát? Počítaj s plným rozsahom kódov a tesným zápisom bitov.",
+        "answers": [
+          "64-krát viac kombinácií; o 25 % viac dát.",
+          "4-krát viac kombinácií; o 25 % viac dát.",
+          "64-krát viac kombinácií; o 64 % viac dát.",
+          "2-krát viac kombinácií; dvojnásobný objem dát."
+        ],
+        "correct": 0,
+        "explanation": "Každý kanál má pri 10 bitoch 1024 namiesto 256 hodnôt, teda 4-krát viac. Pri troch nezávislých kanáloch je to 4 × 4 × 4 = 64-krát viac kombinácií. Bity na pixel narastú z 24 na 30; (30 − 24) ÷ 24 = 0,25 = 25 %.",
+        "source": "Prezentácia, sn. 4–6; Farebné Modely pre Video – Poznámky; odvodená úloha.",
+        "title": "Viac farieb verzus objem dát"
+      },
+      {
+        "id": "v2-06-C02",
+        "category": "master",
+        "question": "Dve kamery majú rovnaké rozlíšenie a fps. A sníma v 8-bitovom 4 : 2 : 2, B v 10-bitovom 4 : 2 : 0. Ktoré tvrdenie správne porovnáva priestorové farebné vzorky, počet možných hodnôt jednej vzorky a priemerné bity na pixel bez ďalšej kompresie alebo dopĺňania bitov?",
+        "answers": [
+          "A má menej farebných vzoriek (16 bitov/pixel); B má viac úrovní na vzorku (15 bitov/pixel).",
+          "A má viac farebných vzoriek (16 bitov/pixel); B má viac úrovní na vzorku (15 bitov/pixel).",
+          "A má viac farebných vzoriek (12 bitov/pixel); B má viac úrovní na vzorku (20 bitov/pixel).",
+          "B má viac farebných vzoriek aj úrovní; A má 24 a B 30 bitov/pixel."
+        ],
+        "correct": 1,
+        "explanation": "V 4 : 2 : 2 pripadajú priemerne 2 vzorky na pixel (1 Y + ½ Cb + ½ Cr), teda 2 × 8 = 16 bitov. V 4 : 2 : 0 je to 1,5 vzorky na pixel (1 + ¼ + ¼), teda 1,5 × 10 = 15 bitov. A má preto viac priestorových farebných vzoriek, B má jemnejšie úrovne (1024 namiesto 256).",
+        "source": "Prezentácia, sn. 4–6, 21–23; Vzorkovanie.docx, výpočet bitov/pixel; odvodená úloha.",
+        "title": "8-bit 4 : 2 : 2 alebo 10-bit 4 : 2 : 0?",
+        "support": {
+          "headers": [
+            "Kamera",
+            "Hĺbka / vzorkovanie"
+          ],
+          "rows": [
+            [
+              "A",
+              "8 bitov/vzorka / 4 : 2 : 2"
+            ],
+            [
+              "B",
+              "10 bitov/vzorka / 4 : 2 : 0"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-06-C03",
+        "category": "master",
+        "question": "Máš jednominútový záznam Full HD (1920 × 1080) pri 25 fps a 10 bitoch na vzorku. Koľko teoretických GB obrazových dát vznikne pri 4 : 2 : 2 a pri 4 : 2 : 0 a aký je rozdiel? Počítaj tesný zápis bitov, bez zvuku, kontajnera a ďalšej kompresie; 1 B = 8 bitov, 1 GB = miliarda bajtov.",
+        "answers": [
+          "4 : 2 : 2 = 7,776 GB; 4 : 2 : 0 = 3,888 GB; úspora 3,888 GB.",
+          "4 : 2 : 2 = 5,832 GB; 4 : 2 : 0 = 7,776 GB; rozdiel 1,944 GB.",
+          "4 : 2 : 2 = 7,776 GB; 4 : 2 : 0 = 5,832 GB; úspora 1,944 GB.",
+          "4 : 2 : 2 = 62,208 GB; 4 : 2 : 0 = 46,656 GB; úspora 15,552 GB."
+        ],
+        "correct": 2,
+        "explanation": "Pri 4 : 2 : 2 sú 2 vzorky na pixel, teda 20 bitov/pixel. Pri 4 : 2 : 0 je to 1,5 × 10 = 15 bitov/pixel. Za 60 s vznikne 1920 × 1080 × 25 × 60 = 3 110 400 000 pixelov. Vynásobíme 20 alebo 15, vydelíme 8 a miliardou. Rozdiel 7,776 − 5,832 = 1,944 GB. Reálny súbor môže byť iný vplyvom kodeku a spôsobu uloženia.",
+        "source": "Vzorkovanie.docx, bity na pixel; téma 04, dátový tok; odvodená úloha.",
+        "title": "Dátový rozpočet pri rôznom vzorkovaní",
+        "support": {
+          "headers": [
+            "Parameter",
+            "Hodnota"
+          ],
+          "rows": [
+            [
+              "Rozlíšenie",
+              "1920 × 1080"
+            ],
+            [
+              "Snímková frekvencia",
+              "25 fps"
+            ],
+            [
+              "Dĺžka",
+              "60 s"
+            ],
+            [
+              "Bitová hĺbka",
+              "10 bitov/vzorka"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-06-C04",
+        "category": "master",
+        "question": "Na testovacom obraze sa striedajú dva riadky odlišnej farby A a B, ale jas Y je všade rovnaký. Každý riadok má rovnakú farbu po celej šírke. V zjednodušenom modeli podvzorkovania spriemeruješ farebné vzorky v každej skupine. Ktoré vzorkovanie lepšie zachová rozdiel medzi riadkami a ako sa porovná počet farebných vzoriek?",
+        "answers": [
+          "4 : 2 : 0 lepšie zachová rozdiel medzi riadkami; obe vzorkovania majú rovnaký počet farebných vzoriek.",
+          "4 : 1 : 1 lepšie zachová rozdiel medzi riadkami; má dvojnásobok farebných vzoriek.",
+          "Obe vzorkovania zachovajú rozdiel rovnako, keďže majú rovnaký počet farebných vzoriek.",
+          "4 : 1 : 1 lepšie zachová rozdiel medzi riadkami; obe vzorkovania majú rovnaký počet farebných vzoriek."
+        ],
+        "correct": 3,
+        "explanation": "4 : 1 : 1 zoskupuje štyri pixely v jednom riadku. V každom riadku sú farby rovnaké, takže ich rozdiel medzi riadkami ostane zachovaný. 4 : 2 : 0 zoskupuje bloky 2 × 2, teda spriemeruje A a B cez dva riadky. Obe zložky pritom majú pri oboch spôsoboch štvrtinu vzoriek oproti 4 : 4 : 4; rozdiel je v ich rozložení.",
+        "source": "Prezentácia, sn. 21–23; Vzorkovanie.docx, 4 : 2 : 0 a 4 : 1 : 1; modelová úloha.",
+        "title": "Rovnaký počet vzoriek, iné rozloženie",
+        "support": {
+          "headers": [
+            "Riadok",
+            "P1",
+            "P2",
+            "P3",
+            "P4"
+          ],
+          "rows": [
+            [
+              "1",
+              "A",
+              "A",
+              "A",
+              "A"
+            ],
+            [
+              "2",
+              "B",
+              "B",
+              "B",
+              "B"
+            ],
+            [
+              "3",
+              "A",
+              "A",
+              "A",
+              "A"
+            ],
+            [
+              "4",
+              "B",
+              "B",
+              "B",
+              "B"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "v2-06-C05",
+        "category": "master",
+        "question": "Dva susedné pixely majú RGB hodnoty P1 = (200, 0, 0) a P2 = (0, 0, 200). Preveď oba do YCbCr uvedenými vzorcami, každú hodnotu zaokrúhli na najbližšie celé číslo a potom pri 4 : 2 : 2 spriemeruj dvojice Cb a Cr. Aké hodnoty uložíš? Výpočet je modelový, v 8-bitovom plnom rozsahu.",
+        "answers": [
+          "Y1 = 60, Y2 = 23; spoločné Cb = 161, Cr = 170.",
+          "Spoločné Y = 42; Cb = 94 a 228, Cr = 228 a 112.",
+          "Y1 = 60, Y2 = 23; spoločné Cb = 170, Cr = 161.",
+          "Y1 = 200, Y2 = 200; spoločné Cb = 128, Cr = 128."
+        ],
+        "correct": 0,
+        "explanation": "P1: Y ≈ 59,8 → 60, Cb ≈ 94,26 → 94, Cr = 228. P2: Y ≈ 22,8 → 23, Cb = 228, Cr ≈ 111,74 → 112. Pri 4 : 2 : 2 zachováš obe Y hodnoty. Cb = (94 + 228) ÷ 2 = 161 a Cr = (228 + 112) ÷ 2 = 170. Z pôvodných šiestich vzoriek ostanú štyri, dve Y a po jednej Cb a Cr.",
+        "source": "Vzorkovanie.docx, konverzia z RGB do YCbCr a priemerovanie dvojíc; odvodená úloha.",
+        "title": "Od RGB až po podvzorkovanie 4 : 2 : 2",
+        "support": {
+          "headers": [
+            "Zložka",
+            "Vzorec"
+          ],
+          "rows": [
+            [
+              "Y",
+              "0,299R + 0,587G + 0,114B"
+            ],
+            [
+              "Cb",
+              "−0,1687R − 0,3313G + 0,5B + 128"
+            ],
+            [
+              "Cr",
+              "0,5R − 0,4187G − 0,0813B + 128"
+            ]
+          ]
+        }
+      }
+    ]
   }
 ];

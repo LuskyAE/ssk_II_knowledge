@@ -1,13 +1,15 @@
-# SSK II Knowledge v2.0.4 – témy 01 až 04
+# SSK II Knowledge v2.0.6 – témy 01 až 06
 
-Spoločný portál, 116 otázok a úloh:
+Spoločný portál, 174 otázok a úloh:
 - 01 Video štandardy: 17 kvíz + 7 prax + 5 MASTER.
 - 02 Frame rate a metódy snímania: 17 kvíz + 7 prax + 5 MASTER.
 - 03 Pomer strán a tvar pixelu: 17 kvíz + 7 prax + 5 MASTER.
 - 04 Kompresia videa: 17 kvíz + 7 prax + 5 MASTER.
+- 05 Video formáty a kontajnery: 17 kvíz + 7 prax + 5 MASTER.
+- 06 Farebné modely a vzorkovanie farieb: 17 kvíz + 7 prax + 5 MASTER.
 
-Zdrojové JSON tém 01 až 03 sú bitovo identické s verziou v2.0.3.
-Téma 04 je nová, pripravená na učiteľskú kontrolu.
+Zdrojové JSON tém 01 až 05 sú bitovo identické s verziou v2.0.5.
+Téma 06 je nová, pripravená na učiteľskú kontrolu.
 
 ## Aktualizácia GitHub Pages
 
@@ -21,10 +23,11 @@ Téma 04 je nová, pripravená na učiteľskú kontrolu.
    - https://luskyae.github.io/ssk_II_knowledge/?tema=02
    - https://luskyae.github.io/ssk_II_knowledge/?tema=03
    - https://luskyae.github.io/ssk_II_knowledge/?tema=04
+   - https://luskyae.github.io/ssk_II_knowledge/?tema=05
+   - https://luskyae.github.io/ssk_II_knowledge/?tema=06
 
-Staré súbory JSON pre kapitoly 05–06 a pôvodný topics.json môžu v repozitári
-zostať. Nové rozhranie ich nenačítava. Build skript vyberá len explicitne
-povolené kapitoly 01 až 04. Keď pribudne ďalšia skontrolovaná kapitola, pridaj
+Pôvodný topics.json môže v repozitári zostať. Nové rozhranie ho
+enačítava. Build skript vyberá len explicitne povolené kapitoly 01 až 06. Keď pribudne ďalšia skontrolovaná kapitola, pridaj
 ju do zoznamu enabled v build.py a spusti python3 build.py. Nenahrávaj balík,
 ktorý obsahuje len novú tému – vždy generuj spoločný data/topics.js.
 
@@ -32,8 +35,8 @@ ktorý obsahuje len novú tému – vždy generuj spoločný data/topics.js.
 
 - index.html – spoločné rozhranie, výber tém a kategórií.
 - style.css, app.js – štýly a aplikácia.
-- data/01_video_standardy.json, data/02_frame_rate.json, data/03_aspect_ratio.json, data/04_kompresia.json – otázky.
-- data/topics.js – spoločný dátový balík obsahujúci všetky štyri témy.
+- data/01_video_standardy.json, data/02_frame_rate.json, data/03_aspect_ratio.json, data/04_kompresia.json, data/05_formaty_kontajnery.json, data/06_farebne_modely.json – otázky.
+- data/topics.js – spoločný dátový balík obsahujúci všetkých šesť tém.
 - build.py – generuje dátový balík a samostatný offline HTML súbor.
 - test_logic.cjs – automatická kontrola aplikačnej logiky.
 - README.md – tento návod.
@@ -93,11 +96,80 @@ Spresnenia:
   uvedených závislostí, nie predpoveď správania každého skutočného kodeku.
 - Zdrojové učivo sa neupravovalo.
 
+## Téma 05 – zdroje a obsahová kontrola
+
+Podklady učiteľa: 01_Video.zip, zložka 07 Formáty - Kontajnery.
+- Formáty _ Kontajnery.pptx, snímky 2–11.
+- Formats_Containers-01.jpg až -03.jpg, pracovný zošit.
+- Kvízy I–IV – Video formáty a kontajnery, vrátane hodnotiaceho kľúča.
+
+Každá nová otázka obsahuje zdrojové pole source. Všetky štyri varianty
+kvízu boli zohľadnené. Praktické a MASTER úlohy používajú nové scenáre.
+
+Spresnenia:
+- Prípona je obvyklé vodidlo, nie záruka skutočného obsahu či kodeku.
+- Maximálne počty audio stôp sa môžu líšiť podľa špecifikácie a implementácie;
+  nepreberajú sa pevné alebo „neobmedzené“ hodnoty z prehľadových tabuliek.
+- Kompatibilita a alfa kanál závisia od kontajnera, kodeku, spôsobu
+  exportu a prehrávača. Konkrétne kombinácie v aplikačných úlohách sú
+  výslovne zadané požiadavky cieľových zariadení, nie univerzálna záruka.
+- Ogg je kontajner, Vorbis je stratový kodek. M4A môže obsahovať AAC alebo
+  ALAC. WAV/AIFF sa pri nekomprimovanom audiu uvádzajú výslovne s PCM,
+  DSD v uvedenom nekomprimovanom zapísaní.
+- Prevod kompatibilných stôp do iného kontajnera bez prekódovania je
+  vysvetlený priamo v zadaní MASTER, nejde o požiadavku poznať ďalší termín.
+- Z predchádzajúcich tém sa využíva výpočet bitrate (so všetkými audio
+  stopami a zadanou rezervou) a princíp, že bezstratový prevod
+  neobnovuje už stratené údaje.
+- Prezentácia, zošit a školské kvízy sa neupravovali.
+
+## Téma 06 – zdroje a obsahová kontrola
+
+Podklady učiteľa: 01_Video.zip, zložka 08 Vzorkovanie Farieb.
+- Farebné Modely.pptx, snímky 3–25.
+- Farebné Modely pre Video - Poznámky.docx.
+- Vzorkovanie.docx, vrátane vzorcov RGB → YCbCr.
+- YUV_ChromaSubsampling-01.jpg a -02.jpg, pracovný zošit.
+- Quiz.docx, všetkých päť otázok.
+
+Každá nová otázka obsahuje zdrojové pole source. Praktické a MASTER úlohy
+sú odvodené z učiva, vrátane vedomostí o rozlíšení, fps a dátovom toku.
+
+Spresnenia:
+- Bitová hĺbka je v zadaniach uvedená na kanál/vzorku alebo na pixel.
+  Počty farebných kombinácií sú teoretické pri použití všetkých kódov.
+  Pri 48-bitovom RGB je 2^48 = 281 474 976 710 656 kombinácií,
+  teda približne 281 biliónov (správne v prezentácii; v poznámkach
+  je omylom uvedených 281 miliárd).
+- Y je jasová informácia v zmysle zjednodušeného školského výkladu.
+  U/V a Cb/Cr sú príbuzné jasovo-farebné modely, nie totožné číselné zložky.
+- Pokles počtu farebných vzoriek o 75 % pri 4 : 2 : 0 a 4 : 1 : 1
+  sa nevzťahuje na celkový objem videa ani na vnímanú kvalitu.
+- Plné rozlíšenie Y platí pre samotný proces podvzorkovania, nie
+  automaticky pre ďalšiu stratovú kompresiu. Ani 4 : 4 : 4 samo
+  osebe nezaručuje bezstratové alebo nekomprimované video.
+- Pri výpočtoch 4 : 2 : 0 a 4 : 1 : 1 sú použité zjednodušené
+  modely priestorových skupín pre progresívny obraz; poloha vzoriek
+  a filtre v reálnych formátoch sa môžu líšiť.
+- Výpočty objemu sú teoretické, s tesne zapísanými bitmi bez audia,
+  kontajnera a ďalšej kompresie; jednotky sú výslovne uvedené.
+- V zadaniach konverzie RGB → YCbCr sa používajú zadané zaokrúhlené
+  koeficienty z Vzorkovanie.docx pre 8-bitový plný rozsah, nie
+  všeobecný postup pre všetky farebné normy. Vzorce sú vždy súčasťou zadania.
+- Nová schéma vzorkovania je nakreslená priamo v aplikácii a má
+  textový alternatívny popis.
+- Zdrojové učivo sa neupravovalo.
+
 ## Kontrola
 
-node test_logic.cjs – úspešne otestovaných všetkých 116 otázok, zobrazenie
-štyroch tém, QR trasy 01 až 04, premiešavanie odpovedí, vyhodnotenie, tréning
+node test_logic.cjs – úspešne otestovaných všetkých 174 otázok, zobrazenie
+šiestich tém, QR trasy 01 až 06, premiešavanie odpovedí, vyhodnotenie, tréning
 chybných odpovedí, MASTER, nezávislý pokrok, reset, neplatné trasy, podporné
-tabuľky a schéma tvaru pixelu. Výpočty aj závislosti referenčných snímok
-v téme 04 boli overené nezávisle od logiky aplikácie. Vizuálny test v reálnom prehliadači ešte
+tabuľky, schéma tvaru pixelu a schéma chroma subsamplingu. Výpočty aj závislosti referenčných snímok
+v téme 04 boli overené nezávisle od logiky aplikácie. V téme 05 boli
+nezávisle overené kombinácie kodekov podľa daných podmienok, počet
+potrebných prekódovaní, postupy pri audio kópiách a výpočet bitrate.
+V téme 06 boli nezávisle overené počty kódových kombinácií, priestorových
+vzoriek, bitov na pixel, objem dát, priemerovanie vzoriek a konverzia RGB
+→ YCbCr. Vizuálny test v reálnom prehliadači ešte
 nebol vykonaný (lokálna binárka Chromium nie je dostupná).

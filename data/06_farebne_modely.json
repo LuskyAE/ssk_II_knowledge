@@ -1,1585 +1,547 @@
 {
   "id": "06",
-  "title": "Farebné modely pre video",
-  "version": "1.0",
+  "title": "Farebné modely a vzorkovanie farieb",
+  "description": "RGB, YUV/YCbCr, bitová hĺbka, chroma subsampling a výpočty.",
+  "version": "2.0-pilot.1",
   "questions": [
     {
-      "id": "v06-001",
-      "subtopic": "RGB a aditívne miešanie svetla",
-      "level": 1,
-      "question": "Ktoré tri svetlá tvoria základ modelu RGB?",
+      "id": "v2-06-A01",
+      "category": "quiz",
+      "question": "Na akom princípe funguje farebný model RGB?",
       "answers": [
-        "Červené, zelené a modré",
-        "Červené, zelené a žlté",
-        "Azúrové, purpurové a žlté",
-        "Červené, biele a modré"
+        "Na miešaní červeného, zeleného a modrého svetla.",
+        "Na miešaní červenej, zelenej a modrej tlačovej farby.",
+        "Na oddelenom ukladaní jasu a dvoch farebných rozdielov.",
+        "Na miešaní azúrovej, purpurovej a žltej tlačovej farby."
       ],
       "correct": 0,
-      "explanation": "R, G a B označujú červenú, zelenú a modrú zložku svetla."
+      "explanation": "RGB je aditívny model: pridávaním a miešaním farebného svetla R, G a B vytvárame odtiene farieb. Používa sa napríklad v monitoroch, televízoroch a mobiloch.",
+      "source": "Prezentácia, sn. 3; zošit, s. 1; kvíz, otázka 4."
     },
     {
-      "id": "v06-002",
-      "subtopic": "RGB a aditívne miešanie svetla",
-      "level": 1,
-      "question": "Čo znamená, že RGB je aditívny farebný model?",
+      "id": "v2-06-A02",
+      "category": "quiz",
+      "question": "Čo vyjadruje bitová hĺbka jedného farebného kanála?",
       "answers": [
-        "Farba vzniká odoberaním svetla farebnými pigmentmi.",
-        "Farba sa ukladá ako jedna hodnota svetlosti.",
-        "Farba vzniká sčítaním príspevkov farebných svetiel.",
-        "Farba vzniká zmenou rozlíšenia svetelných bodov."
+        "Počet farebných kanálov v obraze.",
+        "Počet bitov použitých na zápis jednej hodnoty daného kanála.",
+        "Počet pixelov horizontálne.",
+        "Počet farebných snímok za sekundu."
+      ],
+      "correct": 1,
+      "explanation": "Bitová hĺbka určuje počet možných úrovní hodnoty kanála. Pri n bitoch je to 2 na n-tú rôznych hodnôt, ak sa využijú všetky kódy.",
+      "source": "Prezentácia, sn. 4–6; zošit, s. 1."
+    },
+    {
+      "id": "v2-06-A03",
+      "category": "quiz",
+      "question": "RGB obraz používa 8 bitov na každý z troch kanálov. Koľko bitov pripadá na jeden pixel a koľko farebných kombinácií možno zakódovať pri plnom rozsahu?",
+      "answers": [
+        "8 bitov; 256 kombinácií.",
+        "24 bitov; 256 kombinácií.",
+        "24 bitov; 16 777 216 kombinácií.",
+        "30 bitov; približne 1 miliardu kombinácií."
       ],
       "correct": 2,
-      "explanation": "Každý rozsvietený kanál pridáva svoj príspevok k výslednému svetlu."
+      "explanation": "Každý kanál môže mať 2⁸ = 256 hodnôt. Tri kanály spolu potrebujú 8 × 3 = 24 bitov a umožňujú 256³ = 16 777 216 kombinácií.",
+      "source": "Prezentácia, sn. 5–6; Farebné Modely pre Video – Poznámky."
     },
     {
-      "id": "v06-003",
-      "subtopic": "RGB a aditívne miešanie svetla",
-      "level": 1,
-      "question": "Ktoré dve zložky RGB vytvoria pri aditívnom miešaní žltú pri plnej intenzite oboch?",
+      "id": "v2-06-A04",
+      "category": "quiz",
+      "question": "Koľko rôznych hodnôt môže mať jeden 10-bitový farebný kanál, ak využíva celý rozsah kódov?",
       "answers": [
-        "Červená a modrá",
-        "Zelená a modrá",
-        "Červená a zelená",
-        "Všetky tri rovnako"
-      ],
-      "correct": 2,
-      "explanation": "Červené svetlo v kombinácii so zeleným vytvára žltú."
-    },
-    {
-      "id": "v06-004",
-      "subtopic": "RGB a aditívne miešanie svetla",
-      "level": 1,
-      "question": "Ktorá dvojica rovnako silných primárnych svetiel vytvára azúrovú?",
-      "answers": [
-        "Červené a modré",
-        "Červené a zelené",
-        "Zelené a modré",
-        "Azúrové a zelené"
-      ],
-      "correct": 2,
-      "explanation": "Azúrová je pri aditívnom miešaní kombináciou zelenej a modrej."
-    },
-    {
-      "id": "v06-005",
-      "subtopic": "RGB a aditívne miešanie svetla",
-      "level": 1,
-      "question": "Ktoré dve plne svietiace zložky RGB vytvárajú purpurovú?",
-      "answers": [
-        "Zelená a modrá",
-        "Červená a zelená",
-        "Červená a biela",
-        "Červená a modrá"
+        "256.",
+        "1000.",
+        "1 073 741 824.",
+        "1024."
       ],
       "correct": 3,
-      "explanation": "Pri aditívnom miešaní vzniká purpurová kombináciou červenej a modrej."
+      "explanation": "2¹⁰ = 1024 možných hodnôt (0 až 1023). RGB s 10 bitmi na každý z troch kanálov používa 30 bitov na pixel, teda vyše miliardu možných farebných kombinácií.",
+      "source": "Prezentácia, sn. 4–6; zošit, s. 1."
     },
     {
-      "id": "v06-006",
-      "subtopic": "RGB a aditívne miešanie svetla",
-      "level": 1,
-      "question": "Čo predstavuje čiernu v RGB s hodnotami v plnom rozsahu?",
+      "id": "v2-06-A05",
+      "category": "quiz",
+      "question": "Ak RGB používa 12 bitov na každý kanál a nemá alfa kanál, koľko bitov pripadá na pixel? A pri 16 bitoch na kanál?",
       "answers": [
-        "Všetky tri zložky na minime.",
-        "Všetky tri zložky na maxime.",
-        "Jednu zložku na maxime a dve na minime.",
-        "Dve zložky na maxime a jednu na minime."
+        "36 bitov; 48 bitov.",
+        "12 bitov; 16 bitov.",
+        "24 bitov; 32 bitov.",
+        "48 bitov; 64 bitov."
       ],
       "correct": 0,
-      "explanation": "Pri minimálnej hodnote všetkých troch kanálov v plnom rozsahu je výsledný signál čierny."
+      "explanation": "RGB má tri kanály. 12 × 3 = 36 bitov (približne 68,7 miliardy kombinácií) a 16 × 3 = 48 bitov (približne 281 biliónov kombinácií). Ide o matematicky možné kombinácie pri plnom rozsahu.",
+      "source": "Prezentácia, sn. 6; zošit, s. 1."
     },
     {
-      "id": "v06-007",
-      "subtopic": "RGB a aditívne miešanie svetla",
-      "level": 1,
-      "question": "Kde sa bežne využíva aditívny princíp RGB na vytváranie obrazu?",
+      "id": "v2-06-A06",
+      "category": "quiz",
+      "question": "V čom je základný rozdiel medzi RGB a modelom YUV/YCbCr, ktorý sa využíva pri spracovaní videa?",
       "answers": [
-        "Pri miešaní tlačových farieb",
-        "V čiernobielej fototlači",
-        "Na obrazovke monitora",
-        "Pri výbere farebného atramentu"
+        "RGB oddeľuje jas od farby, zatiaľ čo YUV/YCbCr má iba tri základné farby.",
+        "YUV/YCbCr oddeľuje jasovú informáciu od farebnej.",
+        "RGB obsahuje iba jas a YUV/YCbCr iba farbu.",
+        "YUV/YCbCr ukladá iba čiernobiely obraz."
+      ],
+      "correct": 1,
+      "explanation": "RGB priamo pracuje s intenzitami R, G a B. Model YUV/YCbCr má samostatnú jasovú zložku Y a samostatné farebné rozdielové zložky, čo uľahčuje vzorkovanie farieb.",
+      "source": "Prezentácia, sn. 9–14, 19; kvíz, otázky 1 a 5."
+    },
+    {
+      "id": "v2-06-A07",
+      "category": "quiz",
+      "question": "Čo vyjadruje zložka Y v modeli YUV/YCbCr?",
+      "answers": [
+        "Červenú farebnú zložku mínus jas.",
+        "Modrú farebnú zložku mínus jas.",
+        "Jasovú informáciu – svetlosť a tmavosť obrazu.",
+        "Priehľadnosť obrazu."
       ],
       "correct": 2,
-      "explanation": "Monitor vytvára farbu kombináciou svetla červených, zelených a modrých prvkov."
+      "explanation": "Y nesie jasovú informáciu. Samotné zobrazenie Y ako sivej škály ukáže svetlé a tmavé detaily scény.",
+      "source": "Prezentácia, sn. 10–12; zošit, s. 1; kvíz, otázky 2 a 4."
     },
     {
-      "id": "v06-008",
-      "subtopic": "RGB a aditívne miešanie svetla",
-      "level": 1,
-      "question": "Čo označuje písmeno G v zápise RGB?",
+      "id": "v2-06-A08",
+      "category": "quiz",
+      "question": "Ktoré priradenie farebných zložiek je podľa učiva správne?",
       "answers": [
-        "Zelenú zložku",
-        "Sivú zložku",
-        "Jasovú zložku",
-        "Žltú zložku"
+        "U (Cb) – červená mínus jas; V (Cr) – modrá mínus jas.",
+        "U (Cb) – zelená mínus jas; V (Cr) – čierna mínus jas.",
+        "U (Cb) – jas; V (Cr) – informácia o priehľadnosti.",
+        "U (Cb) – informácia o modrej mínus jas; V (Cr) – informácia o červenej mínus jas."
+      ],
+      "correct": 3,
+      "explanation": "V zjednodušenom vyjadrení sú U/Cb odvodené od rozdielu modrej zložky a jasu, V/Cr od rozdielu červenej zložky a jasu. V digitálnom YCbCr sa tieto rozdiely ďalej škálujú a kódujú.",
+      "source": "Prezentácia, sn. 12, 17; zošit, s. 1; kvíz, otázka 2."
+    },
+    {
+      "id": "v2-06-A09",
+      "category": "quiz",
+      "question": "Prečo sa pri videu často znižuje rozlíšenie farebných zložiek, ale jasová zložka sa ponecháva v plnom priestorovom rozlíšení?",
+      "answers": [
+        "Ľudské oko je spravidla citlivejšie na jemné zmeny jasu než na jemné farebné detaily.",
+        "Ľudské oko je vždy citlivejšie na farbu než na jas.",
+        "Jasová zložka vôbec neovplyvňuje to, čo vidíme.",
+        "Farebné zložky obsahujú presne tie isté údaje ako jas."
       ],
       "correct": 0,
-      "explanation": "G je skratka anglického green."
+      "explanation": "V mnohých scénach je časť farebných detailov možné zredukovať s menším viditeľným dopadom. Jasové detaily zostávajú v plnom priestorovom rozlíšení pri samotnom podvzorkovaní.",
+      "source": "Prezentácia, sn. 13–14; kvíz, otázky 3 a 5."
     },
     {
-      "id": "v06-009",
-      "subtopic": "RGB a aditívne miešanie svetla",
-      "level": 2,
-      "question": "Ktorá trojica predstavuje bielu v 8-bitovom RGB s plným rozsahom?",
+      "id": "v2-06-A10",
+      "category": "quiz",
+      "question": "Ktoré priradenie názvov farebných modelov a ich používania je správne podľa prezentácie?",
       "answers": [
-        "255, 255, 0",
-        "0, 0, 255",
-        "255, 255, 255",
-        "0, 0, 0"
+        "YUV – digitálne video; YCbCr – analógový TV signál; YPbPr – digitálna RGB paleta.",
+        "YUV – analógový TV signál; YCbCr – digitálne video; YPbPr – analógové komponentné video.",
+        "YUV – model tlače; YCbCr – monochromatický obraz; YPbPr – digitálna paleta.",
+        "YUV – analógový TV signál; YCbCr – analógové komponentné video; YPbPr – digitálne video."
+      ],
+      "correct": 1,
+      "explanation": "YUV sa spája s analógovým farebným TV signálom. YCbCr je digitálne kódovanie jasu a farby; YPbPr sa používa pri analógovom komponentnom videu. Vo videopraxi sa názov YUV často používa aj voľne pre YCbCr.",
+      "source": "Prezentácia, sn. 17; zošit, s. 2; Farebné Modely pre Video – Poznámky."
+    },
+    {
+      "id": "v2-06-A11",
+      "category": "quiz",
+      "question": "Čo robí technika chroma subsampling (podvzorkovanie farieb)?",
+      "answers": [
+        "Znižuje počet všetkých snímok za sekundu.",
+        "Zväčšuje počet farebných vzoriek bez zmeny objemu dát.",
+        "Znižuje počet farebných vzoriek, Y ponecháva v plnom priestorovom rozlíšení.",
+        "Znižuje rozlíšenie jasovej zložky Y a zachováva všetky farebné vzorky."
       ],
       "correct": 2,
-      "explanation": "V plnom rozsahu je 255 maximum. Maximá všetkých troch zložiek dávajú bielu."
+      "explanation": "Menej vzoriek Cb a Cr znamená menej dát potrebných na zápis farieb. Podvzorkovanie je iné než zníženie bitovej hĺbky či fps.",
+      "source": "Prezentácia, sn. 20–23; kvíz, otázky 3–4."
     },
     {
-      "id": "v06-010",
-      "subtopic": "RGB a aditívne miešanie svetla",
-      "level": 2,
-      "question": "Ktorý pixel je v 8-bitovom RGB s plným rozsahom neutrálny sivý medzi čiernou a bielou?",
+      "id": "v2-06-A12",
+      "category": "quiz",
+      "question": "Čo znamená označenie farebného vzorkovania 4 : 4 : 4?",
       "answers": [
-        "96, 96, 0",
-        "96, 96, 96",
-        "0, 96, 96",
-        "96, 0, 96"
-      ],
-      "correct": 1,
-      "explanation": "Tri rovnaké medzihodnoty zložiek vytvárajú sivý odtieň."
-    },
-    {
-      "id": "v06-011",
-      "subtopic": "RGB a aditívne miešanie svetla",
-      "level": 2,
-      "question": "Ako zmeníš 8-bitový RGB pixel (255, 255, 0) na (255, 0, 0)?",
-      "answers": [
-        "Znížiš hodnotu R na nulu.",
-        "Zvýšiš hodnotu B na maximum.",
-        "Znížiš R aj G na nulu.",
-        "Znížiš hodnotu G na nulu."
+        "Farebné zložky majú polovicu vzoriek v každom riadku.",
+        "Farebné zložky majú štvrtinu pôvodných vzoriek.",
+        "Jasová zložka Y má polovicu pôvodných vzoriek.",
+        "Každý pixel má vlastnú vzorku Y, Cb aj Cr; farba nie je podvzorkovaná."
       ],
       "correct": 3,
-      "explanation": "Z pôvodnej červenej a zelenej zostane po vypnutí zelenej červená."
+      "explanation": "Pri 4 : 4 : 4 majú všetky tri zložky rovnaké priestorové rozlíšenie. Samotné označenie však neznamená, že celé video je bezstratové alebo nekomprimované.",
+      "source": "Prezentácia, sn. 23; zošit, s. 2; kvíz, otázka 3."
     },
     {
-      "id": "v06-012",
-      "subtopic": "RGB a aditívne miešanie svetla",
-      "level": 2,
-      "question": "Pixel má R = 0, G = 0 a B = 255. Čo vznikne, ak pri plnom rozsahu zvýšiš iba G na 255?",
+      "id": "v2-06-A13",
+      "category": "quiz",
+      "question": "Ako sú vzorkované farebné zložky pri 4 : 2 : 2 v porovnaní s 4 : 4 : 4?",
       "answers": [
-        "Purpurová",
-        "Azúrová",
-        "Žltá",
-        "Biela"
-      ],
-      "correct": 1,
-      "explanation": "Po zmene sú na maxime zelená a modrá."
-    },
-    {
-      "id": "v06-013",
-      "subtopic": "RGB a aditívne miešanie svetla",
-      "level": 2,
-      "question": "Prečo sa tá istá kombinácia dvoch farieb svetla nemusí správať ako miešanie dvoch tlačových farieb?",
-      "answers": [
-        "Svetlá aj pigmenty vždy sčítavajú vyžiarené svetlo.",
-        "Svetlá sa sčítavajú, kým pigmenty časť dopadajúceho svetla pohlcujú.",
-        "Pigmenty pridávajú vlastné svetlo, kým svetlá ho pohlcujú.",
-        "Rozdiel spočíva iba v rozlíšení tlače a displeja."
-      ],
-      "correct": 1,
-      "explanation": "RGB opisuje aditívne miešanie svetla. Pigmenty menia to, ktoré zložky dopadajúceho svetla sa odrazia."
-    },
-    {
-      "id": "v06-014",
-      "subtopic": "RGB a aditívne miešanie svetla",
-      "level": 3,
-      "question": "V 8-bitovom RGB s plným rozsahom chceš z azúrovej (0, 255, 255) vytvoriť neutrálnu sivú a zachovať pôvodné R. Dá sa to?",
-      "answers": [
-        "Áno, stačí ponechať rovnaké hodnoty G a B nad nulou.",
-        "Nie, rovnosť s R = 0 vytvorí iba čiernu.",
-        "Áno, stačí nastaviť G na 0 a ponechať B na maxime.",
-        "Nie, sivá vyžaduje, aby všetky tri zložky boli na maxime."
-      ],
-      "correct": 1,
-      "explanation": "Neutrálna sivá medzi čiernou a bielou vyžaduje tri rovnaké medzihodnoty. Pri pevnom R = 0 taká trojica nevznikne."
-    },
-    {
-      "id": "v06-015",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 1,
-      "question": "Čo označuje údaj „10 bitov na zložku“?",
-      "answers": [
-        "Celý pixel so všetkými zložkami je zapísaný desiatimi bitmi.",
-        "Obraz má desať rôznych farebných zložiek.",
-        "Každá zložka má desať možných hodnôt.",
-        "Každá vzorka jednej zložky je zapísaná desiatimi bitmi."
-      ],
-      "correct": 3,
-      "explanation": "Bitová hĺbka určuje počet bitov na jednu vzorku zložky."
-    },
-    {
-      "id": "v06-016",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 1,
-      "question": "Ktorý zápis dáva počet možných bitových kódov jednej n-bitovej zložky?",
-      "answers": [
-        "2ⁿ",
-        "2 × n",
-        "n²",
-        "n + 2"
+        "Majú polovičný počet vzoriek vodorovne, ale počet riadkov je rovnaký.",
+        "Majú polovičný počet vzoriek zvisle, ale plnú šírku.",
+        "Majú polovičný počet vzoriek vodorovne aj zvisle.",
+        "Majú štvrtinový počet vzoriek vodorovne, ale plnú výšku."
       ],
       "correct": 0,
-      "explanation": "Každý z n bitov má dve hodnoty, takže počet kombinácií je 2ⁿ."
+      "explanation": "Pri 4 : 2 : 2 pripadá jedna Cb a jedna Cr vzorka na dvojicu susedných pixelov v jednom riadku. Každá farebná zložka tak má polovicu počtu vzoriek oproti 4 : 4 : 4.",
+      "source": "Prezentácia, sn. 23; zošit, s. 2; Vzorkovanie.docx."
     },
     {
-      "id": "v06-017",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 1,
-      "question": "Koľko možných kódových hodnôt má jedna 8-bitová zložka?",
+      "id": "v2-06-A14",
+      "category": "quiz",
+      "question": "Ktorý zápis zodpovedá schéme, v ktorej má Y vzorku pre každý pixel a každá farebná vzorka pokrýva blok 2 × 2 pixelov?",
       "answers": [
-        "255",
-        "128",
-        "512",
-        "256"
-      ],
-      "correct": 3,
-      "explanation": "Osem bitov dáva 2⁸ = 256 kódov. Pri plnom rozsahu sa číslujú od 0 do 255."
-    },
-    {
-      "id": "v06-018",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 1,
-      "question": "Ktorá bitová hĺbka ponúka najviac kódov na jednu zložku?",
-      "answers": [
-        "12 bitov",
-        "10 bitov",
-        "8 bitov",
-        "16 bitov"
-      ],
-      "correct": 3,
-      "explanation": "S každým ďalším bitom sa počet možných kódov zdvojnásobí."
-    },
-    {
-      "id": "v06-019",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 1,
-      "question": "Ktorý jav môže vyššia bitová hĺbka obmedziť v plynulom gradiente?",
-      "answers": [
-        "Chvenie pohybu spôsobené nízkou snímkovou frekvenciou",
-        "Viditeľné pásy medzi susednými odtieňmi",
-        "Zmenu tvaru pri nesprávnom pomere strán",
-        "Rozmazanie okrajov spôsobené chybným zaostrením"
+        "4 : 4 : 4.",
+        "4 : 2 : 0.",
+        "4 : 2 : 2.",
+        "4 : 1 : 1."
       ],
       "correct": 1,
-      "explanation": "Viac kódových úrovní umožní menšie skoky v prechode."
+      "explanation": "V bežnom progresívnom modeli 4 : 2 : 0 sa znižuje počet farebných vzoriek na polovicu vodorovne aj zvisle. Na blok 2 × 2 pixelov pripadá jedna Cb a jedna Cr vzorka.",
+      "source": "Prezentácia, sn. 21–23; zošit, s. 2; Vzorkovanie.docx.",
+      "visual": "chroma-420",
+      "alt": "Schéma 4 × 2 pixelov: Y má osem jednotlivých vzoriek; Cb aj Cr majú po dve vzorky, každá pokrýva dva stĺpce a dva riadky."
     },
     {
-      "id": "v06-020",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 1,
-      "question": "Ktorý údaj opisuje bitovú hĺbku zložiek videa?",
+      "id": "v2-06-A15",
+      "category": "quiz",
+      "question": "Ako sú vzorkované farebné zložky pri 4 : 1 : 1?",
       "answers": [
-        "10 bitov na zložku",
-        "4:2:2",
-        "1 920 × 1 080 px",
-        "25 snímok za sekundu"
+        "Majú polovičný počet vzoriek vodorovne aj zvisle.",
+        "Majú polovičný počet vzoriek vodorovne a plný počet riadkov.",
+        "Majú štvrtinový počet vzoriek vodorovne a plný počet riadkov.",
+        "Majú plné rozlíšenie v oboch smeroch."
+      ],
+      "correct": 2,
+      "explanation": "Pri 4 : 1 : 1 pripadá jedna Cb a jedna Cr vzorka na štyri susedné pixely v jednom riadku. Každá farebná zložka má štvrtinu vzoriek 4 : 4 : 4. Tento spôsob sa používal napríklad v niektorých starších digitálnych videoformátoch.",
+      "source": "Prezentácia, sn. 23; Vzorkovanie.docx; zošit, s. 2."
+    },
+    {
+      "id": "v2-06-A16",
+      "category": "quiz",
+      "question": "Pri 4 : 2 : 0 má každá farebná zložka o 75 % menej vzoriek než pri 4 : 4 : 4. Čo presne tento údaj znamená?",
+      "answers": [
+        "O 75 % sa vždy zmenší celý videosúbor.",
+        "Y stratí 75 % vzoriek a Cb aj Cr zostanú nezmenené.",
+        "Bitová hĺbka každého kanála sa zníži o 75 %.",
+        "Každá zložka Cb a Cr má štvrtinu pôvodného počtu vzoriek, Y ostáva v plnom rozlíšení."
+      ],
+      "correct": 3,
+      "explanation": "Zníži sa počet farebných vzoriek: polovica šírky krát polovica výšky = štvrtina. Nejde o stratu 75 % všetkých dát ani o merateľnú stratu 75 % vnímanej kvality.",
+      "source": "Prezentácia, sn. 23; Farebné Modely pre Video – Poznámky; kvíz, otázka 3."
+    },
+    {
+      "id": "v2-06-A17",
+      "category": "quiz",
+      "question": "Ktoré priradenie farebného vzorkovania k jeho typickému využitiu je podľa učiva správne?",
+      "answers": [
+        "4 : 4 : 4 – náročná postprodukcia; 4 : 2 : 2 – televízna produkcia; 4 : 2 : 0 – bežná distribúcia a streamovanie.",
+        "4 : 4 : 4 – bežná distribúcia; 4 : 2 : 2 – televízna produkcia; 4 : 2 : 0 – náročná postprodukcia.",
+        "4 : 4 : 4 – televízna produkcia; 4 : 2 : 2 – bežná distribúcia; 4 : 2 : 0 – náročná postprodukcia.",
+        "4 : 4 : 4 – bežná distribúcia; 4 : 2 : 2 – náročná postprodukcia; 4 : 2 : 0 – televízna produkcia."
       ],
       "correct": 0,
-      "explanation": "Bity na zložku opisujú presnosť jej kódovania."
+      "explanation": "4 : 4 : 4 zachováva najviac priestorových farebných vzoriek. 4 : 2 : 2 je bežná profesionálna voľba a 4 : 2 : 0 šetrí dáta pri bežnej distribúcii. Ide o typické použitie, nie výlučné pravidlo.",
+      "source": "Prezentácia, sn. 23–25; zošit, s. 2."
     },
     {
-      "id": "v06-021",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 1,
-      "question": "Koľko možných kódov má jeden bit?",
+      "id": "v2-06-B01",
+      "category": "practice",
+      "question": "Pri úprave videa potrebuješ plynulo meniť farebný prechod na oblohe. Kamera umožňuje 8-bitový alebo 10-bitový záznam na kanál. Ostatné vlastnosti záznamu sú rovnaké. Ktorá voľba ti poskytne viac jemných úrovní pre úpravy?",
       "answers": [
-        "1",
-        "2",
-        "4",
-        "8"
+        "8-bitový záznam.",
+        "10-bitový záznam.",
+        "Obe voľby majú rovnaký počet úrovní.",
+        "Rozhoduje iba snímková frekvencia."
       ],
       "correct": 1,
-      "explanation": "Jeden bit môže byť 0 alebo 1."
+      "explanation": "8 bitov poskytuje 256 možných hodnôt na kanál, 10 bitov 1024. Vyššia bitová hĺbka umožňuje jemnejšie prechody a môže znížiť riziko viditeľných skokov v odtieňoch.",
+      "source": "Prezentácia, sn. 4–6; zošit, s. 1; aplikácia na farebné úpravy.",
+      "title": "Plynulý farebný prechod"
     },
     {
-      "id": "v06-022",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 1,
-      "question": "Čo sa pri vyššej bitovej hĺbke a rovnakom obrazovom rozlíšení priamo zvyšuje?",
+      "id": "v2-06-B02",
+      "category": "practice",
+      "question": "Pri kontrole videa má modré logo a červené pozadie v určitom mieste rovnakú hodnotu Y, ale odlišné Cb a Cr. Zobrazíš iba jasovú zložku Y ako sivú škálu. Ako budú tieto miesta vyzerať?",
       "answers": [
-        "Počet pixelov v jednom riadku.",
-        "Počet snímok za sekundu.",
-        "Počet zložiek v modeli RGB.",
-        "Počet možných kódov na vzorku."
-      ],
-      "correct": 3,
-      "explanation": "Hĺbka mení spôsob zápisu zložky. Počet pixelov určuje rozlíšenie."
-    },
-    {
-      "id": "v06-023",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 2,
-      "question": "Koľko možných kódových hodnôt má jedna 10-bitová zložka?",
-      "answers": [
-        "1 023",
-        "1 024",
-        "256",
-        "4 096"
-      ],
-      "correct": 1,
-      "explanation": "Desať bitov vytvorí 2¹⁰ = 1 024 rôznych kódov."
-    },
-    {
-      "id": "v06-024",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 2,
-      "question": "Koľko bitov má pixel RGB pri 12 bitoch na zložku a bez alfa kanála?",
-      "answers": [
-        "12",
-        "24",
-        "36",
-        "30"
+        "Modré miesto bude vždy tmavšie.",
+        "Červené miesto bude vždy svetlejšie.",
+        "Budú mať rovnaký odtieň sivej, hoci v plnofarebnom obraze sa líšia.",
+        "V sivej škále zostane zachovaná modrá aj červená farba."
       ],
       "correct": 2,
-      "explanation": "Každá z troch zložiek spotrebuje 12 bitov, spolu 36."
+      "explanation": "Pri zobrazení iba Y sa farebné rozdiely Cb a Cr nepoužijú. Miesta s rovnakou hodnotou Y preto v takejto sivej škále vyzerajú rovnako svetlé.",
+      "source": "Prezentácia, sn. 9–14; zošit, s. 1; aplikácia na kontrolu zložiek.",
+      "title": "Kontrola jasovej zložky"
     },
     {
-      "id": "v06-025",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 2,
-      "question": "Koľko bitov na jednu zložku má 24-bitový pixel RGB, ak majú všetky tri zložky rovnakú hĺbku a alfa kanál chýba?",
+      "id": "v2-06-B03",
+      "category": "practice",
+      "question": "Natáčaš postavu pred zeleným pozadím a budeš presne oddeľovať jemné vlasy od pozadia. Kamera ponúka 4 : 4 : 4, 4 : 2 : 2, 4 : 2 : 0 aj 4 : 1 : 1 pri rovnakej bitovej hĺbke a ostatných podmienkach. Ktoré vzorkovanie poskytne najviac priestorových farebných detailov pre kľúčovanie?",
       "answers": [
-        "6",
-        "8",
-        "12",
-        "24"
-      ],
-      "correct": 1,
-      "explanation": "Dvadsaťštyri bitov rozdelíš medzi tri zložky, teda 24 ÷ 3 = 8."
-    },
-    {
-      "id": "v06-026",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 2,
-      "question": "Koľkokrát viac možných kódov má jedna 10-bitová zložka ako jedna 8-bitová?",
-      "answers": [
-        "2-krát",
-        "8-krát",
-        "256-krát",
-        "4-krát"
+        "4 : 2 : 0.",
+        "4 : 1 : 1.",
+        "4 : 2 : 2.",
+        "4 : 4 : 4."
       ],
       "correct": 3,
-      "explanation": "Dva bity navyše dávajú štyri kombinácie kódu za každú pôvodnú kombináciu."
+      "explanation": "Pri 4 : 4 : 4 nie sú Cb a Cr podvzorkované. Zachovanie jemných farebných hraníc je pri oddeľovaní zeleného pozadia výhodné. Výsledok závisí aj od osvetlenia, záznamu a ďalšej kompresie.",
+      "source": "Prezentácia, sn. 23–25; aplikácia na kľúčovanie farby.",
+      "title": "Green screen a jemné hrany"
     },
     {
-      "id": "v06-027",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 2,
-      "question": "Ktorý rozsah obsahuje všetky celočíselné kódy jednej 8-bitovej zložky v plnom rozsahu?",
+      "id": "v2-06-B04",
+      "category": "practice",
+      "question": "Pracuješ s Full HD videom 1920 × 1080 vo vzorkovaní 4 : 2 : 2. Jasová zložka Y má 1920 × 1080 vzoriek. Aké rozmery má každá z farebných zložiek Cb a Cr v tomto modeli?",
       "answers": [
-        "0 až 256",
-        "1 až 255",
-        "0 až 254",
-        "0 až 255"
-      ],
-      "correct": 3,
-      "explanation": "Počet hodnôt je 256 vrátane nuly, takže najväčší kód je 255."
-    },
-    {
-      "id": "v06-028",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 2,
-      "question": "Koľko možných kódov má jedna 12-bitová zložka?",
-      "answers": [
-        "4 095",
-        "1 024",
-        "12 000",
-        "4 096"
-      ],
-      "correct": 3,
-      "explanation": "Počet kódov je 2¹² = 4 096. Pri plnom rozsahu je najväčší kód 4 095."
-    },
-    {
-      "id": "v06-029",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 2,
-      "question": "Ako vypočítaš počet kombinácií 8-bitového RGB v plnom rozsahu?",
-      "answers": [
-        "256 + 256 + 256",
-        "256 × 256 × 256",
-        "8 × 8 × 8",
-        "2⁸ × 3"
-      ],
-      "correct": 1,
-      "explanation": "Každú hodnotu R možno spárovať s každou z 256 hodnôt G aj B."
-    },
-    {
-      "id": "v06-030",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 2,
-      "question": "Čo vieš vyvodiť z prechodu z 8 na 10 bitov na zložku pri inak rovnakom signáli?",
-      "answers": [
-        "Vzorkovanie sa automaticky zmení z 4:2:0 na 4:4:4.",
-        "Medzi krajnými hodnotami je k dispozícii jemnejšie odstupňovanie.",
-        "Rastie počet obrazových bodov vo vodorovnom smere.",
-        "Signál automaticky prejde na HDR."
-      ],
-      "correct": 1,
-      "explanation": "Bitová hĺbka určuje počet kódov, ktoré možno použiť na odstupňovanie signálu."
-    },
-    {
-      "id": "v06-031",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 3,
-      "question": "Koľkokrát viac možných trojíc RGB dáva 10 bitov na zložku oproti 8 bitom pri plnom rozsahu?",
-      "answers": [
-        "64-krát",
-        "4-krát",
-        "12-krát",
-        "256-krát"
+        "960 × 1080.",
+        "960 × 540.",
+        "1920 × 540.",
+        "480 × 1080."
       ],
       "correct": 0,
-      "explanation": "Každá z troch zložiek má štyrikrát viac kódov. Celkový pomer je 4 × 4 × 4."
+      "explanation": "4 : 2 : 2 znižuje počet farebných vzoriek vodorovne na polovicu. 1920 ÷ 2 = 960; počet riadkov zostáva 1080.",
+      "source": "Prezentácia, sn. 21–23; Vzorkovanie.docx; aplikácia na Full HD.",
+      "title": "Farebné vzorky Full HD"
     },
     {
-      "id": "v06-032",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 3,
-      "question": "Ktorý zápis dáva počet možných trojíc pri 16 bitoch na každú z troch zložiek RGB v plnom rozsahu?",
+      "id": "v2-06-B05",
+      "category": "practice",
+      "question": "Pri kontrole 4K UHD videa vidíš v zjednodušených údajoch o vzorkách tieto rozmery: Y = 3840 × 2160, Cb = 1920 × 1080 a Cr = 1920 × 1080. Ktoré vzorkovanie tomu zodpovedá?",
       "answers": [
-        "2¹⁶",
-        "2⁴⁸",
-        "3 × 2¹⁶",
-        "48²"
+        "4 : 2 : 2.",
+        "4 : 2 : 0.",
+        "4 : 1 : 1.",
+        "4 : 4 : 4."
       ],
       "correct": 1,
-      "explanation": "Tri zložky spolu používajú 48 bitov. Každá nezávislá kombinácia týchto bitov predstavuje jednu trojicu."
+      "explanation": "Každá farebná zložka má polovičnú šírku aj výšku jasovej zložky. To zodpovedá bežnému progresívnemu 4 : 2 : 0.",
+      "source": "Prezentácia, sn. 21–23; Vzorkovanie.docx; aplikácia na 4K UHD.",
+      "title": "Rozpoznanie vzorkovania zo vzoriek"
     },
     {
-      "id": "v06-033",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 3,
-      "question": "Koľko bitov navyše na pixel potrebuje RGB pri prechode z 8 na 12 bitov na zložku, ak sa ukladajú iba tri zložky bez výplne?",
+      "id": "v2-06-B06",
+      "category": "practice",
+      "question": "Chceš odhadnúť objem nekomprimovaných obrazových dát pri 8 bitoch na každú vzorku. V režime 4 : 2 : 0 obsahuje blok 2 × 2 pixelov štyri vzorky Y, jednu Cb a jednu Cr. Koľko bitov priemerne pripadá na jeden pixel bez dopĺňania bitov a ďalšej kompresie?",
       "answers": [
-        "4 bity",
-        "12 bitov",
-        "8 bitov",
-        "36 bitov"
-      ],
-      "correct": 1,
-      "explanation": "Každá z troch zložiek potrebuje štyri bity navyše, teda 3 × 4."
-    },
-    {
-      "id": "v06-034",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 3,
-      "question": "Obraz má 200 pixelov. Koľko bitov zaberú samotné vzorky RGB pri 10 bitoch na zložku bez výplne a kompresie?",
-      "answers": [
-        "2 000",
-        "4 000",
-        "6 000",
-        "8 000"
+        "24 bitov na pixel.",
+        "16 bitov na pixel.",
+        "12 bitov na pixel.",
+        "48 bitov na pixel."
       ],
       "correct": 2,
-      "explanation": "Každý pixel zaberá 30 bitov, takže 200 × 30 = 6 000 bitov."
+      "explanation": "Štyri pixely potrebujú spolu 4 + 1 + 1 = 6 vzoriek. Pri 8 bitoch na vzorku je to 48 bitov. Na jeden pixel pripadá priemerne 48 ÷ 4 = 12 bitov.",
+      "source": "Vzorkovanie.docx (počet bitov na pixel); prezentácia, sn. 21–23; odvodený výpočet.",
+      "title": "Objem dát farebných vzoriek"
     },
     {
-      "id": "v06-035",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 3,
-      "question": "Kamera A a kamera B ukladajú video s 10 bitmi na zložku. A používa 4:2:0, B používa 4:4:4. Ktorá vlastnosť je podľa týchto údajov rovnaká?",
+      "id": "v2-06-B07",
+      "category": "practice",
+      "question": "Pri kontrole neutrálnej sivej plochy máš RGB hodnoty R = G = B = 100. Použi uvedené vzorce z učiva pre 8-bitové YCbCr v plnom rozsahu. Ktoré výsledné hodnoty dostaneš?",
       "answers": [
-        "Počet farebných vzoriek na rovnakom rastri.",
-        "Priestorové rozlíšenie farebných zložiek na rovnakom rastri.",
-        "Počet bitov na blok rovnakých rozmerov pri tesnom uložení vzoriek.",
-        "Počet možných kódových hodnôt jednej vzorky."
+        "Y = 100, Cb = 0, Cr = 0.",
+        "Y = 128, Cb = 100, Cr = 100.",
+        "Y = 100, Cb = 100, Cr = 100.",
+        "Y = 100, Cb = 128, Cr = 128."
       ],
       "correct": 3,
-      "explanation": "Bitová hĺbka oboch je 10. Usporiadanie chroma vzoriek sa líši podľa zápisu."
-    },
-    {
-      "id": "v06-036",
-      "subtopic": "Bitová hĺbka a počet kódových hodnôt",
-      "level": 3,
-      "question": "Video sa z 8-bitového zápisu iba presne premapuje do 10-bitového bez ďalších úprav. Čo platí o pôvodnom gradiente?",
-      "answers": [
-        "Každý pôvodný skok sa automaticky rozdelí na štyri zachytené odtiene.",
-        "Nový zápis sám neobnoví odtiene stratené pri pôvodnom 8-bitovom kódovaní.",
-        "Premapovanie automaticky premení gradient na HDR.",
-        "Na každý pixel pribudnú nové nezávislé farebné vzorky."
-      ],
-      "correct": 1,
-      "explanation": "Premapovanie uloží existujúce hodnoty vo väčšom kódovom priestore. Chýbajúce pôvodné odtiene z týchto údajov nezistí."
-    },
-    {
-      "id": "v06-037",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 1,
-      "question": "Čo vyjadruje zložka Y′ v digitálnom YCbCr?",
-      "answers": [
-        "Jasovú zložku obrazu",
-        "Modrý farebný rozdiel",
-        "Červený farebný rozdiel",
-        "Priehľadnosť obrazu"
-      ],
-      "correct": 0,
-      "explanation": "Y′ sa označuje ako luma a nesie jasovú informáciu."
-    },
-    {
-      "id": "v06-038",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 1,
-      "question": "Od ktorého farebného rozdielu sa odvodzuje Cb?",
-      "answers": [
-        "Od rozdielu červenej zložky a Y′.",
-        "Od rozdielu zelenej zložky a Y′.",
-        "Od rozdielu medzi červenou a zelenou zložkou.",
-        "Od rozdielu modrej zložky a Y′."
-      ],
-      "correct": 3,
-      "explanation": "Cb súvisí so škálovaným rozdielom medzi modrou zložkou a lumou."
-    },
-    {
-      "id": "v06-039",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 1,
-      "question": "Od ktorého farebného rozdielu sa odvodzuje Cr?",
-      "answers": [
-        "Od rozdielu červenej zložky a Y′.",
-        "Od rozdielu modrej zložky a Y′.",
-        "Od rozdielu zelenej zložky a Y′.",
-        "Od rozdielu medzi modrou a zelenou zložkou."
-      ],
-      "correct": 0,
-      "explanation": "Cr súvisí so škálovaným rozdielom medzi červenou zložkou a lumou."
-    },
-    {
-      "id": "v06-040",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 1,
-      "question": "Ktoré označenie pomenúva digitálny zápis s jasovou zložkou a dvoma farebnými rozdielmi?",
-      "answers": [
-        "RGB",
-        "YPbPr",
-        "YCbCr",
-        "YUV v historickom analógovom význame"
-      ],
-      "correct": 2,
-      "explanation": "YCbCr je označenie digitálnej reprezentácie Y′, Cb a Cr."
-    },
-    {
-      "id": "v06-041",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 1,
-      "question": "Ktoré označenie súvisí s analógovým komponentným videosignálom s Pb a Pr?",
-      "answers": [
-        "YCbCr",
-        "YPbPr",
-        "YUV s označením U a V",
-        "RGB"
-      ],
-      "correct": 1,
-      "explanation": "Symboly Pb a Pr označujú farebné rozdiely v analógovom komponentnom videosignáli YPbPr."
-    },
-    {
-      "id": "v06-042",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 1,
-      "question": "Ktorá dvojica zložiek sa v YCbCr označuje ako chroma?",
-      "answers": [
-        "Y′ a Cb",
-        "Y′ a Cr",
-        "R a B",
-        "Cb a Cr"
-      ],
-      "correct": 3,
-      "explanation": "Cb a Cr spolu nesú farebné rozdiely."
-    },
-    {
-      "id": "v06-043",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 1,
-      "question": "Ktorá zložka sama umožní zobraziť čiernobiely náhľad založený na svetlých a tmavých detailoch?",
-      "answers": [
-        "Cb",
-        "Cr",
-        "Cb aj Cr bez Y′",
-        "Y′"
-      ],
-      "correct": 3,
-      "explanation": "Pri zobrazení samotnej lumy vidno rozdiely svetlosti."
-    },
-    {
-      "id": "v06-044",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 1,
-      "question": "Aké názvy majú dve farebné zložky v historickom označení YUV?",
-      "answers": [
-        "Cb a Cr",
-        "U a V",
-        "Pb a Pr",
-        "R a B"
-      ],
-      "correct": 1,
-      "explanation": "V označení YUV sa farebné zložky nazývajú U a V."
-    },
-    {
-      "id": "v06-045",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 1,
-      "question": "Ktorý výraz zodpovedá pojmu „luma“ v tejto kapitole?",
-      "answers": [
-        "Farebné rozdiely Cb a Cr",
-        "Jasová zložka Y′",
-        "Bitová hĺbka každej zložky",
-        "Počet farebných vzoriek"
-      ],
-      "correct": 1,
-      "explanation": "Luma je názov jasovej zložky videosignálu."
-    },
-    {
-      "id": "v06-046",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 2,
-      "question": "Ktoré priradenie zložiek k ich úlohám je správne?",
-      "answers": [
-        "Y′ – jasová, Cb – modrý rozdiel, Cr – červený rozdiel",
-        "Y′ – jasová, Cb – červený rozdiel, Cr – modrý rozdiel",
-        "Y′ – modrý rozdiel, Cb – jasová, Cr – červený rozdiel",
-        "Y′ – červený rozdiel, Cb – modrý rozdiel, Cr – jasová"
-      ],
-      "correct": 0,
-      "explanation": "Y′ nesie lumu. Poradie farebných rozdielov pomáha rozlíšiť modrá B a červená R v označeniach Cb a Cr."
-    },
-    {
-      "id": "v06-047",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 2,
-      "question": "Ktorý názov použiješ do technického popisu digitálnych rovín označených Y′, Cb a Cr?",
-      "answers": [
-        "YPbPr",
-        "RGB",
-        "YCbCr",
-        "YUV v presnom historickom význame"
-      ],
-      "correct": 2,
-      "explanation": "V praxi sa používa aj voľné pomenovanie YUV, presné označenie týchto digitálnych zložiek je YCbCr."
-    },
-    {
-      "id": "v06-048",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 2,
-      "question": "Ktorá dvojica zápisov správne priraďuje signál k prostrediu?",
-      "answers": [
-        "Digitálny súbor – YPbPr, analógové komponentné prepojenie – YCbCr",
-        "Digitálny súbor – historické YUV, analógové komponentné prepojenie – YCbCr",
-        "Digitálny súbor – analógové Pb a Pr, analógové komponentné prepojenie – digitálne Cb a Cr",
-        "Digitálny súbor – YCbCr, analógové komponentné prepojenie – YPbPr"
-      ],
-      "correct": 3,
-      "explanation": "Cb a Cr pomenúvajú digitálne zložky. Pb a Pr patria k analógovému komponentnému signálu."
-    },
-    {
-      "id": "v06-049",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 2,
-      "question": "V náhľade vidíš kontúry a tiene pôvodnej scény bez jej farieb. Ktorá rovina YCbCr je pravdepodobne zobrazená?",
-      "answers": [
-        "Y′",
-        "Cb",
-        "Cr",
-        "Súčet Cb a Cr"
-      ],
-      "correct": 0,
-      "explanation": "Y′ zachytáva svetlé a tmavé detaily a možno ju zobraziť ako sivý náhľad."
-    },
-    {
-      "id": "v06-050",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 2,
-      "question": "Ktorá vlastnosť YCbCr umožňuje znížiť počet farebných vzoriek a pritom zachovať priestorové rozlíšenie Y′?",
-      "answers": [
-        "Jas je zapísaný do všetkých zložiek rovnako.",
-        "Jedna spoločná zložka nesie jas aj oba farebné rozdiely.",
-        "Každá zložka používa automaticky inú bitovú hĺbku.",
-        "Farebné rozdiely sú uložené v zložkách oddelených od Y′."
-      ],
-      "correct": 3,
-      "explanation": "Oddelené roviny možno vzorkovať s rozdielnou priestorovou hustotou."
-    },
-    {
-      "id": "v06-051",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 2,
-      "question": "Ktorý opis vysvetľuje rozdiel medzi zložkou B v RGB a zložkou Cb v YCbCr?",
-      "answers": [
-        "B aj Cb sú rovnaká modrá primárna zložka.",
-        "B je jasová zložka, Cb je modrá primárna zložka.",
-        "B je modrá primárna zložka, Cb vyjadruje farebný rozdiel odvodený od modrej.",
-        "B je modrý rozdiel, Cb je jasová zložka."
-      ],
-      "correct": 2,
-      "explanation": "Cb zahŕňa rozdiel voči Y′, zatiaľ čo B vyjadruje priamo modrú zložku."
-    },
-    {
-      "id": "v06-052",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 2,
-      "question": "Na schéme digitálneho videa je Y′ zobrazená ako sivý obraz a Cb aj Cr ako farebné náhľady. Čo znázorňujú farebné náhľady?",
-      "answers": [
-        "Dva obrazy s odlišným priestorovým rozlíšením Y′.",
-        "Samostatnú modrú a červenú primárnu rovinu RGB.",
-        "Dve farebné rozdielové roviny.",
-        "Dva stupne bitovej hĺbky tej istej roviny."
-      ],
-      "correct": 2,
-      "explanation": "Farebné zobrazenie slúži na vizualizáciu rozdielových zložiek. Primárne RGB zložky majú iný význam."
-    },
-    {
-      "id": "v06-053",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 3,
-      "question": "Dva susedné pixely majú rovnaké Y′, ale líšia sa v Cb alebo Cr. Ako vyzerajú pri zobrazení iba Y′?",
-      "answers": [
-        "Majú odlišný sivý odtieň úmerný Cb.",
-        "Majú odlišný sivý odtieň úmerný Cr.",
-        "Majú rovnaký sivý odtieň, hoci sa v plnom obraze môžu líšiť farbou.",
-        "Obidva sú vždy čierne."
-      ],
-      "correct": 2,
-      "explanation": "Pri izolovanom zobrazení Y′ rozhoduje výhradne jej hodnota. Farebné rozdiely sa v tomto náhľade nezobrazia."
-    },
-    {
-      "id": "v06-054",
-      "subtopic": "Y′, Cb, Cr a terminológia",
-      "level": 3,
-      "question": "Na farebnom náhľade je okraj objektu zreteľný, ale po zobrazení samotnej Y′ takmer zmizne. Ktoré vysvetlenie sedí?",
-      "answers": [
-        "Okraj oddeľuje predovšetkým odlišné hodnoty Y′ pri rovnakých chroma.",
-        "Okraj oddeľuje predovšetkým odlišné hodnoty chroma pri podobnej Y′.",
-        "Okraj je viditeľný vďaka vyššej bitovej hĺbke Y′ v sivom náhľade.",
-        "Okraj vzniká preto, že Cb a Cr majú vždy viac vzoriek než Y′."
-      ],
-      "correct": 1,
-      "explanation": "Ak je Y′ na oboch stranách podobná, rozdiel viditeľný vo farbe môže prameniť z Cb a Cr."
-    },
-    {
-      "id": "v06-055",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 1,
-      "question": "Čo sa pri podvzorkovaní farby znižuje?",
-      "answers": [
-        "Bitová hĺbka každého kódu Y′.",
-        "Počet snímok za sekundu.",
-        "Počet farebných zložiek v modeli.",
-        "Priestorové rozlíšenie jednej alebo oboch osí chroma."
-      ],
-      "correct": 3,
-      "explanation": "Farebné zložky Cb a Cr sa zaznamenávajú s menšou priestorovou hustotou než Y′."
-    },
-    {
-      "id": "v06-056",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 1,
-      "question": "Čo sa pri samotnom podvzorkovaní farby zachová?",
-      "answers": [
-        "Počet vzoriek chroma vo všetkých osiach.",
-        "Rovnaká hustota Y′ a chroma.",
-        "Priestorové rozlíšenie Y′.",
-        "Rovnaký počet všetkých vzoriek ako pri 4:4:4."
-      ],
-      "correct": 2,
-      "explanation": "Podvzorkovanie farby sa týka Cb a Cr. Mreža vzoriek Y′ zostáva zachovaná."
-    },
-    {
-      "id": "v06-057",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 1,
-      "question": "Ktorý zápis označuje plné priestorové rozlíšenie oboch farebných zložiek?",
-      "answers": [
-        "4:2:2",
-        "4:2:0",
-        "4:4:4",
-        "4:1:1"
-      ],
-      "correct": 2,
-      "explanation": "V 4:4:4 majú Cb aj Cr rovnakú hustotu vzoriek ako Y′."
-    },
-    {
-      "id": "v06-058",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 1,
-      "question": "Ktorý zápis má polovičné vodorovné rozlíšenie chroma a plné zvislé rozlíšenie chroma?",
-      "answers": [
-        "4:4:4",
-        "4:2:2",
-        "4:2:0",
-        "4:1:1"
-      ],
-      "correct": 1,
-      "explanation": "Pri 4:2:2 je chroma vzorkovaná vodorovne v polovičnej hustote a v každom riadku."
-    },
-    {
-      "id": "v06-059",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 1,
-      "question": "Ktorý zápis má polovičné rozlíšenie chroma vodorovne aj zvislo?",
-      "answers": [
-        "4:2:2",
-        "4:1:1",
-        "4:2:0",
-        "4:4:4"
-      ],
-      "correct": 2,
-      "explanation": "Pri 4:2:0 pripadá jedna vzorka každej farebnej zložky na oblasť 2 × 2."
-    },
-    {
-      "id": "v06-060",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 1,
-      "question": "Ktorý zápis má štvrtinové vodorovné a plné zvislé rozlíšenie chroma?",
-      "answers": [
-        "4:2:0",
-        "4:1:1",
-        "4:2:2",
-        "4:4:4"
-      ],
-      "correct": 1,
-      "explanation": "Pri 4:1:1 pripadá jedna vzorka každej farebnej zložky na štyri pozície Y′ v každom riadku."
-    },
-    {
-      "id": "v06-061",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 1,
-      "question": "Koľko vzoriek Y′ má blok 4 × 2 pixelov po podvzorkovaní na 4:2:0?",
-      "answers": [
-        "4",
-        "2",
-        "8",
-        "1"
-      ],
-      "correct": 2,
-      "explanation": "Blok má osem pixelových pozícií. Každá si pri podvzorkovaní farby zachová vzorku Y′."
-    },
-    {
-      "id": "v06-062",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 1,
-      "question": "Ktorý z uvedených zápisov má na rovnakej ploche viac vzoriek Cb než 4:2:0?",
-      "answers": [
-        "4:2:2",
-        "4:1:1",
-        "Oba zápisy, 4:2:2 aj 4:1:1.",
-        "Ani jeden z dvojice 4:2:2 a 4:1:1."
-      ],
-      "correct": 0,
-      "explanation": "Pri 4:2:2 je farebná vzorka v každom riadku. Pri 4:2:0 sa farebné vzorky používajú v polovičnej zvislej hustote."
-    },
-    {
-      "id": "v06-063",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 1,
-      "question": "Prečo 4:2:0 stále obsahuje zložku Cr?",
-      "answers": [
-        "Nula v zápise opisuje rozloženie farebných vzoriek, nie vypustenie zložky.",
-        "Cr sa ukladá ako súčasť Y′.",
-        "Nula označuje, že 4:2:0 má iba Cr a žiadne Cb.",
-        "Cr má štyri vzorky na každom pixeli."
-      ],
-      "correct": 0,
-      "explanation": "Zápis 4:2:0 platí pre obe farebné zložky. Nula opisuje doplnkové vzorkovanie v druhom riadku referenčného bloku."
-    },
-    {
-      "id": "v06-064",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 1,
-      "question": "Ktorá jednotka priamo vyjadruje, koľko farebných meraní je uložených v bloku?",
-      "answers": [
-        "Počet bitov na vzorku Y′",
-        "Počet maximálnych kódov jednej zložky",
-        "Počet vzoriek Cb a Cr",
-        "Počet pixelov prepočítaný na fps"
-      ],
-      "correct": 2,
-      "explanation": "Pri porovnaní podvzorkovania sa počítajú vzorky jednotlivých farebných zložiek v rovnakom bloku."
-    },
-    {
-      "id": "v06-065",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 2,
-      "question": "Koľko vzoriek Cb má blok 4 × 2 v režime 4:2:2 podľa tabuľky?",
-      "answers": [
-        "4",
-        "2",
-        "8",
-        "16"
-      ],
-      "correct": 0,
-      "explanation": "Dve vzorky v každom z dvoch riadkov dávajú štyri vzorky Cb.",
-      "support": {
-        "headers": [
-          "Riadok",
-          "Vzorky Cb"
-        ],
-        "rows": [
-          [
-            "Prvý",
-            "2"
-          ],
-          [
-            "Druhý",
-            "2"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v06-066",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 2,
-      "question": "Koľko vzoriek Cr má blok 4 × 2, ak jedna vzorka Cr pripadá na oblasť 2 × 2?",
-      "answers": [
-        "1",
-        "2",
-        "4",
-        "8"
-      ],
-      "correct": 1,
-      "explanation": "Blok 4 × 2 možno rozdeliť na dve oblasti 2 × 2. Každá má jednu vzorku Cr.",
-      "support": {
-        "headers": [
-          "Oblasť bloku 4 × 2",
-          "Veľkosť"
-        ],
-        "rows": [
-          [
-            "Ľavá",
-            "2 × 2 pixely"
-          ],
-          [
-            "Pravá",
-            "2 × 2 pixely"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v06-067",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 2,
-      "question": "Koľko vzoriek Cb a Cr dohromady obsahuje blok 4 × 2 pri 4:4:4?",
-      "answers": [
-        "8",
-        "12",
-        "24",
-        "16"
-      ],
-      "correct": 3,
-      "explanation": "Každá farebná zložka má osem vzoriek. Spolu ich je šestnásť."
-    },
-    {
-      "id": "v06-068",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 2,
-      "question": "Aký podiel vzoriek každej farebnej zložky zostane pri 4:2:2 oproti 4:4:4?",
-      "answers": [
-        "Štvrtina",
-        "Tri štvrtiny",
-        "Polovica",
-        "Osmina"
-      ],
-      "correct": 2,
-      "explanation": "Farba sa vzorkuje v polovičnej hustote vodorovne. Zvislá hustota je rovnaká."
-    },
-    {
-      "id": "v06-069",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 2,
-      "question": "Ktorý zápis zodpovedá podkladu s jednou vzorkou Cb na štyri vodorovné pozície v oboch riadkoch?",
-      "answers": [
-        "4:2:0",
-        "4:2:2",
-        "4:1:1",
-        "4:4:4"
-      ],
-      "correct": 2,
-      "explanation": "Jedna vzorka na štyri pozície v každom riadku je 4:1:1.",
-      "support": {
-        "headers": [
-          "Riadok",
-          "Pozície Y′ pre jednu vzorku Cb"
-        ],
-        "rows": [
-          [
-            "Prvý",
-            "1–4"
-          ],
-          [
-            "Druhý",
-            "1–4"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v06-070",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 2,
-      "question": "V 4:2:0 má každá farebná zložka štvrtinový počet vzoriek oproti 4:4:4. Ako vznikne tento podiel?",
-      "answers": [
-        "Polovičná hustota vodorovne × polovičná zvislo.",
-        "Štvrtinová hustota vodorovne × plná zvislo.",
-        "Plná hustota vodorovne × štvrtinová zvislo.",
-        "Polovičná hustota vodorovne × plná zvislo."
-      ],
-      "correct": 0,
-      "explanation": "Obidve osi sa podvzorkujú rovnakým faktorom dva, takže plošná hustota je 1/2 × 1/2."
-    },
-    {
-      "id": "v06-071",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 2,
-      "question": "Koľko vzoriek Y′, Cb a Cr dohromady má blok 4 × 2 v 4:2:0?",
-      "answers": [
-        "12",
-        "8",
-        "16",
-        "24"
-      ],
-      "correct": 0,
-      "explanation": "Osem vzoriek Y′ a po dve vzorky Cb a Cr dávajú spolu dvanásť."
-    },
-    {
-      "id": "v06-072",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 2,
-      "question": "Čo v uvedenej tabuľke umožní odlíšiť 4:2:0 od 4:1:1?",
-      "answers": [
-        "Rozloženie vzoriek Cb v bloku.",
-        "Samotný počet vzoriek Y′.",
-        "Samotný celkový počet vzoriek Cb.",
-        "Bitová hĺbka vzorky."
-      ],
-      "correct": 0,
-      "explanation": "Oba zápisy majú rovnaký počet vzoriek, ale 4:2:0 ich rozkladá cez dva riadky a 4:1:1 pozdĺž jednotlivých riadkov.",
-      "support": {
-        "headers": [
-          "Vzorky na blok 4 × 2",
-          "4:2:0",
-          "4:1:1"
-        ],
-        "rows": [
-          [
-            "Y′",
-            "8",
-            "8"
-          ],
-          [
-            "Cb",
-            "2",
-            "2"
-          ],
-          [
-            "Oblasť na vzorku Cb",
-            "2 × 2 pixely",
-            "4 × 1 pixel"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v06-073",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 2,
-      "question": "O koľko vzoriek Cr viac má blok 4 × 2 v 4:2:2 než v 4:2:0?",
-      "answers": [
-        "O 4",
-        "O 6",
-        "O 8",
-        "O 2"
-      ],
-      "correct": 3,
-      "explanation": "Pri 4:2:2 sú v bloku štyri vzorky Cr a pri 4:2:0 dve. Ich rozdiel je dva."
-    },
-    {
-      "id": "v06-074",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 3,
-      "question": "V bloku 4 × 2 sú dve vzorky Cb. Jedna pokrýva pozície 1–2 oboch riadkov a druhá pozície 3–4 oboch riadkov. Aký je to zápis?",
-      "answers": [
-        "4:1:1",
-        "4:2:2",
-        "4:4:4",
-        "4:2:0"
-      ],
-      "correct": 3,
-      "explanation": "Dve oblasti 2 × 2 zodpovedajú polovičnému vzorkovaniu na oboch osiach.",
-      "support": {
-        "headers": [
-          "Vzorka Cb",
-          "Pozície v 1. riadku",
-          "Pozície v 2. riadku"
-        ],
-        "rows": [
-          [
-            "Prvá",
-            "1–2",
-            "1–2"
-          ],
-          [
-            "Druhá",
-            "3–4",
-            "3–4"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v06-075",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 3,
-      "question": "O koľko percent klesne celkový počet vzoriek Y′, Cb a Cr v bloku 4 × 2 pri prechode z 4:4:4 na 4:2:0?",
-      "answers": [
-        "O 50 %",
-        "O 75 %",
-        "O 25 %",
-        "O 33⅓ %"
-      ],
-      "correct": 0,
-      "explanation": "Pri 4:4:4 je spolu 24 vzoriek, pri 4:2:0 dvanásť. Úbytok 12 z 24 je polovica.",
+      "explanation": "Koeficienty Y sa sčítajú na 1, preto Y = 100. Koeficienty farebných rozdielov sa pri rovnakých R, G a B vyrušia. Pripočítanie 128 posunie neutrálnu hodnotu Cb aj Cr na 128.",
+      "source": "Vzorkovanie.docx, časť Konverzia z RGB do YCbCr; aplikácia na testovaciu plochu.",
+      "title": "Neutrálna sivá v YCbCr",
       "support": {
         "headers": [
           "Zložka",
-          "4:4:4",
-          "4:2:0"
+          "Vzorec"
         ],
         "rows": [
           [
-            "Y′",
-            "8",
-            "8"
+            "Y",
+            "0,299R + 0,587G + 0,114B"
           ],
           [
             "Cb",
-            "8",
-            "2"
+            "−0,1687R − 0,3313G + 0,5B + 128"
           ],
           [
             "Cr",
-            "8",
-            "2"
+            "0,5R − 0,4187G − 0,0813B + 128"
           ]
         ]
       }
     },
     {
-      "id": "v06-076",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 3,
-      "question": "Aký je rozdiel v celkovom počte vzoriek v bloku 4 × 2 medzi 4:2:2 a 4:1:1, ak zahrnieš Y′, Cb aj Cr?",
+      "id": "v2-06-C01",
+      "category": "master",
+      "question": "Porovnávaš dva RGB záznamy s rovnakým rozlíšením a fps, bez alfa kanála. Jeden má 8 bitov na kanál, druhý 10 bitov na kanál. Koľkokrát viac možných farebných kombinácií má 10-bitový záznam a o koľko percent narastie teoretický nekomprimovaný objem obrazových dát? Počítaj s plným rozsahom kódov a tesným zápisom bitov.",
       "answers": [
-        "4:2:2 má o 4 vzorky viac.",
-        "4:2:2 má o 2 vzorky viac.",
-        "Oba majú rovnaký počet vzoriek.",
-        "4:1:1 má o 4 vzorky viac."
+        "64-krát viac kombinácií; o 25 % viac dát.",
+        "4-krát viac kombinácií; o 25 % viac dát.",
+        "64-krát viac kombinácií; o 64 % viac dát.",
+        "2-krát viac kombinácií; dvojnásobný objem dát."
       ],
       "correct": 0,
-      "explanation": "Súčty pre 4:2:2 a 4:1:1 sú 8 + 4 + 4 a 8 + 2 + 2. Rozdiel je štyri.",
+      "explanation": "Každý kanál má pri 10 bitoch 1024 namiesto 256 hodnôt, teda 4-krát viac. Pri troch nezávislých kanáloch je to 4 × 4 × 4 = 64-krát viac kombinácií. Bity na pixel narastú z 24 na 30; (30 − 24) ÷ 24 = 0,25 = 25 %.",
+      "source": "Prezentácia, sn. 4–6; Farebné Modely pre Video – Poznámky; odvodená úloha.",
+      "title": "Viac farieb verzus objem dát"
+    },
+    {
+      "id": "v2-06-C02",
+      "category": "master",
+      "question": "Dve kamery majú rovnaké rozlíšenie a fps. A sníma v 8-bitovom 4 : 2 : 2, B v 10-bitovom 4 : 2 : 0. Ktoré tvrdenie správne porovnáva priestorové farebné vzorky, počet možných hodnôt jednej vzorky a priemerné bity na pixel bez ďalšej kompresie alebo dopĺňania bitov?",
+      "answers": [
+        "A má menej farebných vzoriek (16 bitov/pixel); B má viac úrovní na vzorku (15 bitov/pixel).",
+        "A má viac farebných vzoriek (16 bitov/pixel); B má viac úrovní na vzorku (15 bitov/pixel).",
+        "A má viac farebných vzoriek (12 bitov/pixel); B má viac úrovní na vzorku (20 bitov/pixel).",
+        "B má viac farebných vzoriek aj úrovní; A má 24 a B 30 bitov/pixel."
+      ],
+      "correct": 1,
+      "explanation": "V 4 : 2 : 2 pripadajú priemerne 2 vzorky na pixel (1 Y + ½ Cb + ½ Cr), teda 2 × 8 = 16 bitov. V 4 : 2 : 0 je to 1,5 vzorky na pixel (1 + ¼ + ¼), teda 1,5 × 10 = 15 bitov. A má preto viac priestorových farebných vzoriek, B má jemnejšie úrovne (1024 namiesto 256).",
+      "source": "Prezentácia, sn. 4–6, 21–23; Vzorkovanie.docx, výpočet bitov/pixel; odvodená úloha.",
+      "title": "8-bit 4 : 2 : 2 alebo 10-bit 4 : 2 : 0?",
       "support": {
         "headers": [
-          "Zložka",
-          "4:2:2",
-          "4:1:1"
-        ],
-        "rows": [
-          [
-            "Y′",
-            "8",
-            "8"
-          ],
-          [
-            "Cb",
-            "4",
-            "2"
-          ],
-          [
-            "Cr",
-            "4",
-            "2"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v06-077",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 3,
-      "question": "Koľko vzoriek Cb tvorí obraz 1 920 × 1 080 pri 4:2:0, ak rátame len aktívny obraz?",
-      "answers": [
-        "1 036 800",
-        "518 400",
-        "2 073 600",
-        "259 200"
-      ],
-      "correct": 1,
-      "explanation": "Farebná rovina má polovičné rozmery, teda 960 × 540 vzoriek."
-    },
-    {
-      "id": "v06-078",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 3,
-      "question": "Dva obrazy s rovnakým rastrom majú pri 4:2:0 a 4:1:1 rovnaký počet aktívnych vzoriek chroma. Čo môže vysvetliť odlišný vzhľad farebných detailov?",
-      "answers": [
-        "4:1:1 má automaticky vyššiu bitovú hĺbku chroma.",
-        "4:2:0 vypustí zložku Cr z celého obrazu.",
-        "4:1:1 znižuje aj zvislé rozlíšenie Y′.",
-        "Vzorky sú v jednotlivých osiach rozložené rozdielne."
-      ],
-      "correct": 3,
-      "explanation": "4:2:0 znižuje hustotu v oboch osiach. 4:1:1 podvzorkuje výraznejšie vodorovne a zvislú hustotu zachová."
-    },
-    {
-      "id": "v06-079",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 3,
-      "question": "Blok 8 × 2 má pri 4:2:2 vzorky po 10 bitov. Koľko bitov zaberú Y′, Cb a Cr spolu bez kompresie a výplne?",
-      "answers": [
-        "240",
-        "320",
-        "160",
-        "480"
-      ],
-      "correct": 1,
-      "explanation": "V šestnástich pozíciách je 16 vzoriek Y′ a po 8 vzoriek Cb a Cr. Spolu je 32 vzoriek po 10 bitov."
-    },
-    {
-      "id": "v06-080",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 3,
-      "question": "Obraz má 960 × 540 vzoriek Y′. Ktorá veľkosť roviny Cb rozlíši 4:1:1 od 4:2:0 a zodpovedá 4:1:1?",
-      "answers": [
-        "240 × 540",
-        "480 × 270",
-        "480 × 540",
-        "960 × 540"
-      ],
-      "correct": 0,
-      "explanation": "Pri 4:1:1 sa delí štyrmi iba šírka. Rovnaký počet vzoriek v 4:2:0 vychádza z polovičnej šírky aj výšky."
-    },
-    {
-      "id": "v06-081",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 3,
-      "question": "Chceš pri štvrtinovom počte vzoriek chroma oproti 4:4:4 zachovať farebnú vzorku v každom riadku. Ktorý zápis zvolíš?",
-      "answers": [
-        "4:2:0",
-        "4:2:2",
-        "4:4:4",
-        "4:1:1"
-      ],
-      "correct": 3,
-      "explanation": "4:1:1 má štvrtinovú hustotu vodorovne a plnú zvislo. 4:2:0 má rovnaký počet vzoriek, ale polovičnú zvislú hustotu."
-    },
-    {
-      "id": "v06-082",
-      "subtopic": "Podvzorkovanie a čítanie schém",
-      "level": 3,
-      "question": "V tabuľke vidíš tri počty pre blok 4 × 2. Čo z nich vieš o zápise určite?",
-      "answers": [
-        "4:4:4 to byť nemôže, lebo obe farebné zložky majú menej vzoriek než Y′.",
-        "Musí to byť 4:2:0, lebo farebná rovina má dve vzorky.",
-        "Musí to byť 4:1:1, lebo farebná rovina má dve vzorky.",
-        "Je to 4:2:2, lebo Cb a Cr majú rovnaký počet vzoriek."
-      ],
-      "correct": 0,
-      "explanation": "Plný zápis 4:4:4 by mal osem vzoriek v každej zložke. Z počtov samotných nemožno odlíšiť 4:2:0 od 4:1:1.",
-      "support": {
-        "headers": [
-          "Zložka",
-          "Vzorky v bloku"
-        ],
-        "rows": [
-          [
-            "Y′",
-            "8"
-          ],
-          [
-            "Cb",
-            "2"
-          ],
-          [
-            "Cr",
-            "2"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v06-083",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 1,
-      "question": "Prečo môže záznam s podvzorkovaním farby vyžadovať menej nekomprimovaných obrazových dát?",
-      "answers": [
-        "Ukladá viac vzoriek pri menšom počte snímok.",
-        "Odstraňuje celú jasovú zložku.",
-        "Ukladá menej vzoriek Cb a Cr.",
-        "Zvyšuje bitovú hĺbku farebných vzoriek."
-      ],
-      "correct": 2,
-      "explanation": "Pri rovnakej bitovej hĺbke znamená menší počet vzoriek menej vzorkových dát."
-    },
-    {
-      "id": "v06-084",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 1,
-      "question": "Pri ktorej úlohe je zachovanie čistých farebných hrán obzvlášť dôležité?",
-      "answers": [
-        "Pri výpočte dĺžky klipu zo snímok.",
-        "Pri nastavení hlasitosti zvuku.",
-        "Pri kľúčovaní zeleného pozadia.",
-        "Pri zmene zobrazovaného časového kódu."
-      ],
-      "correct": 2,
-      "explanation": "Kľúčovanie vyberá pixely podľa farby. Farebné hrany ovplyvňujú kvalitu vypočítanej masky."
-    },
-    {
-      "id": "v06-085",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 1,
-      "question": "Ktorý zápis sa bežne používa v distribučnom videu, napríklad pri streamovaní?",
-      "answers": [
-        "4:4:4",
-        "4:1:1",
-        "4:2:0",
-        "Všetky zápisy sú v distribúcii rovnako bežné."
-      ],
-      "correct": 2,
-      "explanation": "4:2:0 je bežná voľba pri distribúcii, pretože má menej farebných vzoriek než 4:4:4."
-    },
-    {
-      "id": "v06-086",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 1,
-      "question": "Ktorý zápis sa používa aj v niektorých starších digitálnych videoformátoch a vzorkuje farbu po štyroch pozíciách v každom riadku?",
-      "answers": [
-        "4:2:2",
-        "4:2:0",
-        "4:4:4",
-        "4:1:1"
-      ],
-      "correct": 3,
-      "explanation": "4:1:1 sa vyskytovalo napríklad v niektorých variantoch DV a má štvrtinovú vodorovnú hustotu chroma."
-    },
-    {
-      "id": "v06-087",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 1,
-      "question": "Aký problém sa môže prejaviť na drobnom sýtofarebnom texte po silnejšom podvzorkovaní chroma?",
-      "answers": [
-        "Nižšia snímková frekvencia celého klipu.",
-        "Zmena rozmerov obrazového rastra.",
-        "Zvýšenie počtu kódových hodnôt Y′.",
-        "Menej ostré farebné okraje písmen."
-      ],
-      "correct": 3,
-      "explanation": "Farba hrany má k dispozícii menej priestorových vzoriek. Jasové rozlíšenie môže zostať rovnaké."
-    },
-    {
-      "id": "v06-088",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 2,
-      "question": "Pri kľúčovaní zeleného pozadia chceš zachovať jemné farebné hrany vlasov. Ktorý zápis pri rovnakej bitovej hĺbke a rozlíšení zachová najviac farebných vzoriek?",
-      "answers": [
-        "4:4:4",
-        "4:2:2",
-        "4:2:0",
-        "4:1:1"
-      ],
-      "correct": 0,
-      "explanation": "Plná hustota oboch farebných zložiek poskytuje viac detailov pre výpočet masky na okrajoch vlasov."
-    },
-    {
-      "id": "v06-089",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 2,
-      "question": "Dve verzie videa majú rovnaké Y′ aj rovnaký počet bitov na vzorku. Ktorá verzia uloží menej dát, ak počítaš iba samotné nekomprimované vzorky?",
-      "answers": [
-        "4:2:0 oproti 4:4:4",
-        "4:4:4 oproti 4:2:0",
-        "Obe uložia rovnaký počet vzoriek.",
-        "Výsledok určí výhradne počet snímok, aj pri porovnaní jednej snímky."
-      ],
-      "correct": 0,
-      "explanation": "Pri 4:2:0 je v jednej snímke menej vzoriek Cb a Cr."
-    },
-    {
-      "id": "v06-090",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 2,
-      "question": "Čo môžeš usúdiť, ak je video označené 4:4:4?",
-      "answers": [
-        "Súbor vždy obsahuje bezstratovo kódované video.",
-        "Farebné zložky majú plné rozlíšenie vzhľadom na Y′.",
-        "Video má presne 12 bitov na zložku.",
-        "Celková bitová hĺbka je 24 bitov na pixel."
-      ],
-      "correct": 1,
-      "explanation": "4:4:4 opisuje hustotu vzoriek. Rovnaké vzorkovanie sa dá kombinovať s rôznymi hĺbkami a spôsobmi kompresie."
-    },
-    {
-      "id": "v06-091",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 2,
-      "question": "Označenie kamery uvádza „10 bitov, 4:2:2“. Čo hovoria tieto dva údaje?",
-      "answers": [
-        "Prvý opisuje hĺbku vzorky, druhý jej priestorové vzorkovanie v chroma.",
-        "Prvý opisuje vzorkovanie chroma, druhý počet bitov na zložku.",
-        "Prvý opisuje snímkovú frekvenciu, druhý rozlíšenie celej snímky.",
-        "Prvý opisuje bitrate, druhý počet farebných zložiek."
-      ],
-      "correct": 0,
-      "explanation": "Bitová hĺbka a podvzorkovanie sú samostatné nastavenia."
-    },
-    {
-      "id": "v06-092",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 2,
-      "question": "Ktoré vysvetlenie vystihuje, prečo býva podvzorkovanie v bežnom zábere menej rušivé než zníženie rozlíšenia Y′?",
-      "answers": [
-        "Farebné hrany ľudské oko vôbec nevníma.",
-        "Y′ má vždy menšiu bitovú hĺbku než Cb a Cr.",
-        "Jemné jasové detaily si zvyčajne všímame ľahšie než rovnako jemné farebné detaily.",
-        "Podvzorkovanie zvyšuje ostrosť farebných hrán."
-      ],
-      "correct": 2,
-      "explanation": "Citlivosť na jemný detail svetlosti často prevažuje. Na farebnom texte alebo hranách však môže byť rozdiel viditeľný."
-    },
-    {
-      "id": "v06-093",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 2,
-      "question": "Štúdio chce medzi ponukami 4:2:2 a 4:2:0 vybrať záznam s plným zvislým rozlíšením chroma. Ktorý vyhovuje?",
-      "answers": [
-        "4:2:0",
-        "4:2:2",
-        "Oba vyhovujú.",
-        "Ani jeden nevyhovuje."
-      ],
-      "correct": 1,
-      "explanation": "4:2:2 znižuje odber farebných vzoriek iba vodorovne."
-    },
-    {
-      "id": "v06-094",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 3,
-      "question": "Export z 4:2:0 nastavíš do 4:4:4 bez pôvodného zdroja. Čo môže tento prevod urobiť?",
-      "answers": [
-        "Doplniť odhadované farebné vzorky, ale nezaručí obnovu pôvodných detailov.",
-        "Presne obnoviť všetky pôvodné vzorky len podľa Y′.",
-        "Zvýšiť bitovú hĺbku pôvodných vzoriek bez zmeny ich počtu.",
-        "Vytvoriť nové farebné merania rovnocenné so záznamom kamery."
-      ],
-      "correct": 0,
-      "explanation": "Pri prevzorkovaní sa chýbajúce hodnoty odhadujú z dostupných dát."
-    },
-    {
-      "id": "v06-095",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 3,
-      "question": "Dva exporty používajú rovnaké 4:2:0 a rovnaké rozlíšenie, ale jeden má podstatne väčší súbor. Prečo je to možné?",
-      "answers": [
-        "Veľkosť ovplyvňujú aj iné parametre, napríklad bitrate a dĺžka.",
-        "Zápis 4:2:0 presne určuje veľkosť každého súboru.",
-        "Väčší súbor musí mať viac chroma vzoriek na pixel.",
-        "Väčší súbor musí v skutočnosti používať chroma 4:4:4."
-      ],
-      "correct": 0,
-      "explanation": "Rovnaké podvzorkovanie určuje hustotu chroma, kým veľkosť závisí aj od kompresie a ďalších vlastností videa."
-    },
-    {
-      "id": "v06-096",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 3,
-      "question": "Pri porovnaní dvoch verzií pri rovnakej bitovej hĺbke sú tóny prechodu na oblohe rovnako hladké, ale farebné písmo v jednej verzii má mäkšie okraje. Ktorú zmenu by si preveril ako prvú?",
-      "answers": [
-        "Zmenu snímkovej frekvencie z 25 na 50.",
-        "Zmenu z 8 bitov na 10 bitov pri rovnakom vzorkovaní.",
-        "Zmenu hlasitosti zvukovej stopy.",
-        "Zmenu z 4:4:4 na 4:2:0."
-      ],
-      "correct": 3,
-      "explanation": "Nižšia hustota chroma môže najviac ovplyvniť jemné sýtofarebné hrany. Hladkosť prechodu súvisí aj s bitovou hĺbkou."
-    },
-    {
-      "id": "v06-097",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 3,
-      "question": "Máš pôvodný záznam 4:4:4. Po kľúčovaní má ísť finálny export do 4:2:0. Ktorý postup zachová pri výpočte masky najviac pôvodných farebných detailov?",
-      "answers": [
-        "Previesť do 4:2:0 pred kľúčovaním a výstup uložiť v 4:2:0.",
-        "Kľúčovať zo zdroja 4:4:4 a do 4:2:0 previesť finálny export.",
-        "Previesť do 4:2:0, potom späť do 4:4:4 a až potom kľúčovať.",
-        "Pred kľúčovaním previesť na 4:1:1 a finálne na 4:2:0."
-      ],
-      "correct": 1,
-      "explanation": "Kľúčovanie zo zdroja využije jeho plne vzorkovanú farbu. Podvzorkovanie až pri exporte masku spätne neovplyvní."
-    },
-    {
-      "id": "v06-098",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 3,
-      "question": "Pri tesnom zápise bez kompresie porovnávaš A s 8 bitmi a 4:4:4 a B s 12 bitmi a 4:2:0. Čo platí pre rovnaký blok 4 × 2?",
-      "answers": [
-        "B potrebuje o 48 bitov viac ako A.",
-        "B potrebuje presne dvakrát toľko bitov ako A.",
-        "A potrebuje o 48 bitov viac ako B.",
-        "A a B potrebujú rovnaký počet bitov."
-      ],
-      "correct": 2,
-      "explanation": "A potrebuje 24 × 8 = 192 bitov. B potrebuje 12 × 12 = 144 bitov. Rozdiel je 48 bitov.",
-      "support": {
-        "headers": [
-          "Záznam",
-          "Vzorky spolu",
-          "Bitov na vzorku"
+          "Kamera",
+          "Hĺbka / vzorkovanie"
         ],
         "rows": [
           [
             "A",
-            "24",
-            "8"
+            "8 bitov/vzorka / 4 : 2 : 2"
           ],
           [
             "B",
-            "12",
-            "12"
+            "10 bitov/vzorka / 4 : 2 : 0"
           ]
         ]
       }
     },
     {
-      "id": "v06-099",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 3,
-      "question": "Pri náhľade sa pásy objavujú aj v sivej verzii toho istého prechodu. Ktorá navrhnutá zmena ako jediná priamo zväčší počet kódových hodnôt Y′ pri novom zázname?",
+      "id": "v2-06-C03",
+      "category": "master",
+      "question": "Máš jednominútový záznam Full HD (1920 × 1080) pri 25 fps a 10 bitoch na vzorku. Koľko teoretických GB obrazových dát vznikne pri 4 : 2 : 2 a pri 4 : 2 : 0 a aký je rozdiel? Počítaj tesný zápis bitov, bez zvuku, kontajnera a ďalšej kompresie; 1 B = 8 bitov, 1 GB = miliarda bajtov.",
       "answers": [
-        "Zmeniť podvzorkovanie z 4:2:0 na 4:4:4.",
-        "Zmeniť podvzorkovanie z 4:1:1 na 4:2:2.",
-        "Zvýšiť počet snímok za sekundu.",
-        "Zvýšiť bitovú hĺbku na zložku."
-      ],
-      "correct": 3,
-      "explanation": "Jasová zložka má pri vyššej hĺbke jemnejšie dostupné kódové kroky. Zmena podvzorkovania chroma tento počet nemení."
-    },
-    {
-      "id": "v06-100",
-      "subtopic": "Podvzorkovanie pri prenose a postprodukcii",
-      "level": 3,
-      "question": "Editor chce zachovať vodorovné farebné detaily čo najlepšie a vyberá medzi 4:2:0 a 4:1:1 pri inak rovnakom zázname. Ktorý výber zodpovedá tejto priorite?",
-      "answers": [
-        "4:1:1, lebo vodorovne zachová plnú hustotu chroma.",
-        "Oba, lebo rovnaký celkový počet vzoriek zaručuje rovnakú hustotu v každej osi.",
-        "4:2:0, lebo vodorovne zachová polovičnú hustotu chroma.",
-        "4:1:1, lebo vyššia zvislá hustota zároveň zvyšuje vodorovnú hustotu."
+        "4 : 2 : 2 = 7,776 GB; 4 : 2 : 0 = 3,888 GB; úspora 3,888 GB.",
+        "4 : 2 : 2 = 5,832 GB; 4 : 2 : 0 = 7,776 GB; rozdiel 1,944 GB.",
+        "4 : 2 : 2 = 7,776 GB; 4 : 2 : 0 = 5,832 GB; úspora 1,944 GB.",
+        "4 : 2 : 2 = 62,208 GB; 4 : 2 : 0 = 46,656 GB; úspora 15,552 GB."
       ],
       "correct": 2,
-      "explanation": "4:2:0 vzorkuje vodorovne na polovicu. 4:1:1 vodorovne vzorkuje na štvrtinu, ale lepšie zachová zvislú hustotu."
+      "explanation": "Pri 4 : 2 : 2 sú 2 vzorky na pixel, teda 20 bitov/pixel. Pri 4 : 2 : 0 je to 1,5 × 10 = 15 bitov/pixel. Za 60 s vznikne 1920 × 1080 × 25 × 60 = 3 110 400 000 pixelov. Vynásobíme 20 alebo 15, vydelíme 8 a miliardou. Rozdiel 7,776 − 5,832 = 1,944 GB. Reálny súbor môže byť iný vplyvom kodeku a spôsobu uloženia.",
+      "source": "Vzorkovanie.docx, bity na pixel; téma 04, dátový tok; odvodená úloha.",
+      "title": "Dátový rozpočet pri rôznom vzorkovaní",
+      "support": {
+        "headers": [
+          "Parameter",
+          "Hodnota"
+        ],
+        "rows": [
+          [
+            "Rozlíšenie",
+            "1920 × 1080"
+          ],
+          [
+            "Snímková frekvencia",
+            "25 fps"
+          ],
+          [
+            "Dĺžka",
+            "60 s"
+          ],
+          [
+            "Bitová hĺbka",
+            "10 bitov/vzorka"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "v2-06-C04",
+      "category": "master",
+      "question": "Na testovacom obraze sa striedajú dva riadky odlišnej farby A a B, ale jas Y je všade rovnaký. Každý riadok má rovnakú farbu po celej šírke. V zjednodušenom modeli podvzorkovania spriemeruješ farebné vzorky v každej skupine. Ktoré vzorkovanie lepšie zachová rozdiel medzi riadkami a ako sa porovná počet farebných vzoriek?",
+      "answers": [
+        "4 : 2 : 0 lepšie zachová rozdiel medzi riadkami; obe vzorkovania majú rovnaký počet farebných vzoriek.",
+        "4 : 1 : 1 lepšie zachová rozdiel medzi riadkami; má dvojnásobok farebných vzoriek.",
+        "Obe vzorkovania zachovajú rozdiel rovnako, keďže majú rovnaký počet farebných vzoriek.",
+        "4 : 1 : 1 lepšie zachová rozdiel medzi riadkami; obe vzorkovania majú rovnaký počet farebných vzoriek."
+      ],
+      "correct": 3,
+      "explanation": "4 : 1 : 1 zoskupuje štyri pixely v jednom riadku. V každom riadku sú farby rovnaké, takže ich rozdiel medzi riadkami ostane zachovaný. 4 : 2 : 0 zoskupuje bloky 2 × 2, teda spriemeruje A a B cez dva riadky. Obe zložky pritom majú pri oboch spôsoboch štvrtinu vzoriek oproti 4 : 4 : 4; rozdiel je v ich rozložení.",
+      "source": "Prezentácia, sn. 21–23; Vzorkovanie.docx, 4 : 2 : 0 a 4 : 1 : 1; modelová úloha.",
+      "title": "Rovnaký počet vzoriek, iné rozloženie",
+      "support": {
+        "headers": [
+          "Riadok",
+          "P1",
+          "P2",
+          "P3",
+          "P4"
+        ],
+        "rows": [
+          [
+            "1",
+            "A",
+            "A",
+            "A",
+            "A"
+          ],
+          [
+            "2",
+            "B",
+            "B",
+            "B",
+            "B"
+          ],
+          [
+            "3",
+            "A",
+            "A",
+            "A",
+            "A"
+          ],
+          [
+            "4",
+            "B",
+            "B",
+            "B",
+            "B"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "v2-06-C05",
+      "category": "master",
+      "question": "Dva susedné pixely majú RGB hodnoty P1 = (200, 0, 0) a P2 = (0, 0, 200). Preveď oba do YCbCr uvedenými vzorcami, každú hodnotu zaokrúhli na najbližšie celé číslo a potom pri 4 : 2 : 2 spriemeruj dvojice Cb a Cr. Aké hodnoty uložíš? Výpočet je modelový, v 8-bitovom plnom rozsahu.",
+      "answers": [
+        "Y1 = 60, Y2 = 23; spoločné Cb = 161, Cr = 170.",
+        "Spoločné Y = 42; Cb = 94 a 228, Cr = 228 a 112.",
+        "Y1 = 60, Y2 = 23; spoločné Cb = 170, Cr = 161.",
+        "Y1 = 200, Y2 = 200; spoločné Cb = 128, Cr = 128."
+      ],
+      "correct": 0,
+      "explanation": "P1: Y ≈ 59,8 → 60, Cb ≈ 94,26 → 94, Cr = 228. P2: Y ≈ 22,8 → 23, Cb = 228, Cr ≈ 111,74 → 112. Pri 4 : 2 : 2 zachováš obe Y hodnoty. Cb = (94 + 228) ÷ 2 = 161 a Cr = (228 + 112) ÷ 2 = 170. Z pôvodných šiestich vzoriek ostanú štyri, dve Y a po jednej Cb a Cr.",
+      "source": "Vzorkovanie.docx, konverzia z RGB do YCbCr a priemerovanie dvojíc; odvodená úloha.",
+      "title": "Od RGB až po podvzorkovanie 4 : 2 : 2",
+      "support": {
+        "headers": [
+          "Zložka",
+          "Vzorec"
+        ],
+        "rows": [
+          [
+            "Y",
+            "0,299R + 0,587G + 0,114B"
+          ],
+          [
+            "Cb",
+            "−0,1687R − 0,3313G + 0,5B + 128"
+          ],
+          [
+            "Cr",
+            "0,5R − 0,4187G − 0,0813B + 128"
+          ]
+        ]
+      }
     }
   ]
 }

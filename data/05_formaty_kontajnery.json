@@ -1,2634 +1,538 @@
 {
   "id": "05",
-  "title": "Formáty a kontajnery",
-  "version": "1.1",
+  "title": "Video formáty a kontajnery",
+  "description": "Kontajnery, kodeky, kompatibilita, transparentnosť a audio formáty.",
+  "version": "2.0-pilot.1",
   "questions": [
     {
-      "id": "v05-001",
-      "subtopic": "Kontajner, kodek a stopy",
-      "level": 1,
-      "question": "Čo robí multimediálny kontajner?",
+      "id": "v2-05-A01",
+      "category": "quiz",
+      "question": "Čo je úlohou multimediálneho kontajnera pri videu?",
       "answers": [
-        "Združuje stopy a súvisiace údaje do súboru.",
-        "Určuje spôsob zakódovania obrazových dát.",
-        "Dekóduje zvukovú stopu pri prehrávaní.",
-        "Nahrádza samostatné stopy údajom o dĺžke videa."
+        "Združovať video, zvuk, titulky a metadáta do jedného súboru.",
+        "Určovať iba rozlíšenie a snímkovú frekvenciu videa.",
+        "Kódovať zvuk tak, aby bol vždy bezstratový.",
+        "Zabezpečiť, aby každá obrazová snímka mala rovnakú veľkosť."
       ],
       "correct": 0,
-      "explanation": "Kontajner organizuje napríklad obraz, zvuk, titulky a metadáta."
+      "explanation": "Kontajner funguje ako obal (wrapper). Môže obsahovať obrazové a zvukové stopy, titulky, metadáta a podľa typu aj ďalšie údaje. Nemusí obsahovať všetky zložky naraz.",
+      "source": "Prezentácia, sn. 2; zošit, s. 1; kvízy I a IV, otázka 1."
     },
     {
-      "id": "v05-002",
-      "subtopic": "Kontajner, kodek a stopy",
-      "level": 1,
-      "question": "Čo opisuje video kodek?",
+      "id": "v2-05-A02",
+      "category": "quiz",
+      "question": "Čo nám zvyčajne napovie prípona súboru .mp4?",
       "answers": [
-        "Spôsob uloženia viacerých stôp do jedného súboru.",
-        "Spôsob zakódovania a dekódovania obrazu.",
-        "Formát titulkov zobrazovaných nad obrazom.",
-        "Príponu súboru bez ohľadu na obsah stôp."
+        "Presný video kodek, pričom kontajner nepoznáme.",
+        "Aký je pravdepodobný typ kontajnera, nie presný kodek každej stopy.",
+        "Že video je určite kódované pomocou H.264.",
+        "Že všetky stopy v súbore sú určite bezstratové."
       ],
       "correct": 1,
-      "explanation": "Video kodek určuje, ako sa zapíšu a prečítajú obrazové dáta."
+      "explanation": "Prípona často označuje kontajner. MP4 môže obsahovať video kódované napríklad pomocou H.264 alebo H.265. Skutočný typ súboru a kodeky overíme z informácií o médiu.",
+      "source": "Prezentácia, sn. 2–3; kvíz II, otázka 1."
     },
     {
-      "id": "v05-003-r1",
-      "subtopic": "Kontajner, kodek a stopy",
-      "level": 1,
-      "question": "V prehrávači vidíš položky „Úvod“, „Rozhovor“ a „Záver“. Kliknutie preskočí na vybranú časť filmu. Ktorá zložka umožňuje takýto výber?",
+      "id": "v2-05-A03",
+      "category": "quiz",
+      "question": "Ktoré tvrdenie správne odlišuje kontajner od video kodeku?",
       "answers": [
-        "Samostatné titulky.",
-        "Jazykové zvukové stopy.",
-        "Kapitoly.",
-        "Alternatívne video kodeky."
+        "Kontajner komprimuje pixely; kodek určuje príponu súboru.",
+        "Kontajner určuje fps; kodek určuje rozlíšenie obrazovky.",
+        "Kontajner združuje stopy; kodek určuje spôsob kódovania a dekódovania obrazových dát.",
+        "Kontajner a kodek označujú rovnakú vec."
       ],
       "correct": 2,
-      "explanation": "Kapitoly označujú miesta vo videu, medzi ktorými môže prehrávač preskakovať."
+      "explanation": "Napríklad MP4 je kontajner a H.264 je video kodek. Audio v rovnakom súbore môže používať vlastný kodek.",
+      "source": "Prezentácia, sn. 2–3; zošit, s. 2 – schéma; kvíz III, otázka 1."
     },
     {
-      "id": "v05-004",
-      "subtopic": "Kontajner, kodek a stopy",
-      "level": 1,
-      "question": "Ktorá zložka umožňuje prehrávať dabing?",
+      "id": "v2-05-A04",
+      "category": "quiz",
+      "question": "Prečo je MP4 obľúbeným kontajnerom pre bežnú distribúciu videa?",
       "answers": [
-        "Obrazová stopa.",
-        "Titulková stopa.",
-        "Kapitola.",
-        "Zvuková stopa."
+        "Každé MP4 video je bezstratové a má rovnakú veľkosť.",
+        "Je určený predovšetkým na profesionálny prenos medzi televíznymi štúdiami.",
+        "Podporuje vždy iba jeden konkrétny video kodek.",
+        "Má široké možnosti prehrávania a podporuje kombinácie kodekov vhodné na internet."
       ],
       "correct": 3,
-      "explanation": "Dabing je zvuková verzia a zaznamenáva sa vo zvukovej stope."
+      "explanation": "MP4 je bežný a praktický formát pre distribúciu. S vhodným kodekom môže mať dobrý pomer kvality a veľkosti. Prehrávanie však závisí aj od podpory konkrétnych kodekov.",
+      "source": "Prezentácia, sn. 3; zošit, s. 1; kvíz I, otázka 2; kvíz II, otázka 4."
     },
     {
-      "id": "v05-005",
-      "subtopic": "Kontajner, kodek a stopy",
-      "level": 1,
-      "question": "Ktorá zložka umožňuje zobraziť preklad ako zapínateľný text?",
+      "id": "v2-05-A05",
+      "category": "quiz",
+      "question": "Ktorá skupina video kodekov je v prezentácii uvedená pri kontajneri WebM?",
       "answers": [
-        "Titulková stopa.",
-        "Zvuková stopa.",
-        "Obrazový kodek.",
-        "Názov kontajnera."
+        "VP8, VP9, AV1.",
+        "H.264, H.265, ProRes.",
+        "DNxHD, AVC-Intra, ProRes.",
+        "MPEG-2, H.264, DV."
       ],
       "correct": 0,
-      "explanation": "Samostatnú titulkovú stopu môže kompatibilný prehrávač zapnúť podľa voľby diváka."
+      "explanation": "WebM je otvorený multimediálny kontajner určený najmä pre web. V učive sú pri ňom VP8, VP9 a AV1. Vhodná kombinácia kontajnera a kodeku závisí od prehrávača.",
+      "source": "Prezentácia, sn. 4; kvíz II, otázka 2; kvíz III, otázky 4–5."
     },
     {
-      "id": "v05-006",
-      "subtopic": "Kontajner, kodek a stopy",
-      "level": 1,
-      "question": "Ktorý údaj je príkladom metadát súboru?",
+      "id": "v2-05-A06",
+      "category": "quiz",
+      "question": "Ktorý kontajner vytvorila spoločnosť Apple a je typický aj pre produkciu a strih videa?",
       "answers": [
-        "Výsledný obraz zobrazený na monitore.",
-        "Názov produkcie uložený vo vlastnostiach súboru.",
-        "Samotné snímky videa.",
-        "Samotná zvuková nahrávka dialógu."
+        "MKV (Matroska).",
+        "MOV (QuickTime).",
+        "MXF.",
+        "TS."
       ],
       "correct": 1,
-      "explanation": "Metadáta poskytujú doplnkové informácie o súbore alebo jeho stopách."
+      "explanation": "MOV (QuickTime) vznikol v spoločnosti Apple a môže obsahovať aj produkčné kodeky, napríklad ProRes. Využíva sa aj pri odovzdávaní pracovných videí.",
+      "source": "Prezentácia, sn. 5; zošit, s. 1; kvíz III, otázka 2."
     },
     {
-      "id": "v05-007",
-      "subtopic": "Kontajner, kodek a stopy",
-      "level": 1,
-      "question": "Ktorá možnosť obsahuje dva príklady kodekov?",
+      "id": "v2-05-A07",
+      "category": "quiz",
+      "question": "Na aký účel sa používa kontajner MXF podľa učiva?",
       "answers": [
-        "MP4 a AAC.",
-        "H.264 a MOV.",
-        "H.264 a AAC.",
-        "WebM a VP9."
+        "Najmä na animácie s priehľadným pozadím v bežnom webovom prehliadači.",
+        "Najmä na prehrávanie DVD-Video v domácom DVD prehrávači.",
+        "Na profesionálnu výmenu médií, produkciu a televízne vysielanie.",
+        "Najmä na video pre staršie mobilné telefóny s nízkym dátovým tokom."
       ],
       "correct": 2,
-      "explanation": "H.264 kóduje obraz, AAC zvuk. Ostatné dvojice obsahujú kontajnery."
+      "explanation": "MXF je profesionálny kontajner využívaný pri kamerových záznamoch, produkcii, broadcastingu a archivácii. Nie je typickou voľbou na priamu bežnú webovú distribúciu.",
+      "source": "Prezentácia, sn. 6; zošit, s. 2; kvíz I, otázka 4; kvíz III, otázka 3."
     },
     {
-      "id": "v05-008-r1",
-      "subtopic": "Kontajner, kodek a stopy",
-      "level": 1,
-      "question": "Výstup obsahuje obraz, zvuk, titulky a názvy kapitol. V ktorej časti zmeníš logo, ktoré je súčasťou každej snímky?",
+      "id": "v2-05-A08",
+      "category": "quiz",
+      "question": "Ktorý kontajner je v učive typický pre multimediálne kolekcie s viacerými jazykovými stopami, titulkami a kapitolami?",
       "answers": [
-        "V zvukovej stope.",
-        "V titulkovacej stope.",
-        "V metadátach kapitol.",
-        "V obrazovej stope."
+        "3GP.",
+        "TS.",
+        "FLV.",
+        "MKV."
       ],
       "correct": 3,
-      "explanation": "Logo, ktoré je súčasťou snímok, je uložené v obrazovej stope."
+      "explanation": "MKV (Matroska) je flexibilný kontajner vhodný napríklad pre filmy so zvukom vo viacerých jazykoch, titulkami a kapitolami. Skutočné možnosti prehrávania závisia aj od používaného softvéru.",
+      "source": "Prezentácia, sn. 7; zošit, s. 2; kvíz I, otázka 5; kvíz IV, otázka 2."
     },
     {
-      "id": "v05-009",
-      "subtopic": "Kontajner, kodek a stopy",
-      "level": 2,
-      "question": "Dva klipy majú rovnakú príponu .mp4. Čo môžeš povedať o ich obrazových kodekoch?",
+      "id": "v2-05-A09",
+      "category": "quiz",
+      "question": "Ktorý kontajner sa v učive spája s digitálnym televíznym vysielaním, IPTV a živým prenosom?",
       "answers": [
-        "Môžu sa líšiť. Údaj o kodeku zistím z vlastností obrazovej stopy.",
-        "Oba musia byť H.264, lebo majú rovnakú príponu.",
-        "Oba musia mať rovnaký obrazový bitrate.",
-        "Môžu sa líšiť iba názvom súboru."
+        "TS (MPEG Transport Stream).",
+        "MOV.",
+        "WebM.",
+        "AVI."
       ],
       "correct": 0,
-      "explanation": "Kontajner MP4 umožňuje rôzne kódovania obrazu. Prípona ich nerozlišuje."
+      "explanation": "Transport Stream je určený na prenos multimediálnych dát, napríklad pri satelitnom, káblovom a IPTV vysielaní. V učive sú pri ňom uvedené MPEG-2 a AVC.",
+      "source": "Prezentácia, sn. 8; zošit, s. 2; kvíz II, otázka 3; kvíz IV, otázka 4."
     },
     {
-      "id": "v05-010",
-      "subtopic": "Kontajner, kodek a stopy",
-      "level": 2,
-      "question": "Ak si prehrávač poradí s kontajnerom, čo ešte potrebuje na prehratie obrazu a zvuku?",
+      "id": "v2-05-A10",
+      "category": "quiz",
+      "question": "Čo umožňuje alfa kanál vo videu, ak ho zvolený kodek aj spôsob prehrávania podporujú?",
       "answers": [
-        "Podporu iba prípony súboru.",
-        "Podporu použitých kodekov stôp.",
-        "Zhodu snímkovej frekvencie s rozlíšením monitora.",
-        "Podporu titulkového formátu aj pri súbore bez titulkov."
+        "Uložiť samostatnú zvukovú stopu pre každý jazyk.",
+        "Uložiť informáciu o priehľadnosti jednotlivých pixelov.",
+        "Rozdeliť video na kapitoly bez ďalšieho kódovania.",
+        "Zmeniť rozlíšenie bez zmeny veľkosti súboru."
       ],
       "correct": 1,
-      "explanation": "Otvorenie kontajnera a dekódovanie jednotlivých stôp sú odlišné úlohy."
+      "explanation": "Alfa kanál určuje mieru priehľadnosti. Vhodne kódované video s alfa kanálom možno položiť na iný obraz bez nepriehľadného pozadia. V učive sa táto možnosť uvádza pri WebM a MOV; rozhoduje aj zvolený kodek.",
+      "source": "Prezentácia, sn. 4–5; zošit, s. 1; kvíz I, otázka 3; kvíz IV, otázka 3."
     },
     {
-      "id": "v05-011",
-      "subtopic": "Kontajner, kodek a stopy",
-      "level": 2,
-      "question": "Film má komentár a pôvodný zvuk. Čo musí vedieť výstup a prehrávač, ak si medzi nimi chce divák prepínať?",
+      "id": "v2-05-A11",
+      "category": "quiz",
+      "question": "Ktorá dvojica starších video formátov je správne priradená k svojmu použitiu alebo pôvodu?",
       "answers": [
-        "Zmeniť obrazový kodek pri prepnutí dialógu.",
-        "Vytvoriť jeden titulok z oboch zvukov.",
-        "Preniesť dve samostatné zvukové stopy a umožniť ich výber.",
-        "Zmiešať oba zvuky natrvalo do jednej stopy."
+        "VOB – Flash video; AVI – DVD-Video.",
+        "VOB – HD kamery; AVI – kontajner vytvorený spoločnosťou Apple.",
+        "VOB – DVD-Video; AVI – starší kontajner od Microsoftu.",
+        "VOB – mobilné video; AVI – digitálne satelitné vysielanie."
       ],
       "correct": 2,
-      "explanation": "Prepínanie jazykov či komentára vyžaduje samostatne dostupné zvukové stopy."
+      "explanation": "VOB sa používa pri DVD-Video a AVI je starší multimediálny kontajner vytvorený spoločnosťou Microsoft.",
+      "source": "Prezentácia, sn. 9; zošit, s. 2; kvíz II, otázka 5; kvíz IV, otázka 5."
     },
     {
-      "id": "v05-012",
-      "subtopic": "Kontajner, kodek a stopy",
-      "level": 2,
-      "question": "Titulky sú súčasťou obrazu a vidno ich aj pri vypnutej titulkovacej voľbe. Kde sa nachádzajú?",
+      "id": "v2-05-A12",
+      "category": "quiz",
+      "question": "S ktorým záznamovým formátom sa stretávame pri HD kamerách a súboroch .MTS alebo .M2TS podľa pracovného zošita?",
       "answers": [
-        "V samostatnej titulkovacej stope, ktorá sa prehrá iba po výbere.",
-        "V metadátach označujúcich jazyk zvuku.",
-        "V samostatnom textovom súbore mimo videa.",
-        "Priamo v obrazovej stope ako súčasť snímok."
+        "FLV.",
+        "3GP.",
+        "AVI.",
+        "AVCHD."
       ],
       "correct": 3,
-      "explanation": "Text vpísaný do obrazu sa zobrazí ako súčasť snímok. Samostatnú titulkovú stopu možno vypnúť."
+      "explanation": "AVCHD je záznamový formát HD videa používaný najmä v kamerách. Prípony .mts a .m2ts sú v zošite uvedené pri AVCHD.",
+      "source": "Prezentácia, sn. 9; zošit, s. 2."
     },
     {
-      "id": "v05-013",
-      "subtopic": "Kontajner, kodek a stopy",
-      "level": 2,
-      "question": "Prehrávač zobrazí obraz a prehrá zvuk, ale neponúka druhý jazyk. Čo skontroluješ ako prvé?",
+      "id": "v2-05-A13",
+      "category": "quiz",
+      "question": "Ktoré priradenie ďalších starších alebo špecializovaných formátov je správne?",
       "answers": [
-        "Zoznam zvukových stôp a ich podporu.",
-        "Rozlíšenie obrazovej stopy.",
-        "Príponu súboru bez ďalšej kontroly.",
-        "Označenie snímkovej frekvencie."
+        "3GP – staršie mobilné video; FLV – Flash video; MPEG-PS – starší programový stream.",
+        "3GP – Flash video; FLV – DVD-Video; MPEG-PS – profesionálna výmena médií.",
+        "3GP – záznam HD kamier; FLV – mobilné video; MPEG-PS – otvorený webový kontajner.",
+        "3GP – digitálne televízne vysielanie; FLV – pracovné video od Apple; MPEG-PS – hudobný archív."
       ],
       "correct": 0,
-      "explanation": "Druhý jazyk môže chýbať v súbore alebo ho zariadenie nevie sprístupniť."
+      "explanation": "3GP sa využíval najmä pri mobilných zariadeniach s menšími nárokmi na prenos. FLV súvisí so starším Flash webom a MPEG-PS s MPEG Program Stream. Zošit uvádza aj ASF/WMV, multimediálne technológie Microsoftu.",
+      "source": "Prezentácia, sn. 9; zošit, s. 2."
     },
     {
-      "id": "v05-014",
-      "subtopic": "Kontajner, kodek a stopy",
-      "level": 3,
-      "question": "Súbory majú rovnaký kontajner, obrazový aj zvukový kodek. Druhý má navyše voliteľné titulky a jazykovú stopu. Prečo je výber pri prehrávaní odlišný?",
+      "id": "v2-05-A14",
+      "category": "quiz",
+      "question": "Ktorá skupina patrí podľa učiva medzi nekomprimované audio v uvedených kombináciách?",
       "answers": [
-        "O doplnkových stopách rozhoduje len rozlíšenie.",
-        "Rozhoduje aj počet a druh skutočne uložených stôp.",
-        "Rovnaký kontajner automaticky pridáva rovnaké stopy.",
-        "Jazyky určuje názov obrazového kodeku."
+        "WAV (PCM), AIFF (PCM), MP3.",
+        "WAV (PCM), AIFF (PCM), nekomprimovaný DSD v DSF/DFF.",
+        "M4A (AAC), AIFF (PCM), Ogg (Vorbis).",
+        "MP3, AAC, Opus."
       ],
       "correct": 1,
-      "explanation": "Spoločná kombinácia kontajnera a kodekov ešte nehovorí, aké stopy konkrétny súbor obsahuje."
+      "explanation": "PCM vo WAV alebo AIFF je nekomprimované audio. Zošit zaraďuje do nekomprimovaných/bezstratových aj DSD, napríklad v DSF/DFF. Pri WAV, AIFF a ďalších kontajneroch je dôležitý konkrétny spôsob uloženia zvuku.",
+      "source": "Prezentácia, sn. 10; zošit, s. 3; kvízy I–IV, otázka 6."
     },
     {
-      "id": "v05-015",
-      "subtopic": "Základné kombinácie",
-      "level": 1,
-      "question": "Ktorá trojica je základný príklad finálneho exportu pre klienta zo zošita?",
+      "id": "v2-05-A15",
+      "category": "quiz",
+      "question": "Ktorá dvojica audio kodekov využíva bezstratovú kompresiu?",
       "answers": [
-        "MP4, H.264, PCM",
-        "MP4, ProRes, AAC",
-        "MP4, H.264, AAC",
-        "MOV, H.264, AAC"
+        "AAC a MP3.",
+        "Opus a Vorbis.",
+        "FLAC a ALAC.",
+        "FLAC a AAC."
       ],
       "correct": 2,
-      "explanation": "MP4 je obal exportu, H.264 je obraz a AAC zvuk."
+      "explanation": "FLAC aj ALAC zapisujú zvuk úspornejšie bez straty pôvodných dekódovaných audio dát. ALAC môže byť uložený napríklad v súbore M4A.",
+      "source": "Prezentácia, sn. 10; zošit, s. 3; kvízy I–IV, otázka 6."
     },
     {
-      "id": "v05-016",
-      "subtopic": "Základné kombinácie",
-      "level": 1,
-      "question": "Ktorú kombináciu si zo zošita zapamätáš pre pracovné video na strih?",
+      "id": "v2-05-A16",
+      "category": "quiz",
+      "question": "Ktorá skupina obsahuje iba stratové audio kodeky uvedené v učive?",
       "answers": [
-        "MOV + H.264",
-        "MP4 + H.264/AAC",
-        "WAV + PCM",
-        "MOV + ProRes"
+        "AAC, MP3, Opus, FLAC, AC-3.",
+        "PCM, MP3, Vorbis, ALAC, AC-3.",
+        "FLAC, ALAC, AAC, Vorbis, PCM.",
+        "AAC, MP3, Opus, Vorbis, AC-3."
       ],
       "correct": 3,
-      "explanation": "MOV s ProRes je preberaný príklad pracovného video súboru."
+      "explanation": "AAC, MP3, Opus, Vorbis aj AC-3 sú stratové. Ogg je kontajner; napríklad Ogg s kodekom Vorbis obsahuje stratovo komprimovaný zvuk.",
+      "source": "Prezentácia, sn. 10–11; zošit, s. 3; kvízy I–IV, otázka 6."
     },
     {
-      "id": "v05-017",
-      "subtopic": "Základné kombinácie",
-      "level": 1,
-      "question": "Ktorá kombinácia zo zošita sa hodí ako nekomprimovaný záznam na strih zvuku?",
+      "id": "v2-05-A17",
+      "category": "quiz",
+      "question": "Dva audio súbory majú príponu .m4a. Jeden obsahuje AAC, druhý ALAC. Ktoré tvrdenie je správne?",
       "answers": [
-        "WAV + PCM",
-        "MP4 + H.264",
-        "MOV + ProRes",
-        "M4A + AAC"
+        "AAC je stratový, ALAC je bezstratový.",
+        "Oba sú stratové, pretože majú rovnakú príponu.",
+        "Oba sú bezstratové, pretože majú rovnakú príponu.",
+        "AAC je bezstratový, ALAC je stratový."
       ],
       "correct": 0,
-      "explanation": "WAV s PCM je príklad nekomprimovaného zvuku na úpravy."
+      "explanation": "M4A môže obsahovať rôzne spôsoby kódovania audia. Prípona sama neurčuje stratovosť; rozhoduje kodek, v tomto prípade AAC alebo ALAC.",
+      "source": "Prezentácia, sn. 10–11; zošit, s. 3."
     },
     {
-      "id": "v05-018",
-      "subtopic": "Základné kombinácie",
-      "level": 1,
-      "question": "Aký kodek zapisuje obraz v základnej kombinácii MP4 + H.264/AAC?",
+      "id": "v2-05-B01",
+      "category": "practice",
+      "question": "Odovzdávaš školské promo video na telefóny, počítače a internet. Klient pre tieto zariadenia požaduje MP4 s H.264 a AAC. Ktorý export spĺňa všetky tri technické požiadavky?",
       "answers": [
-        "PCM",
-        "H.264",
-        "AAC",
-        "MP4"
+        "MP4, video H.265, audio AAC.",
+        "MP4, video H.264, audio AAC.",
+        "MOV, video ProRes, audio PCM.",
+        "MXF, video DNxHD, audio PCM."
       ],
       "correct": 1,
-      "explanation": "V tejto kombinácii H.264 kóduje obraz."
+      "explanation": "MP4 s H.264 a AAC je presne tá kombinácia, ktorú cieľové zariadenia podporujú. Samotná prípona .mp4 nestačí; dôležitý je aj kodek obrazu a zvuku.",
+      "source": "Prezentácia, sn. 2–5, 11; aplikácia na distribúciu.",
+      "title": "Promo video pre rôzne zariadenia"
     },
     {
-      "id": "v05-019",
-      "subtopic": "Základné kombinácie",
-      "level": 1,
-      "question": "Čo zapisuje zvuk v kombinácii MP4 + H.264/AAC?",
+      "id": "v2-05-B02",
+      "category": "practice",
+      "question": "Tvoríš pohyblivé logo, ktoré má na webovej stránke prekryť iné video. Prehrávač má pre tento účel určený WebM s VP9 a alfa kanálom. Ako exportuješ logo, aby zostalo jeho pozadie priehľadné?",
       "answers": [
-        "MP4",
-        "ProRes",
-        "AAC",
-        "H.264"
+        "WebM s VP9, pri exporte nahradíš priehľadnosť čiernym pozadím.",
+        "MP4 s H.264 a nepriehľadným pozadím.",
+        "WebM s VP9, pri exporte zachováš alfa kanál.",
+        "WebM s VP9 bez alfa kanála, názov doplníš o slovo „transparent“."
       ],
       "correct": 2,
-      "explanation": "AAC je kodek zvukovej stopy."
+      "explanation": "Prekrytie potrebuje informáciu o priehľadnosti. Zadaný prehrávač podporuje WebM s VP9 a alfa kanálom. Samotný kontajner ani názov súboru nezaručujú, že alfa kanál ostal zachovaný.",
+      "source": "Prezentácia, sn. 4; zošit, s. 1; aplikácia na webovú grafiku.",
+      "title": "Transparentné logo pre web"
     },
     {
-      "id": "v05-020-r1",
-      "subtopic": "Základné kombinácie",
-      "level": 1,
-      "question": "V pracovnom exporte MOV + ProRes program uvádza ProRes pri obrazovej stope. Ktorý údaj z tejto dvojice hovorí, aký je súborový formát?",
+      "id": "v2-05-B03",
+      "category": "practice",
+      "question": "Kolega má v strihovom programe použiť animované titulky bez pozadia. Jeho program prijíma MOV so zvoleným produkčným kodekom podporujúcim alfa kanál. Čo mu odovzdáš?",
       "answers": [
-        "ProRes",
-        "Oba označujú kontajner.",
-        "Z tejto dvojice to neurčíme.",
-        "MOV"
+        "MOV s kodekom bez alfa kanála.",
+        "WebM s priehľadnosťou, ktorý jeho program podľa zadania neprijíma.",
+        "MOV s priehľadnosťou nahradenou bielym pozadím.",
+        "MOV s kompatibilným kodekom a zachovanou priehľadnosťou."
       ],
       "correct": 3,
-      "explanation": "MOV označuje kontajner súboru. ProRes označuje kodek obrazovej stopy."
+      "explanation": "MOV môže obsahovať obraz s alfa kanálom pri vhodnom kodeku. Pri odovzdávaní do strihu musí fungovať konkrétna kombinácia a alfa kanál musí zostať súčasťou exportu.",
+      "source": "Prezentácia, sn. 5; aplikácia na produkciu.",
+      "title": "Titulková grafika pre strih"
     },
     {
-      "id": "v05-021",
-      "subtopic": "Základné kombinácie",
-      "level": 1,
-      "question": "Čo v spojení WAV + PCM označuje spôsob zápisu zvuku?",
+      "id": "v2-05-B04",
+      "category": "practice",
+      "question": "Televízne štúdio preberá materiál výhradne ako MXF s video kodekom DNxHD. Ktorú z predvolieb vyberieš pri odovzdávaní pracovného materiálu?",
       "answers": [
-        "PCM",
-        "WAV",
-        "H.264",
-        "MOV"
+        "MXF / DNxHD.",
+        "MOV / DNxHD.",
+        "MXF / AVC-Intra.",
+        "MP4 / AVC."
       ],
       "correct": 0,
-      "explanation": "PCM označuje reprezentáciu digitálnych vzoriek zvuku. WAV je súborový formát, ktorý ich môže niesť."
+      "explanation": "Štúdio vyžaduje konkrétny kontajner aj konkrétny kodek. MOV s DNxHD má správny kodek, ale nesprávny kontajner; MXF s AVC-Intra má správny kontajner, no iný kodek.",
+      "source": "Prezentácia, sn. 5–6; aplikácia na profesionálnu výmenu.",
+      "title": "Odovzdanie materiálu do televízie"
     },
     {
-      "id": "v05-022-r1",
-      "subtopic": "Základné kombinácie",
-      "level": 1,
-      "question": "Na pracovný export zo zošita máš zvoliť MOV + ProRes. Ktorú dvojicu položiek skontroluješ v exporte?",
+      "id": "v2-05-B05",
+      "category": "practice",
+      "question": "Pripravuješ filmovú kolekciu s viacerými jazykovými stopami, titulkami a kapitolami. Prehrávač podporuje všetky uvedené kontajnery a vyžaduješ najmä flexibilný kontajner typický pre takéto zbierky podľa učiva. Ktorý vyberieš?",
       "answers": [
-        "Video kodek MOV a zvukový kodek ProRes.",
-        "Súborový formát MOV a video kodek ProRes.",
-        "Súborový formát ProRes a video kodek MOV.",
-        "Súborový formát MOV a dátový tok nazvaný ProRes."
+        "3GP.",
+        "MKV.",
+        "FLV.",
+        "VOB."
       ],
       "correct": 1,
-      "explanation": "MOV je súborový formát pracovnej kópie. ProRes určuje kódovanie jej obrazu."
+      "explanation": "MKV je typický pre multimediálne kolekcie s viacerými stopami a kapitolami. Počet a typ skutočne prehrateľných stôp však závisí aj od zvoleného programu.",
+      "source": "Prezentácia, sn. 7–9; zošit, s. 2; aplikácia na kolekciu.",
+      "title": "Film vo viacerých jazykoch"
     },
     {
-      "id": "v05-023-r1",
-      "subtopic": "Základné kombinácie",
-      "level": 1,
-      "question": "Pri samostatnom dialógu pre zvukára máš WAV + PCM. Pre klienta robíš hotový klip MP4 + H.264/AAC. Ktorý údaj opisuje zmenu spôsobu zápisu zvuku?",
+      "id": "v2-05-B06",
+      "category": "practice",
+      "question": "Klientovi nehrá obraz v MP4 súbore, zvuk AAC funguje. Z informácií o médiu zistíš, že obraz je v H.265. Prehrávač podporuje MP4 s H.264 a AAC, ale nepodporuje H.265. Ako problém vyriešiš?",
       "answers": [
-        "Pracovný zvuk je WAV, zvuk klientského klipu je MP4.",
-        "Pracovný zvuk je PCM, zvuk klientského klipu je H.264.",
-        "Pracovný zvuk je PCM, zvuk klientského klipu je AAC.",
-        "V oboch prípadoch zapisuje zvuk AAC."
+        "Premenuješ príponu .mp4 na .mov bez zmeny obrazových dát.",
+        "Prekóduješ iba funkčné audio do AAC a H.265 ponecháš.",
+        "Prekóduješ obraz do H.264 a zachováš kompatibilné audio AAC v MP4.",
+        "Zmeníš kontajner na iný, ale H.265 ponecháš, hoci ho prehrávač nedokáže dekódovať."
       ],
       "correct": 2,
-      "explanation": "WAV a MP4 sú súborové formáty. Pri pracovnom zvuku sa používa PCM a v klientskom MP4 je zvuk AAC."
+      "explanation": "Nejde o problém prípony, ale nepodporovaného video kodeku. Zmena kontajnera sama o sebe neodstráni problém s dekódovaním H.265.",
+      "source": "Prezentácia, sn. 2–3; téma 04, kodek; aplikácia na prehrávanie.",
+      "title": "Prečo nejde obraz, keď zvuk funguje?"
     },
     {
-      "id": "v05-024",
-      "subtopic": "Základné kombinácie",
-      "level": 1,
-      "question": "Klient požaduje MP4 + H.264/AAC. Ktorá položka označuje výstupný súborový formát?",
+      "id": "v2-05-B07",
+      "category": "practice",
+      "question": "Nahrávaš školský podcast. Chceš uchovať presné dáta zo záznamu pre neskorší strih a vytvoriť menšiu verziu pre poslucháčov. Ktoré riešenie je najvhodnejšie?",
       "answers": [
-        "H.264",
-        "AAC",
-        "ProRes",
-        "MP4"
+        "Pracovný originál MP3, distribučná kópia WAV (PCM).",
+        "Jediná verzia M4A (AAC), bez uchovania pôvodných dát.",
+        "Pracovný originál M4A (AAC), potom FLAC na obnovenie pôvodných dát.",
+        "Pracovný originál WAV (PCM), distribučná kópia M4A (AAC)."
       ],
       "correct": 3,
-      "explanation": "MP4 je názov obalu súboru. H.264 a AAC identifikujú kódovanie stôp."
+      "explanation": "PCM vo WAV zachová zaznamenané dáta pre ďalšiu prácu. AAC je typická stratová distribučná voľba s menšou veľkosťou pri vhodnom bitrate. Prevod AAC do bezstratového kodeku neobnoví stratené údaje.",
+      "source": "Prezentácia, sn. 10–11; zošit, s. 3; aplikácia na audio workflow.",
+      "title": "Podcast pre strih aj distribúciu"
     },
     {
-      "id": "v05-025",
-      "subtopic": "Základné kombinácie",
-      "level": 2,
-      "question": "Klient potvrdil prehrávanie MP4 s H.264 a AAC. Ktorú kombináciu vyberieš pre malý finálny súbor, keď ostatné kombinácie neoveril?",
+      "id": "v2-05-C01",
+      "category": "master",
+      "question": "Dostal si tri videá s rovnakou príponou .mp4, ale s odlišnými kodekmi. Prehrávač prijíma iba MP4 s obrazom H.264 a zvukom AAC. Nástroj vie kompatibilné stopy skopírovať bez nového kódovania. Ktoré stopy musíš minimálne prekódovať v jednotlivých súboroch?",
       "answers": [
-        "MP4 + H.264/AAC",
-        "MP4 + HEVC/AAC",
-        "MP4 + H.264/AC-3",
-        "MOV + ProRes"
+        "A: iba obraz; B: žiadna; C: iba zvuk.",
+        "A: iba zvuk; B: žiadna; C: iba obraz.",
+        "A: obraz aj zvuk; B: žiadna; C: obraz aj zvuk.",
+        "A, B aj C: žiadna úprava, pretože všetky majú príponu .mp4."
       ],
       "correct": 0,
-      "explanation": "Potvrdená podpora a účel odovzdania zodpovedajú základnému distribučnému príkladu."
-    },
-    {
-      "id": "v05-026-r1",
-      "subtopic": "Základné kombinácie",
-      "level": 2,
-      "question": "Kolega má prevziať video na ďalší strih. Potvrdil import MOV s ProRes, ale nevie potvrdiť iné kombinácie. Kontrola tvojho súboru hlási MOV s H.264. Ktorý údaj ešte musíš zmeniť?",
-      "answers": [
-        "Formát na MP4 a ponechať H.264.",
-        "Video kodek na ProRes.",
-        "Zvukový kodek na PCM a ponechať H.264.",
-        "Príponu na .mov a ponechať H.264."
-      ],
-      "correct": 1,
-      "explanation": "Kontajner MOV už požiadavku spĺňa. ProRes musí byť použitý v obrazovej stope."
-    },
-    {
-      "id": "v05-027",
-      "subtopic": "Základné kombinácie",
-      "level": 2,
-      "question": "Zvukár chce iba nestratovo uložený nekomprimovaný dialóg a žiada WAV. Čo mu treba poslať?",
-      "answers": [
-        "MP4 s obrazom H.264 a zvukom AAC.",
-        "MOV s obrazom ProRes bez zvuku.",
-        "WAV s PCM.",
-        "WAV so zvukom zakódovaným stratovo."
-      ],
-      "correct": 2,
-      "explanation": "Konkrétna kombinácia WAV s PCM spĺňa požiadavku na nekomprimovaný zvuk."
-    },
-    {
-      "id": "v05-028-r1",
-      "subtopic": "Základné kombinácie",
-      "level": 2,
-      "question": "V technickom výpise je súbor nesprávne popísaný ako „kontajner ProRes, obraz MOV“. Ako tento popis opravíš?",
-      "answers": [
-        "Kontajner ProRes, zvukový kodek MOV.",
-        "Obrazový kodek ProRes a zvukový kodek MOV.",
-        "Obrazový kodek MOV a metadáta ProRes.",
-        "Kontajner MOV, obrazový kodek ProRes."
-      ],
-      "correct": 3,
-      "explanation": "MOV je obal, ProRes je video kodek."
-    },
-    {
-      "id": "v05-029",
-      "subtopic": "Základné kombinácie",
-      "level": 2,
-      "question": "Ako vyzerajú tri školské kombinácie v poradí bežný export, pracovné video, zvukový strih?",
-      "answers": [
-        "MP4 + H.264/AAC, MOV + ProRes, WAV + PCM.",
-        "MOV + ProRes, MP4 + H.264/AAC, WAV + PCM.",
-        "WAV + PCM, MOV + ProRes, MP4 + H.264/AAC.",
-        "MP4 + H.264/AAC, WAV + PCM, MOV + ProRes."
-      ],
-      "correct": 0,
-      "explanation": "Výber odráža účel. Klient dostane distribučný súbor, strihač pracovné video a zvukár samostatný zvuk."
-    },
-    {
-      "id": "v05-030",
-      "subtopic": "Základné kombinácie",
-      "level": 2,
-      "question": "Pripravuješ klientsku a pracovnú kópiu. Máš použiť základné kombinácie zo zošita a podpora oboch je potvrdená. Ktoré výstupy pripravíš?",
-      "answers": [
-        "MOV + ProRes pre klienta a MP4 + H.264/AAC na strih.",
-        "MP4 + H.264/AAC pre klienta a MOV + ProRes na strih.",
-        "MP4 + H.264/AAC pre klienta a MOV + H.264 na strih.",
-        "MP4 + H.265/AAC pre klienta a MOV + ProRes na strih."
-      ],
-      "correct": 1,
-      "explanation": "Každý výstup má vlastný účel. Na obrazový strih sa odovzdá pracovné video."
-    },
-    {
-      "id": "v05-031",
-      "subtopic": "Základné kombinácie",
-      "level": 3,
-      "question": "Odoslanie vyžaduje MP4 s H.264/AAC a zvukár súčasne žiada nekomprimovaný dialóg. Ktorá dvojica výstupov spĺňa celé zadanie?",
-      "answers": [
-        "MOV s ProRes a samostatný WAV s PCM.",
-        "WAV s PCM a MP4 iba so zvukom AAC.",
-        "MP4 s H.264/AAC a samostatný WAV s PCM.",
-        "MP4 s H.264/AAC a samostatný M4A s AAC."
-      ],
-      "correct": 2,
-      "explanation": "Treba dodať obraz aj zvuk v distribučnom súbore a samostatný nekomprimovaný zvuk pre zvukára."
-    },
-    {
-      "id": "v05-032",
-      "subtopic": "Základné kombinácie",
-      "level": 3,
-      "question": "Finálny MP4 má H.264 a AAC. Na strih kolega potrebuje MOV + ProRes, ale dostal MOV s H.264. Ktorý z dodaných výstupov vyhovuje?",
-      "answers": [
-        "Pracovný MOV vyhovuje, finálny MP4 má nesprávny zvuk.",
-        "Oba vyhovujú, lebo majú správnu príponu.",
-        "Žiadny nevyhovuje, lebo H.264 možno použiť iba v MOV.",
-        "Finálny MP4 vyhovuje, pracovný MOV má nesprávny obrazový kodek."
-      ],
-      "correct": 3,
-      "explanation": "Treba porovnať kontajner aj konkrétne kodeky stôp s každou dodacou požiadavkou."
-    },
-    {
-      "id": "v05-033",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 1,
-      "question": "Ktorý kontajner podľa tabuľky priradíš k webovému videu?",
-      "answers": [
-        "WebM",
-        "MXF",
-        "TS",
-        "MKV"
-      ],
-      "correct": 0,
-      "explanation": "Podľa uvedeného prehľadu patrí WebM k webovému videu.",
+      "explanation": "A má nepodporované H.265, no audio AAC je v poriadku. B už spĺňa všetky požiadavky. C má kompatibilný obraz, ale audio AC-3 treba prekódovať na AAC. Kompatibilné stopy možno v tomto zadaní ponechať bez ďalšieho kódovania.",
+      "source": "Prezentácia, sn. 2–3, 11; téma 04; odvodená úloha kontroly formátov.",
+      "title": "Tri MP4, tri rôzne výsledky",
       "support": {
         "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "WebM",
-            "Webové video"
-          ],
-          [
-            "MXF",
-            "Výmena v profesionálnej produkcii"
-          ],
-          [
-            "TS",
-            "Televízny prenos"
-          ],
-          [
-            "MKV",
-            "Kolekcie s viacerými stopami"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-034",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 1,
-      "question": "Ktorý formát použiješ podľa tabuľky na výmenu hotových súborov v televíznej produkcii?",
-      "answers": [
-        "MKV",
-        "MXF",
-        "MOV",
-        "MP4"
-      ],
-      "correct": 1,
-      "explanation": "Riadok MXF uvádza profesionálnu výmenu v televíznej produkcii.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "MOV",
-            "Pracovné súbory na strih"
-          ],
-          [
-            "MXF",
-            "Profesionálna výmena hotových TV súborov"
-          ],
-          [
-            "MP4",
-            "Bežné odovzdanie klientovi"
-          ],
-          [
-            "MKV",
-            "Súbory s jazykovými verziami"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-035",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 1,
-      "question": "Ktorý kontajner z tabuľky sa používa na televízny prenos?",
-      "answers": [
-        "MOV",
-        "MP4",
-        "TS",
-        "WebM"
-      ],
-      "correct": 2,
-      "explanation": "MPEG Transport Stream je v tomto prehľade príklad pre TV prenos.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "TS",
-            "Televízny prenos signálu"
-          ],
-          [
-            "WebM",
-            "Webové video"
-          ],
-          [
-            "MOV",
-            "Postprodukcia"
-          ],
-          [
-            "MP4",
-            "Odovzdanie klientovi"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-036",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 1,
-      "question": "V ktorom riadku sú výslovne uvedené viaceré jazykové stopy?",
-      "answers": [
-        "MXF",
-        "MOV",
-        "TS",
-        "MKV"
-      ],
-      "correct": 3,
-      "explanation": "Prehľad pri MKV zdôrazňuje viac zvukových alebo titulkových stôp.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "MKV",
-            "Viac jazykových a titulkových stôp"
-          ],
-          [
-            "MXF",
-            "Profesionálna TV výmena"
-          ],
-          [
-            "MOV",
-            "Postprodukcia"
-          ],
-          [
-            "TS",
-            "Televízny prenos"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-037",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 1,
-      "question": "Ktorý video kodek nájdeš v oboch riadkoch MP4 a TS?",
-      "answers": [
-        "H.264",
-        "HEVC",
-        "VP9",
-        "MPEG-2 Video"
-      ],
-      "correct": 0,
-      "explanation": "V tomto výreze sa H.264 objavuje pri dvoch odlišných kontajneroch.",
-      "support": {
-        "headers": [
-          "Kontajner",
-          "Príklady video kodekov"
-        ],
-        "rows": [
-          [
-            "MP4",
-            "H.264, HEVC, AV1"
-          ],
-          [
-            "WebM",
-            "VP8, VP9, AV1"
-          ],
-          [
-            "TS",
-            "MPEG-2 Video, H.264"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-038",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 1,
-      "question": "Ktorý kodek zapisuje zvuk v uvedenom príklade WebM?",
-      "answers": [
-        "AAC",
-        "Opus",
-        "VP9",
-        "H.264"
-      ],
-      "correct": 1,
-      "explanation": "Podľa výrezu je pri WebM obraz VP9 a zvuk Opus.",
-      "support": {
-        "headers": [
-          "Kontajner",
+          "Súbor",
           "Obraz",
           "Zvuk"
         ],
         "rows": [
           [
-            "WebM",
-            "VP9",
-            "Opus"
+            "A.mp4",
+            "H.265",
+            "AAC"
           ],
           [
-            "MP4",
+            "B.mp4",
             "H.264",
             "AAC"
+          ],
+          [
+            "C.mp4",
+            "H.264",
+            "AC-3"
           ]
         ]
       }
     },
     {
-      "id": "v05-039",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 2,
-      "question": "Ako upravíš obrazový kodek, aby zodpovedal požadovanému výstupu?",
+      "id": "v2-05-C02",
+      "category": "master",
+      "question": "Klient chce odovzdať animované logo do strižne, použiť ho ako priehľadnú vrstvu na webe a zároveň vytvoriť finálnu MP4 reklamu na pevnom pozadí. Ktorý postup splní všetky tri požiadavky bez predčasnej straty priehľadnosti?",
       "answers": [
-        "Export má MP4, požadovaný je WebM.",
-        "Obraz pri oboch kóduje Opus.",
-        "Export má H.264, požadovaný je VP9.",
-        "Export má AAC, požadovaný je Opus."
-      ],
-      "correct": 2,
-      "explanation": "Porovnaj iba obrazovú stopu. MP4 a WebM sú kontajnery, AAC a Opus sú zvuk.",
-      "support": {
-        "headers": [
-          "Výstup",
-          "Kontajner",
-          "Obraz a zvuk"
-        ],
-        "rows": [
-          [
-            "Požadovaný",
-            "WebM",
-            "VP9 a Opus"
-          ],
-          [
-            "Vytvorený",
-            "MP4",
-            "H.264 a AAC"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-040",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 2,
-      "question": "Čo odošleš kolegovi na ďalší strih, ak grafika musí mať priehľadné pozadie a kolega podporuje ProRes 4444?",
-      "answers": [
-        "MOV + H.264 so zvukom AAC.",
-        "MP4 + H.264/AAC bez alfa kanála.",
-        "MOV + ProRes 4444 s alfa kanálom vypnutým.",
-        "MOV + ProRes 4444 so zapnutým alfa kanálom."
-      ],
-      "correct": 3,
-      "explanation": "Treba vybrať podporovanú kombináciu a alfa pri exporte zachovať.",
-      "support": {
-        "headers": [
-          "Prostredie alebo účel",
-          "Kontajner",
-          "Kodeky"
-        ],
-        "rows": [
-          [
-            "Priehľadná grafika",
-            "MOV",
-            "ProRes 4444 s alfa kanálom"
-          ],
-          [
-            "Pracovný náhľad",
-            "MOV",
-            "H.264"
-          ],
-          [
-            "Klientsky náhľad",
-            "MP4",
-            "H.264 a AAC"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-041",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 2,
-      "question": "Čo podľa prehľadu vyberieš pre film s prepínateľným dabingom a titulkami, ak prehrávač podporuje všetky uvedené možnosti?",
-      "answers": [
-        "MKV s oddelenými zvukovými a titulkovými stopami.",
-        "MKV s oboma jazykmi zmiešanými do jednej stopy.",
-        "TS bez zvukových stôp.",
-        "MXF s titulkami vpísanými do obrazu."
-      ],
-      "correct": 0,
-      "explanation": "MKV je uvedená voľba pre jazykové verzie. Samostatné stopy sú potrebné na prepínanie.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "MKV",
-            "Prepínateľné jazykové a titulkové stopy"
-          ],
-          [
-            "MXF",
-            "Profesionálna výmena"
-          ],
-          [
-            "TS",
-            "Televízny prenos"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-042-r1",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 2,
-      "question": "Televízia chce súbor podľa riadka pre televíznu výmenu. V čom sa líši od tvojej pracovnej výmeny?",
-      "answers": [
-        "Stačí zmeniť kontajner a ponechať ProRes.",
-        "Treba zmeniť kontajner aj obrazový kodek.",
-        "Stačí zmeniť obrazový kodek na DNxHR a ponechať MOV.",
-        "Treba použiť MP4 s H.264 a AAC."
+        "Najprv pripraviť nepriehľadný MP4; z neho jednoduchým prevodom vytvoriť MOV aj WebM s pôvodnou priehľadnosťou.",
+        "Uchovať MOV s alfa kanálom; z neho pripraviť WebM s alfa kanálom; pre reklamu logo zložiť s pozadím a exportovať MP4.",
+        "Vytvoriť iba WebM s alfa kanálom a pre ostatné dva výstupy len zmeniť príponu súboru.",
+        "Uchovať MOV s alfa kanálom; pre web pripraviť WebM bez alfa kanála; reklamu exportovať s pozadím ako MP4."
       ],
       "correct": 1,
-      "explanation": "Pracovná výmena používa MOV s ProRes, dodávka pre televíznu výmenu vyžaduje MXF s DNxHR.",
+      "explanation": "Pracovná animácia musí zachovať alfa kanál, aby sa dala opakovane použiť na rôznych pozadiach. Pre web vznikne kompatibilná priehľadná verzia; pri finálnej reklame sa logo najprv spojí s konkrétnym pozadím. Raz odstránenú priehľadnosť obyčajná zmena kontajnera neobnoví.",
+      "source": "Prezentácia, sn. 2–5; zošit, s. 1; odvodená úloha produkčného workflow.",
+      "title": "Jedno logo, tri výstupy",
       "support": {
         "headers": [
-          "Prostredie alebo účel",
-          "Kontajner",
-          "Kodeky"
+          "Cieľ",
+          "Požadovaná kombinácia"
         ],
         "rows": [
           [
-            "Televízna výmena",
-            "MXF",
-            "DNxHR"
+            "Strižňa",
+            "MOV s kompatibilným alfa kodekom"
           ],
-          [
-            "Pracovná výmena",
-            "MOV",
-            "ProRes"
-          ],
-          [
-            "Bežná distribúcia",
-            "MP4",
-            "H.264 a AAC"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-043",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 2,
-      "question": "Ktoré nastavenie z tabuľky zodpovedá živému televíznemu prenosu?",
-      "answers": [
-        "MOV s ProRes.",
-        "WebM s H.264.",
-        "TS s H.264.",
-        "MP4 s H.264 a AAC."
-      ],
-      "correct": 2,
-      "explanation": "H.264 môže byť v rôznych kontajneroch. Technik výslovne žiada TS.",
-      "support": {
-        "headers": [
-          "Prostredie alebo účel",
-          "Kontajner",
-          "Kodeky"
-        ],
-        "rows": [
-          [
-            "Živý TV prenos",
-            "TS",
-            "H.264"
-          ],
-          [
-            "Finálny súbor",
-            "MP4",
-            "H.264 a AAC"
-          ],
-          [
-            "Ďalší strih",
-            "MOV",
-            "ProRes"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-044",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 2,
-      "question": "Služba prijíma výlučne WebM s VP9. Ktorý záznam z tabuľky vyberieš?",
-      "answers": [
-        "Web A",
-        "Iný webový výstup",
-        "Pracovný export",
-        "Web B"
-      ],
-      "correct": 3,
-      "explanation": "Oba údaje sú podmienkou. Vybraný musí byť kontajner WebM aj kodek VP9.",
-      "support": {
-        "headers": [
-          "Prostredie alebo účel",
-          "Kontajner",
-          "Kodeky"
-        ],
-        "rows": [
-          [
-            "Web A",
-            "WebM",
-            "VP8"
-          ],
-          [
-            "Web B",
-            "WebM",
-            "VP9"
-          ],
-          [
-            "Iný webový výstup",
-            "MP4",
-            "H.264"
-          ],
-          [
-            "Pracovný export",
-            "MOV",
-            "ProRes"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-045",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 2,
-      "question": "Ktorú verziu pošleš klientovi, ak má overenú podporu len riadka pre svoje zariadenie?",
-      "answers": [
-        "MP4 s H.264/AAC.",
-        "MP4 s VP9/Opus.",
-        "WebM s H.264/AAC.",
-        "WebM s VP9/Opus."
-      ],
-      "correct": 0,
-      "explanation": "Pri odovzdaní rozhoduje potvrdená podpora konkrétnej kombinácie.",
-      "support": {
-        "headers": [
-          "Prostredie alebo účel",
-          "Kontajner",
-          "Kodeky"
-        ],
-        "rows": [
-          [
-            "Zariadenie klienta",
-            "MP4",
-            "H.264 a AAC"
-          ],
-          [
-            "Webový prehrávač",
-            "WebM",
-            "VP9 a Opus"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-046",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 2,
-      "question": "Kolega tvrdí, že dva titulky znamenajú aj dva dabingy. Čo môžeš povedať o zvuku tohto súboru?",
-      "answers": [
-        "Dve jazykové zvukové stopy, lebo má dva titulky.",
-        "Iba jednu zvukovú stopu, hoci kontajner vie niesť aj ďalšie.",
-        "Dve zvukové stopy, lebo je v MKV.",
-        "Zaručene tri jazykové zvukové verzie."
-      ],
-      "correct": 1,
-      "explanation": "Možnosti kontajnera neurčujú skutočný obsah jedného súboru. Rozhoduje uvedený zoznam.",
-      "support": {
-        "headers": [
-          "Stopa",
-          "Počet v otvorenom MKV"
-        ],
-        "rows": [
-          [
-            "Obraz",
-            "1"
-          ],
-          [
-            "Zvuk",
-            "1"
-          ],
-          [
-            "Titulky",
-            "2"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-047",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 2,
-      "question": "Televízia žiada hotový súbor na internú výmenu. Kolega zvolil TS, lebo je tiež v prehľade pri televízii. Čo prehliadol?",
-      "answers": [
-        "TS a MXF majú vždy rovnaké kodeky, takže výber netreba riešiť.",
-        "Interná výmena podľa tabuľky vyžaduje bežné MP4 pre klienta.",
-        "Interná výmena hotového súboru má v tabuľke iný formát než prenos signálu.",
-        "Pri TV výmene kontajner určuje len to, či je obraz prekladaný."
-      ],
-      "correct": 2,
-      "explanation": "Televízny prenos a interné odovzdanie súboru sú rôzne úlohy. Pri výmene sa riadime dodacou špecifikáciou.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "TS",
-            "Televízny prenos signálu"
-          ],
-          [
-            "MXF",
-            "Interná výmena hotových TV súborov"
-          ],
-          [
-            "MP4",
-            "Bežné doručenie klientovi"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-048",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 2,
-      "question": "Obe možnosti môžu niesť priehľadnosť. Čo ešte overíš pred odovzdaním transparentnej animácie?",
-      "answers": [
-        "Iba príponu, pretože tá zaručuje správny export alfa kanála.",
-        "Iba video kodek, aj keď príjemca nepodporuje súborový formát.",
-        "Iba zobrazenie u seba, pretože všetky nástroje zobrazia priehľadnosť rovnako.",
-        "Podporu kombinácie v cieľovom programe a prítomnosť alfa kanála vo výstupe."
-      ],
-      "correct": 3,
-      "explanation": "Priehľadnosť musí byť uložená a správne rozpoznaná nástrojom. Samotný názov kontajnera nestačí.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "WebM",
-            "Vhodná kombinácia kodeku a nástroja môže zachovať alfa"
-          ],
-          [
-            "MOV s ProRes 4444",
-            "Pri správnom exporte môže zachovať alfa"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-049",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 2,
-      "question": "Ktorý súbor je pokrytý potvrdením kompatibility pre toto pracovisko?",
-      "answers": [
-        "Iba A.",
-        "Iba B.",
-        "Oba, stačí rovnaká prípona.",
-        "Ani jeden, uvedená podpora platí iba pre MP4."
-      ],
-      "correct": 0,
-      "explanation": "Zadaný údaj sa týka kombinácie kodekov, a preto priamo opisuje súbor A.",
-      "support": {
-        "headers": [
-          "Položka",
-          "Kontajner",
-          "Obraz a zvuk"
-        ],
-        "rows": [
-          [
-            "Potvrdený import v tejto úlohe",
-            "MKV",
-            "H.264 a AAC"
-          ],
-          [
-            "Súbor A",
-            "MKV",
-            "H.264 a AAC"
-          ],
-          [
-            "Súbor B",
-            "MKV",
-            "VP9 a Opus"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-050-r1",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 3,
-      "question": "Televízia dostala správny obrazový kodek, ale omylom v kontajneri z riadka pre strihača. Čo treba opraviť?",
-      "answers": [
-        "Použiť MXF a zmeniť DNxHR na ProRes.",
-        "Použiť MXF a ponechať DNxHR.",
-        "Ponechať MOV a zvoliť ProRes.",
-        "Použiť MP4 a ponechať DNxHR."
-      ],
-      "correct": 1,
-      "explanation": "Požiadavka pre televíziu je MXF s DNxHR. Chybný je v tejto dodávke iba obal.",
-      "support": {
-        "headers": [
-          "Prostredie alebo účel",
-          "Kontajner",
-          "Kodeky"
-        ],
-        "rows": [
-          [
-            "Klient",
-            "MP4",
-            "H.264 a AAC"
-          ],
-          [
-            "Televízia",
-            "MXF",
-            "DNxHR"
-          ],
-          [
-            "Strihač",
-            "MOV",
-            "ProRes"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-051",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 3,
-      "question": "Web aj strihové štúdio majú odlišné presné požiadavky. Aké výstupy pripravíš?",
-      "answers": [
-        "Jedno WebM + VP9/Opus pre obe prostredia bez ďalších podmienok.",
-        "MP4 + H.264/AAC pre web aj strih.",
-        "Samostatné WebM + VP9/Opus a MOV + ProRes 4444 so zachovaným alfa.",
-        "Jeden MOV + ProRes 4444 pre obe prostredia."
-      ],
-      "correct": 2,
-      "explanation": "Požiadavky sú odlišné. Druhá verzia musí mať okrem správneho formátu aj zachované alfa.",
-      "support": {
-        "headers": [
-          "Prostredie alebo účel",
-          "Kontajner",
-          "Kodeky"
-        ],
-        "rows": [
           [
             "Web",
-            "WebM",
-            "VP9 a Opus"
+            "WebM / VP9 s alfa kanálom"
           ],
           [
-            "Strihové štúdio",
-            "MOV",
-            "ProRes 4444, povinná alfa"
+            "Finálna reklama",
+            "MP4 / H.264, logo spojené s pozadím"
           ]
         ]
       }
     },
     {
-      "id": "v05-052",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 3,
-      "question": "Ktorý súbor spĺňa požiadavku na dva jazyky a prepínateľné titulky?",
+      "id": "v2-05-C03",
+      "category": "master",
+      "question": "Z pracovného MOV s obrazom H.264 a zvukom AAC máš pripraviť tri súbory podľa tabuľky. Exportný nástroj dokáže podporované existujúce stopy skopírovať do iného kontajnera bez prekódovania. Obsah ani parametre sa inak nemenia. Koľko nových kódovaní obrazu a koľko zvuku minimálne potrebuješ pre všetky tri výstupy?",
       "answers": [
-        "B, pracovný kodek nahrádza druhú zvukovú stopu.",
-        "Oba, stačí, že obsahujú obraz.",
-        "Ani jeden, na prepínanie sú potrebné samostatné videosúbory.",
-        "A, má požadované zvukové aj titulkové stopy."
+        "Obraz trikrát, zvuk trikrát.",
+        "Obraz dvakrát, zvuk dvakrát, pretože sa menia dva kontajnery.",
+        "Obraz raz (do VP9), zvuk raz (do Opus).",
+        "Obraz ani zvuk vôbec, stačí zmeniť kontajnery."
       ],
-      "correct": 3,
-      "explanation": "A zodpovedá požadovanému obsahu aj potvrdenej podpore. B chýbajú požadované stopy.",
-      "support": {
-        "headers": [
-          "Súbor",
-          "Obal a kodek",
-          "Stopy"
-        ],
-        "rows": [
-          [
-            "A",
-            "MKV, podporované prehrávačom",
-            "Dva jazyky a prepínateľné titulky"
-          ],
-          [
-            "B",
-            "MOV, ProRes",
-            "Jedna zvuková stopa, bez titulkov"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-053",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 3,
-      "question": "Technik vyžaduje TS s H.264. Ktorý výstup spĺňa obe podmienky?",
-      "answers": [
-        "Iba A.",
-        "Iba B.",
-        "A aj C.",
-        "A aj B."
-      ],
-      "correct": 0,
-      "explanation": "A spája požadovaný kontajner TS s obrazovým kodekom H.264. B má iný kontajner a C iný obrazový kodek.",
+      "correct": 2,
+      "explanation": "MP4 aj zadaný TS prijímajú pôvodné H.264 a AAC; stačí uložiť existujúce stopy do nových kontajnerov. WebM podľa požiadavky potrebuje VP9 a Opus, preto treba iba preň raz prekódovať obraz a raz zvuk. Výmena obalu sama o sebe nemusí znamenať nové kódovanie.",
+      "source": "Prezentácia, sn. 2–5, 8, 11; zošit, s. 2 – schéma; odvodená úloha, podpora je daná zadaním.",
+      "title": "Tri výstupy s minimom prekódovania",
       "support": {
         "headers": [
           "Výstup",
-          "Kontajner",
-          "Video kodek"
+          "Kontajner / obraz / zvuk"
+        ],
+        "rows": [
+          [
+            "A – prehrávanie",
+            "MP4 / H.264 / AAC"
+          ],
+          [
+            "B – živý prenos",
+            "TS / H.264 / AAC"
+          ],
+          [
+            "C – web",
+            "WebM / VP9 / Opus"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "v2-05-C04",
+      "category": "master",
+      "question": "Tri audio kópie vznikli z toho istého pôvodného WAV (PCM) podľa tabuľky. Všetky prevody prebehli bez zmeny vzorkovacej frekvencie alebo ďalšej úpravy, pri bezstratových prevodoch sa zachovali všetky dekódované vzorky. Ktorá kópia zaručuje obnovu presných audio dát pôvodného WAV?",
+      "answers": [
+        "Kópie A a B.",
+        "Kópie B a C.",
+        "Všetky tri, lebo výsledné formáty sú bezstratové alebo nekomprimované.",
+        "Iba kópia B."
+      ],
+      "correct": 3,
+      "explanation": "B prešla iba bezstratovými prevodmi PCM → FLAC → ALAC. Pri A sa informácie stratili už pri AAC, pri C pri MP3. Následný FLAC alebo WAV zachová iba zvuk dekódovaný zo stratovej kópie, nie pôvodné stratené dáta.",
+      "source": "Prezentácia, sn. 10–11; téma 04, stratová a bezstratová kompresia; odvodená úloha.",
+      "title": "Ktorá kópia je naozaj verná originálu?",
+      "support": {
+        "headers": [
+          "Kópia",
+          "Postup prevodov"
         ],
         "rows": [
           [
             "A",
-            "TS",
-            "H.264"
+            "WAV (PCM) → AAC → FLAC"
           ],
           [
             "B",
-            "MP4",
-            "H.264"
+            "WAV (PCM) → FLAC → ALAC"
           ],
           [
             "C",
-            "TS",
-            "MPEG-2 Video"
+            "WAV (PCM) → MP3 → WAV (PCM)"
           ]
         ]
       }
     },
     {
-      "id": "v05-054",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 3,
-      "question": "Zariadenie podporuje prvé dve kombinácie. Klient zároveň vyžaduje formát MP4. Ktorý výstup odovzdáš?",
+      "id": "v2-05-C05",
+      "category": "master",
+      "question": "Klient chce šesťminútový film v MKV s tromi povinnými jazykovými stopami. Každá audio stopa má priemerne 192 kbps. Súbor musí mať najviac 380 MB; 2 MB vyhradíš na titulky, kapitoly a réžiu. Ktorý najvyšší z ponúkaných priemerných video bitrate sa zmestí do limitu? Počítaj 1 MB = 8 Mb, 1000 kbps = 1 Mbps.",
       "answers": [
-        "A aj C, každý spĺňa jednu z podmienok.",
-        "B, spĺňa podporu aj požadovaný obal.",
-        "A, stačí prípona MP4.",
-        "C, potvrdená podpora má prednosť pred požadovaným obalom."
-      ],
-      "correct": 1,
-      "explanation": "B je jediný, ktorý je v MP4 a súčasne zodpovedá podporovanej kombinácii.",
-      "support": {
-        "headers": [
-          "Položka",
-          "Kontajner",
-          "Obraz a zvuk"
-        ],
-        "rows": [
-          [
-            "Podpora 1",
-            "MP4",
-            "H.264 a AAC"
-          ],
-          [
-            "Podpora 2",
-            "WebM",
-            "VP9 a Opus"
-          ],
-          [
-            "Výstup A",
-            "MP4",
-            "HEVC a AAC"
-          ],
-          [
-            "Výstup B",
-            "MP4",
-            "H.264 a AAC"
-          ],
-          [
-            "Výstup C",
-            "WebM",
-            "VP9 a Opus"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-055",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 3,
-      "question": "Ktorá podmienka zostáva nesplnená?",
-      "answers": [
-        "Kontajner MXF.",
-        "Celé obrazové kódovanie aj kontajner.",
-        "Samostatné zvukové stopy.",
-        "Obrazový kodek DNxHR."
-      ],
-      "correct": 2,
-      "explanation": "Správny kontajner aj obrazový kodek môžu niesť zvuk v konfigurácii, ktorá nevyhovuje zadaniu.",
-      "support": {
-        "headers": [
-          "Položka",
-          "Obal a obraz",
-          "Zvuk"
-        ],
-        "rows": [
-          [
-            "Zadanie",
-            "MXF a DNxHR",
-            "Oddelené stopy"
-          ],
-          [
-            "Dodaný súbor",
-            "MXF a DNxHR",
-            "Jedna zmiešaná stopa"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-056-r1",
-      "subtopic": "Video kontajnery podľa tabuľky",
-      "level": 3,
-      "question": "Ktorý výstup overíš ako prvý, ak kolega potrebuje priehľadnosť a potvrdil iba import MOV s ProRes 4444?",
-      "answers": [
-        "A, prítomnosť alfa zaručuje funkčný import.",
-        "C, kontajner MOV doplní chýbajúcu priehľadnosť.",
-        "A aj C, každý sám spĺňa všetky požiadavky.",
-        "B, overím alfa kanál vo výslednom súbore."
-      ],
-      "correct": 3,
-      "explanation": "B má potvrdený import, takže ostáva overiť skutočne vyexportovaný alfa kanál.",
-      "support": {
-        "headers": [
-          "Kandidát",
-          "Alfa vo výstupe",
-          "Overenie u kolegu"
-        ],
-        "rows": [
-          [
-            "A. WebM",
-            "Prítomný",
-            "Import nepotvrdený"
-          ],
-          [
-            "B. MOV s ProRes 4444",
-            "V náhľade vidno priehľadnosť, výstup neoverený",
-            "Import potvrdený"
-          ],
-          [
-            "C. MOV s ProRes 4444",
-            "Chýba",
-            "Import potvrdený"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-057",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 1,
-      "question": "Ktorú položku vyberieš, ak má byť zvuk nekomprimovaný?",
-      "answers": [
-        "WAV (PCM)",
-        "FLAC",
-        "MP3",
-        "M4A (AAC)"
+        "7,8 Mbps.",
+        "8,0 Mbps.",
+        "7,9 Mbps.",
+        "7,5 Mbps."
       ],
       "correct": 0,
-      "explanation": "V uvedenej kombinácii je PCM v súbore WAV príklad nekomprimovaného zvuku.",
+      "explanation": "Dĺžka je 360 s. Po odpočítaní rezervy ostáva 378 MB = 3024 Mb. Celkový priemerný tok pre video a audio je najviac 3024 ÷ 360 = 8,4 Mbps. Tri audio stopy spolu zaberú 3 × 0,192 = 0,576 Mbps. Na obraz ostáva 7,824 Mbps, preto zvolíš najviac 7,8 Mbps. Nesmieš zabudnúť započítať každú zvukovú stopu.",
+      "source": "Prezentácia, sn. 2, 7; téma 04, sn. 33–36; odvodená úloha s viacstopovým kontajnerom.",
+      "title": "Multijazyčný film v dátovom limite",
       "support": {
         "headers": [
-          "Položka",
-          "Vlastnosť"
+          "Parameter",
+          "Hodnota"
         ],
         "rows": [
           [
-            "WAV (PCM)",
-            "Nekomprimované"
+            "Kontajner",
+            "MKV"
           ],
           [
-            "FLAC",
-            "Bezstratovo komprimované"
+            "Dĺžka",
+            "6 min"
           ],
           [
-            "MP3",
-            "Stratovo komprimované"
+            "Audio",
+            "3 × 192 kbps"
           ],
           [
-            "M4A (AAC)",
-            "Stratovo komprimované"
+            "Maximálna veľkosť",
+            "380 MB"
+          ],
+          [
+            "Rezerva",
+            "2 MB"
           ]
         ]
       }
-    },
-    {
-      "id": "v05-058",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 1,
-      "question": "Ktorá z dvojice M4A umožní po dekódovaní obnoviť pôvodné zvukové dáta?",
-      "answers": [
-        "M4A (AAC)",
-        "M4A (ALAC)",
-        "Oba súbory",
-        "Ani jeden súbor"
-      ],
-      "correct": 1,
-      "explanation": "ALAC je bezstratový kodek. Spoločná prípona .m4a nerozhoduje.",
-      "support": {
-        "headers": [
-          "Položka",
-          "Vlastnosť"
-        ],
-        "rows": [
-          [
-            "M4A (AAC)",
-            "Stratová kompresia"
-          ],
-          [
-            "M4A (ALAC)",
-            "Bezstratová kompresia"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-059",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 1,
-      "question": "Ktorý údaj je pri oboch súboroch rovnaký?",
-      "answers": [
-        "Kodek Opus.",
-        "Kodek Vorbis.",
-        "Kontajner Ogg.",
-        "Práve zvukový kodek, obal sa líši."
-      ],
-      "correct": 2,
-      "explanation": "Ogg je pri oboch obal. Kodek je uvedený v zátvorke.",
-      "support": {
-        "headers": [
-          "Súbor",
-          "Kontajner",
-          "Zvukový kodek"
-        ],
-        "rows": [
-          [
-            "A",
-            "Ogg",
-            "Vorbis"
-          ],
-          [
-            "B",
-            "Ogg",
-            "Opus"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-060",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 1,
-      "question": "Ktorá položka je komprimovaná a zároveň umožňuje presnú obnovu zvukových dát?",
-      "answers": [
-        "MP3",
-        "WAV (PCM)",
-        "M4A (AAC)",
-        "FLAC"
-      ],
-      "correct": 3,
-      "explanation": "FLAC spája kompresiu s presnou obnovou dát. PCM je v tomto príklade nekomprimovaný.",
-      "support": {
-        "headers": [
-          "Položka",
-          "Vlastnosť"
-        ],
-        "rows": [
-          [
-            "FLAC",
-            "Bezstratovo komprimované"
-          ],
-          [
-            "MP3",
-            "Stratovo komprimované"
-          ],
-          [
-            "WAV (PCM)",
-            "Nekomprimované"
-          ],
-          [
-            "M4A (AAC)",
-            "Stratovo komprimované"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-061-r1",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 1,
-      "question": "Ktorú položku tabuľka spája s viackanálovým filmovým zvukom?",
-      "answers": [
-        "AC-3",
-        "AIFF (PCM)",
-        "FLAC",
-        "AAC"
-      ],
-      "correct": 0,
-      "explanation": "Tabuľka výslovne uvádza AC-3 ako možnosť pre viackanálový filmový a televízny zvuk.",
-      "support": {
-        "headers": [
-          "Položka",
-          "Vlastnosť"
-        ],
-        "rows": [
-          [
-            "AC-3",
-            "Podporuje viackanálový zvuk pre film a TV."
-          ],
-          [
-            "AIFF (PCM)",
-            "Nekomprimovaný pracovný zvuk."
-          ],
-          [
-            "FLAC",
-            "Bezstratový archív."
-          ],
-          [
-            "AAC",
-            "Stratová kompresia, bežný zvuk v MP4."
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-062",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 2,
-      "question": "Ktoré dve položky používajú bezstratovú kompresiu?",
-      "answers": [
-        "AAC a MP3",
-        "FLAC a ALAC",
-        "WAV (PCM) a AAC",
-        "ALAC a MP3"
-      ],
-      "correct": 1,
-      "explanation": "FLAC aj ALAC sú podľa zadaného prehľadu komprimované s presnou obnovou dát.",
-      "support": {
-        "headers": [
-          "Položka",
-          "Vlastnosť"
-        ],
-        "rows": [
-          [
-            "WAV (PCM)",
-            "Nekomprimované"
-          ],
-          [
-            "FLAC",
-            "Bezstratovo komprimované"
-          ],
-          [
-            "ALAC",
-            "Bezstratovo komprimované"
-          ],
-          [
-            "AAC",
-            "Stratovo komprimované"
-          ],
-          [
-            "MP3",
-            "Stratovo komprimované"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-063",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 2,
-      "question": "Čo majú oba uvedené súbory Ogg spoločné a v čom sa líšia?",
-      "answers": [
-        "Sú bezstratové, pretože majú otvorený kontajner.",
-        "Obsahujú PCM ako jediný možný zvuk.",
-        "Obsahujú odlišné kodeky, ale oba sú stratové.",
-        "Majú rovnaký kodek, ale rozdielny kontajner."
-      ],
-      "correct": 2,
-      "explanation": "Stratovosť tu zistíš z konkrétneho kodeku, ktorým je Vorbis alebo Opus.",
-      "support": {
-        "headers": [
-          "Položka",
-          "Vlastnosť"
-        ],
-        "rows": [
-          [
-            "Ogg s Vorbis",
-            "Stratová kompresia"
-          ],
-          [
-            "Ogg s Opus",
-            "Stratová kompresia"
-          ],
-          [
-            "FLAC",
-            "Bezstratová kompresia"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-064",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 2,
-      "question": "Pri konkrétnom súbore poznáš iba príponu .m4a. Ktorý údaj potrebuješ na určenie typu kompresie?",
-      "answers": [
-        "Dĺžku zvukovej stopy.",
-        "Počet zvukových kanálov.",
-        "Celkovú veľkosť súboru.",
-        "Použitý zvukový kodek."
-      ],
-      "correct": 3,
-      "explanation": "Skutočný kodek rozlíši dve možnosti, ktoré pripúšťa rovnaká prípona.",
-      "support": {
-        "headers": [
-          "Položka",
-          "Vlastnosť"
-        ],
-        "rows": [
-          [
-            "M4A (AAC)",
-            "Stratová kompresia"
-          ],
-          [
-            "M4A (ALAC)",
-            "Bezstratová kompresia"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-065",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 2,
-      "question": "Zvukár chce ušetriť miesto oproti nekomprimovanému zvuku a neskôr presne obnoviť pôvodné vzorky. Čo vyberieš podľa tabuľky?",
-      "answers": [
-        "FLAC",
-        "WAV (PCM)",
-        "MP3",
-        "AAC"
-      ],
-      "correct": 0,
-      "explanation": "Zadanie žiada kompresiu aj presnú obnovu. Vo výreze obe podmienky spĺňa FLAC.",
-      "support": {
-        "headers": [
-          "Položka",
-          "Vlastnosť"
-        ],
-        "rows": [
-          [
-            "WAV (PCM)",
-            "Nekomprimovaný pracovný zvuk"
-          ],
-          [
-            "FLAC",
-            "Bezstratovo komprimovaný archív"
-          ],
-          [
-            "MP3",
-            "Stratová distribučná kópia"
-          ],
-          [
-            "AAC",
-            "Stratová distribučná kópia"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-066",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 2,
-      "question": "Zvukár chce nekomprimovaný zvuk. Jeho program prijíma len AIFF. Čo mu dodáš?",
-      "answers": [
-        "MP3",
-        "AIFF (PCM)",
-        "WAV (PCM)",
-        "M4A (AAC)"
-      ],
-      "correct": 1,
-      "explanation": "WAV s rovnakým zápisom vzoriek tu nespĺňa podmienku prijímaného kontajnera.",
-      "support": {
-        "headers": [
-          "Položka",
-          "Vlastnosť"
-        ],
-        "rows": [
-          [
-            "AIFF (PCM)",
-            "Nekomprimované"
-          ],
-          [
-            "WAV (PCM)",
-            "Nekomprimované"
-          ],
-          [
-            "M4A (AAC)",
-            "Stratovo komprimované"
-          ],
-          [
-            "MP3",
-            "Stratovo komprimované"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-067",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 2,
-      "question": "Prehrávač prijíma súbory M4A s AAC aj s ALAC. Ktorú kompatibilnú položku vyberieš pre bezstratové prehrávanie?",
-      "answers": [
-        "Samostatný FLAC",
-        "MP3",
-        "M4A (ALAC)",
-        "M4A (AAC)"
-      ],
-      "correct": 2,
-      "explanation": "M4A s ALAC zodpovedá obom podmienkam, formátu súboru aj presnej obnove dát.",
-      "support": {
-        "headers": [
-          "Položka",
-          "Vlastnosť"
-        ],
-        "rows": [
-          [
-            "FLAC",
-            "Bezstratová kompresia"
-          ],
-          [
-            "M4A (ALAC)",
-            "Bezstratová kompresia"
-          ],
-          [
-            "M4A (AAC)",
-            "Stratová kompresia"
-          ],
-          [
-            "MP3",
-            "Stratová kompresia"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-068",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 2,
-      "question": "Ktorý údaj označuje spôsob zápisu zvuku v DFF?",
-      "answers": [
-        "DFF",
-        "PCM",
-        "DSF",
-        "DSD"
-      ],
-      "correct": 3,
-      "explanation": "DFF je označenie súborového formátu. V príklade je jeho audio reprezentované ako DSD.",
-      "support": {
-        "headers": [
-          "Súborové formáty",
-          "Zápis zvuku"
-        ],
-        "rows": [
-          [
-            "DSF alebo DFF",
-            "DSD"
-          ],
-          [
-            "WAV",
-            "PCM"
-          ],
-          [
-            "AIFF",
-            "PCM"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-069",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 3,
-      "question": "Ktorý súbor použije kompresiu, umožní presnú obnovu a má príponu .m4a?",
-      "answers": [
-        "Iba B.",
-        "Iba A.",
-        "B aj C.",
-        "A aj B."
-      ],
-      "correct": 0,
-      "explanation": "B má požadovaný obal aj bezstratovú kompresiu. C je nekomprimovaný WAV.",
-      "support": {
-        "headers": [
-          "Kandidát",
-          "Súbor a kódovanie",
-          "Typ uloženia"
-        ],
-        "rows": [
-          [
-            "A",
-            "M4A s AAC",
-            "Stratovo komprimované"
-          ],
-          [
-            "B",
-            "M4A s ALAC",
-            "Bezstratovo komprimované"
-          ],
-          [
-            "C",
-            "WAV s PCM",
-            "Nekomprimované"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-070",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 3,
-      "question": "Vyber dvojicu v poradí komprimovaný archív s presnou obnovou, potom webový náhľad vyžadovaný v MP3.",
-      "answers": [
-        "WAV (PCM) a MP3.",
-        "FLAC a MP3.",
-        "WAV (PCM) a FLAC.",
-        "MP3 a FLAC."
-      ],
-      "correct": 1,
-      "explanation": "Archívna verzia musí byť komprimovaná bez straty, náhľad má výslovne použiť MP3.",
-      "support": {
-        "headers": [
-          "Položka",
-          "Vlastnosť"
-        ],
-        "rows": [
-          [
-            "FLAC",
-            "Bezstratová kompresia"
-          ],
-          [
-            "MP3",
-            "Stratová kompresia"
-          ],
-          [
-            "WAV (PCM)",
-            "Nekomprimované"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-071",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 3,
-      "question": "Ktorú časť požiadavky dodaný súbor nespĺňa?",
-      "answers": [
-        "Kontajner.",
-        "Kontajner aj zvukový kodek.",
-        "Zvukový kodek.",
-        "Obe časti požiadavky sú splnené."
-      ],
-      "correct": 2,
-      "explanation": "Stratovosť oboch kodekov neznamená, že ich služba dokáže použiť rovnako.",
-      "support": {
-        "headers": [
-          "Položka",
-          "Kontajner",
-          "Zvukový kodek"
-        ],
-        "rows": [
-          [
-            "Požiadavka portálu",
-            "Ogg",
-            "Opus"
-          ],
-          [
-            "Dodaný súbor",
-            "Ogg",
-            "Vorbis"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-072",
-      "subtopic": "Audio podľa tabuľky",
-      "level": 3,
-      "question": "Podľa zadania máš vybrať najprv položku pre TV zvuk v AC-3, potom nekomprimovaný zvuk pre zvukára. Ktorá dvojica vyhovuje?",
-      "answers": [
-        "AAC a WAV (PCM).",
-        "AC-3 a M4A (AAC).",
-        "WAV (PCM) a AC-3.",
-        "AC-3 a WAV (PCM)."
-      ],
-      "correct": 3,
-      "explanation": "Poradie aj spôsob uloženia zodpovedajú rôznym príjemcom. Televízia výslovne vyžaduje AC-3, zvukár WAV s PCM.",
-      "support": {
-        "headers": [
-          "Položka",
-          "Vlastnosť"
-        ],
-        "rows": [
-          [
-            "AC-3",
-            "Filmový a televízny zvuk"
-          ],
-          [
-            "WAV (PCM)",
-            "Nekomprimovaný pracovný zvuk"
-          ],
-          [
-            "AAC",
-            "Stratový zvuk"
-          ],
-          [
-            "FLAC",
-            "Bezstratový archív"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-073",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 1,
-      "question": "Ktorý formát očakávaš v priečinku VIDEO_TS z DVD-Video?",
-      "answers": [
-        "VOB",
-        "FLV",
-        "3GP",
-        "AVI"
-      ],
-      "correct": 0,
-      "explanation": "Zadaný prehľad spája VOB so súbormi DVD-Video.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "VOB",
-            "DVD-Video"
-          ],
-          [
-            "FLV",
-            "Flash video"
-          ],
-          [
-            "3GP",
-            "Staršie mobily"
-          ],
-          [
-            "AVI",
-            "Starší kontajner Microsoftu"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-074",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 1,
-      "question": "Ktorý formát súvisí so starším webom používajúcim Flash?",
-      "answers": [
-        "MXF",
-        "FLV",
-        "VOB",
-        "3GP"
-      ],
-      "correct": 1,
-      "explanation": "FLV je v prehľade starší webový kontajner zo sveta Flash videa.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "FLV",
-            "Flash video"
-          ],
-          [
-            "VOB",
-            "DVD-Video"
-          ],
-          [
-            "3GP",
-            "Staršie mobily"
-          ],
-          [
-            "MXF",
-            "Televízna výmena"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-075",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 1,
-      "question": "Ktorý riadok podľa tabuľky skontroluješ pri identifikácii záznamu zo staršieho mobilu?",
-      "answers": [
-        "AVI",
-        "VOB",
-        "3GP",
-        "FLV"
-      ],
-      "correct": 2,
-      "explanation": "V prehľade je 3GP spojené so staršími mobilnými zariadeniami.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "3GP",
-            "Staršie mobily"
-          ],
-          [
-            "FLV",
-            "Flash webové video"
-          ],
-          [
-            "AVI",
-            "Starší kontajner Microsoftu"
-          ],
-          [
-            "VOB",
-            "DVD-Video"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-076",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 1,
-      "question": "Ktorý kontajner sa v tabuľke spája s Microsoftom?",
-      "answers": [
-        "VOB",
-        "AVCHD",
-        "FLV",
-        "AVI"
-      ],
-      "correct": 3,
-      "explanation": "AVI je v prehľade uvedený ako starší multimediálny kontajner od Microsoftu.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "AVI",
-            "Starší kontajner Microsoftu"
-          ],
-          [
-            "VOB",
-            "DVD-Video"
-          ],
-          [
-            "AVCHD",
-            "Kamerový záznam"
-          ],
-          [
-            "FLV",
-            "Flash video"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-077",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 2,
-      "question": "Na karte kamery je súbor .MTS. Ktorý riadok najviac pomôže pri jeho prvotnej identifikácii?",
-      "answers": [
-        "AVCHD",
-        "MPEG-PS",
-        "VOB",
-        "AVI"
-      ],
-      "correct": 0,
-      "explanation": "Prípona .MTS v zadanom kontexte zodpovedá riadku AVCHD. Kodek a ďalšie údaje zistíš samostatne.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "AVCHD",
-            "Kamerový záznam, typicky .MTS alebo .M2TS"
-          ],
-          [
-            "MPEG-PS",
-            "Program Stream, napríklad .mpg alebo .mpeg"
-          ],
-          [
-            "VOB",
-            "DVD-Video"
-          ],
-          [
-            "AVI",
-            "Starší kontajner"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-078",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 2,
-      "question": "Čo označuje ASF pri takomto súbore?",
-      "answers": [
-        "Rozlíšenie videa Windows Media.",
-        "Obal súboru, ktorý môže niesť stopy Windows Media.",
-        "Príponu každého video kodeku Windows Media.",
-        "Jeden z kodekov zvukovej stopy."
-      ],
-      "correct": 1,
-      "explanation": "Uvedený údaj odlišuje štruktúru súboru ASF od názvu prípony a kódovania obsahu.",
-      "support": {
-        "headers": [
-          "Údaj",
-          "Význam"
-        ],
-        "rows": [
-          [
-            "ASF",
-            "Kontajner"
-          ],
-          [
-            ".wmv",
-            "Typická prípona pre Windows Media video uložené v ASF"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-079",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 2,
-      "question": "Ktorý riadok použiješ ako východisko pri identifikácii staršieho súboru .mpg?",
-      "answers": [
-        "VOB",
-        "AVCHD",
-        "MPEG-PS",
-        "TS"
-      ],
-      "correct": 2,
-      "explanation": "Výrez spája príponu .mpg s príkladom Program Stream. Skutočnú štruktúru treba overiť.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "MPEG-PS",
-            "Program Stream, napríklad .mpg"
-          ],
-          [
-            "TS",
-            "Transport Stream pre TV prenos"
-          ],
-          [
-            "VOB",
-            "DVD-Video"
-          ],
-          [
-            "AVCHD",
-            "Kamerový záznam"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-080",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 2,
-      "question": "Súbor má príponu .vob. Ktorý záver môžeš z prehľadu vyvodiť?",
-      "answers": [
-        "Určite má iba jeden jazyk.",
-        "Určite je to webové video Flash.",
-        "Prípona presne určuje všetky jazyky aj titulky.",
-        "Typicky súvisí s DVD. Konkrétne stopy overím v súbore."
-      ],
-      "correct": 3,
-      "explanation": "Prípona pomáha s orientáciou. Skutočný obsah súboru treba prečítať z údajov o stopách.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "VOB",
-            "DVD-Video"
-          ],
-          [
-            "FLV",
-            "Flash video"
-          ],
-          [
-            "3GP",
-            "Starší mobilný záznam"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-081",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 2,
-      "question": "Čo vieš podľa tabuľky o videu, pri ktorom poznáš iba príponu .avi?",
-      "answers": [
-        "Obal možno rozpoznať, jeho obrazový kodek treba overiť.",
-        "AVI je vždy obrazový kodek Windows Media.",
-        "AVI je vždy bezstratové uloženie.",
-        "AVI určuje počet zvukových stôp."
-      ],
-      "correct": 0,
-      "explanation": "Riadok AVI pomenúva kontajner, nie konkrétne kódovanie v ňom.",
-      "support": {
-        "headers": [
-          "Údaj",
-          "Čo označuje"
-        ],
-        "rows": [
-          [
-            "AVI",
-            "Starší súborový kontajner"
-          ],
-          [
-            "ASF",
-            "Súborový kontajner"
-          ],
-          [
-            ".wmv",
-            "Typickú príponu Windows Media videa v ASF"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-082",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 2,
-      "question": "Pred importom staršieho súboru .flv z webového archívu potrebuješ odhadnúť jeho pôvod a overiť podporu. Ktorý postup zvolíš?",
-      "answers": [
-        "Predpokladať Flash video a overiť len snímkovú frekvenciu.",
-        "Predpokladať Flash video a overiť kontajner aj kodek súboru.",
-        "Predpokladať kamerový AVCHD a overiť iba príponu.",
-        "Predpokladať mobilný 3GP a overiť iba počet zvukových stôp."
-      ],
-      "correct": 1,
-      "explanation": "Výrez pomôže s pôvodom a typickým použitím. Kompatibilitu treba overiť.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "FLV",
-            "Flash video"
-          ],
-          [
-            "3GP",
-            "Starší mobilný záznam"
-          ],
-          [
-            "AVCHD",
-            "Kamerový záznam"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-083-r1",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 2,
-      "question": "Z archívu žiadajú Program Stream. Dostal si televízny Transport Stream. Ako rozlíšiš požadovaný formát od dodaného?",
-      "answers": [
-        "Požadovaný je MPEG-TS, dodaný je MPEG-PS.",
-        "Oba sú MPEG-PS.",
-        "Požadovaný je MPEG-PS, dodaný je MPEG-TS.",
-        "Oba sú MPEG-TS."
-      ],
-      "correct": 2,
-      "explanation": "MPEG-PS je Program Stream. MPEG-TS označuje Transport Stream.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "MPEG-PS",
-            "Program Stream, napríklad súbor .mpeg"
-          ],
-          [
-            "MPEG-TS",
-            "Transport Stream, napríklad televízny prenos"
-          ],
-          [
-            "AVCHD",
-            "Kamerový záznam .MTS alebo .M2TS"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-084",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 3,
-      "question": "Zoraď súbory podľa pôvodu v poradí kamera, DVD a starý web.",
-      "answers": [
-        ".VOB, .MTS, .FLV",
-        ".FLV, .VOB, .MTS",
-        ".MTS, .FLV, .VOB",
-        ".MTS, .VOB, .FLV"
-      ],
-      "correct": 3,
-      "explanation": "Pri prvotnej identifikácii sa podľa prehľadu zoradia kamerový súbor, DVD a Flash video.",
-      "support": {
-        "headers": [
-          "Prípona",
-          "Typický pôvod"
-        ],
-        "rows": [
-          [
-            ".MTS",
-            "Kamerový AVCHD"
-          ],
-          [
-            ".VOB",
-            "DVD-Video"
-          ],
-          [
-            ".FLV",
-            "Flash video"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-085",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 3,
-      "question": "Na karte kamery nájdeš .M2TS. Kolega ho označí za dôkaz živého vysielania. Čo je presnejšie?",
-      "answers": [
-        "Na kamerovej karte je to zlučiteľné s AVCHD. Prípona nedokazuje živý prenos.",
-        "Prípona .M2TS vždy znamená živé vysielanie.",
-        "Ak nájdeš .M2TS, obraz neobsahuje stopy z kamery.",
-        "AVCHD používa v tejto lekcii iba .VOB."
-      ],
-      "correct": 0,
-      "explanation": "Transportný súbor má aj záznamové použitia. Treba zohľadniť pôvod súboru.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "AVCHD",
-            "Kamerové súbory .MTS a .M2TS"
-          ],
-          [
-            "MPEG-TS",
-            "Použitie aj pri televíznom prenose"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-086",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 3,
-      "question": "Pri revízii archívu máš .vob z DVD a .wmv zo staršieho projektu. Čo urobíš pred ich importom?",
-      "answers": [
-        "Overím kodek .vob a použijem ten istý údaj aj pre .wmv.",
-        "Určím pravdepodobný obal podľa pôvodu a prípony, potom overím stopy a podporu.",
-        "Overím značku pôvodnej kamery a podľa nej určím kodek oboch súborov.",
-        "Overím len prípony, lebo tie určujú aj všetky kodeky v súbore."
-      ],
-      "correct": 1,
-      "explanation": "Prehľad slúži na prvotnú orientáciu. Obsah a kompatibilitu treba zistiť pre každý súbor zvlášť.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "VOB",
-            "DVD-Video"
-          ],
-          [
-            "AVI",
-            "Starší kontajner"
-          ],
-          [
-            ".wmv",
-            "Typická prípona Windows Media videa v ASF"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-087",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 3,
-      "question": "Inventár uvádza pri jednom súbore AVI aj H.264. Ako tieto údaje patria k sebe?",
-      "answers": [
-        "H.264 opisuje obal a AVI opisuje kódovanie obrazu.",
-        "Oba údaje označujú obal súboru.",
-        "AVI opisuje obal a H.264 opisuje kódovanie obrazu.",
-        "Oba údaje označujú kódovanie obrazu."
-      ],
-      "correct": 2,
-      "explanation": "Ide o dve rôzne vrstvy popisu súboru. Praktickú kompatibilitu kombinácie over v cieľovom nástroji.",
-      "support": {
-        "headers": [
-          "Údaj",
-          "Typ"
-        ],
-        "rows": [
-          [
-            "AVI",
-            "Kontajner"
-          ],
-          [
-            "H.264",
-            "Video kodek"
-          ],
-          [
-            "MPEG-PS",
-            "Kontajner typu Program Stream, napríklad .mpg"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-088-r1",
-      "subtopic": "Staršie a špecializované formáty",
-      "level": 3,
-      "question": "V priečinku sú .flv, .3gp a .vob. Kolega k starému webu správne priradil .flv, ale k DVD vybral .3gp. Čo opravíš?",
-      "answers": [
-        "Pre DVD vyberiem .flv a k webu dám .vob.",
-        "Pri DVD ponechám .3gp a k webu dám .vob.",
-        "Pre DVD aj web vyberiem .3gp.",
-        "Pre DVD vyberiem .vob a pri webe ponechám .flv."
-      ],
-      "correct": 3,
-      "explanation": "FLV zodpovedá starému Flash webu. VOB zodpovedá DVD-Video a 3GP sa spája so staršími mobilmi.",
-      "support": {
-        "headers": [
-          "Formát",
-          "Typické použitie alebo vlastnosť"
-        ],
-        "rows": [
-          [
-            "3GP",
-            "Starší mobil"
-          ],
-          [
-            "FLV",
-            "Starý web s Flash videom"
-          ],
-          [
-            "VOB",
-            "DVD-Video"
-          ],
-          [
-            "AVI",
-            "Starší kontajner Microsoftu"
-          ]
-        ]
-      }
-    },
-    {
-      "id": "v05-089",
-      "subtopic": "Praktická kontrola súboru",
-      "level": 1,
-      "question": "Kde sa dá overiť, aký je kodek obrazovej stopy konkrétneho klipu?",
-      "answers": [
-        "V technických údajoch o obrazovej stope.",
-        "V technických údajoch iba o zvukovej stope.",
-        "V príponovej časti názvu súboru.",
-        "V zozname titulkových jazykov."
-      ],
-      "correct": 0,
-      "explanation": "Vlastnosti súboru alebo stopy poskytujú informáciu o skutočnom kódovaní."
-    },
-    {
-      "id": "v05-090",
-      "subtopic": "Praktická kontrola súboru",
-      "level": 1,
-      "question": "Pred odovzdaním máš overiť, či sú titulky voliteľné. Ktorú položku hľadáš?",
-      "answers": [
-        "Jazykový štítok zvukovej stopy.",
-        "Samostatnú titulkovú stopu.",
-        "Text už napevno vložený do obrazu.",
-        "Kapitolu pomenovanú podľa jazyka."
-      ],
-      "correct": 1,
-      "explanation": "Voliteľné titulky potrebujú samostatnú stopu a podporu v cieľovom prehrávači."
-    },
-    {
-      "id": "v05-091",
-      "subtopic": "Praktická kontrola súboru",
-      "level": 2,
-      "question": "Klient žiada MP4 s H.264 a AAC. Informácie uvádzajú MP4, HEVC a AAC. Čo v novom exporte nastavíš inak?",
-      "answers": [
-        "Nahradím MP4 kontajnerom MOV.",
-        "Zmením iba príponu.",
-        "Vyberiem H.264 pre obraz.",
-        "Vyberiem iný zvukový kodek."
-      ],
-      "correct": 2,
-      "explanation": "Kontajner a zvuk vyhovujú. Nezhoduje sa obrazový kodek."
-    },
-    {
-      "id": "v05-092",
-      "subtopic": "Praktická kontrola súboru",
-      "level": 2,
-      "question": "Zákazka vyžaduje prepínateľné titulky. V hotovom súbore vidno text priamo na obraze a informácie neuvádzajú titulkovú stopu. Čo zistíš?",
-      "answers": [
-        "Samostatná stopa je prítomná vždy, keď je na obraze text.",
-        "Zákazka je splnená, ak je vpísaný text dobre čitateľný.",
-        "Stačí zmeniť jazykový štítok v metadátach.",
-        "Text je vpísaný do obrazu a zákazka vyžaduje samostatnú stopu."
-      ],
-      "correct": 3,
-      "explanation": "Vypálený text je súčasťou snímok. Divák ho ako stopu nezapne ani nevypne."
-    },
-    {
-      "id": "v05-093",
-      "subtopic": "Praktická kontrola súboru",
-      "level": 2,
-      "question": "Prehrávač otvorí MOV s ProRes, ale neprehrá jeho zvuk. Čo overíš ako prvé?",
-      "answers": [
-        "Či je v súbore zvuková stopa a či prehrávač podporuje jej kodek.",
-        "Či je obraz v požadovanom rozlíšení.",
-        "Či je zvolený správny jazyk titulkov.",
-        "Či má obrazová stopa potvrdený ProRes bez ohľadu na údaje o zvuku."
-      ],
-      "correct": 0,
-      "explanation": "Prítomnosť obrazu dokazuje prehratie obrazovej stopy. Zvuk má vlastné kódovanie."
-    },
-    {
-      "id": "v05-094",
-      "subtopic": "Praktická kontrola súboru",
-      "level": 2,
-      "question": "Server prijíma MP4 s H.264/AAC a tvoj upload je MOV s H.264/AAC. Ktorá požiadavka je podľa údajov nesplnená?",
-      "answers": [
-        "Obe požiadavky na kodeky.",
-        "Požiadavka na kontajner MP4.",
-        "Požiadavka na H.264 pre obraz.",
-        "Požiadavka na AAC pre zvuk."
-      ],
-      "correct": 1,
-      "explanation": "Zdrojový kontajner je MOV. Oba uvedené kodeky s požiadavkami súhlasia."
-    },
-    {
-      "id": "v05-095-r1",
-      "subtopic": "Praktická kontrola súboru",
-      "level": 3,
-      "question": "V MP4 sú texty vpísané do snímok a zároveň je prítomná samostatná titulková stopa. Klient chce, aby zmizol všetok text po vypnutí titulkov. Čo je potrebné v novom exporte?",
-      "answers": [
-        "Ponechať vpísaný text a odstrániť samostatnú titulkovú stopu.",
-        "Ponechať obe vrstvy, stačí zmeniť jazyk titulkov.",
-        "Použiť obraz bez vpísaného textu a ponechať samostatnú titulkovú stopu.",
-        "Vypnúť predvolené zobrazenie stopy a ponechať vpísaný text."
-      ],
-      "correct": 2,
-      "explanation": "Prepínač ovláda samostatnú titulkovú stopu. Text, ktorý zostane v snímkach, po vypnutí stopy stále vidno."
-    },
-    {
-      "id": "v05-096",
-      "subtopic": "Praktická kontrola súboru",
-      "level": 3,
-      "question": "Dodávka má mať presne dva zvukové jazyky a prepínateľné titulky. Údaje uvádzajú dve zvukové stopy, ale oba jazyky sú označené „slovenčina“, a samostatné titulky. Čo je najpresnejší záver?",
-      "answers": [
-        "Dve zvukové stopy automaticky znamenajú dva rôzne jazyky.",
-        "Druhá stopa je určite anglická bez ohľadu na označenie.",
-        "Titulky dokazujú, že zvuk má dva rôzne jazyky.",
-        "Počet stôp sedí. Treba skontrolovať obsah jazykov aj ich označenie."
-      ],
-      "correct": 3,
-      "explanation": "Počet stôp, ich označenie a skutočný obsah sú odlišné údaje."
-    },
-    {
-      "id": "v05-097",
-      "subtopic": "Praktická kontrola súboru",
-      "level": 3,
-      "question": "Požiadavka je MP4 s H.264/AAC. Súbor A je MP4, H.264, AAC. Súbor B je MP4, H.264, AC-3. Ktorý spĺňa celú požiadavku?",
-      "answers": [
-        "Iba A, B má iný zvukový kodek.",
-        "Oba, MP4 a H.264 stačia.",
-        "Iba B, AC-3 je iný názov pre AAC.",
-        "Žiadny, pretože MP4 nevie uložiť AAC."
-      ],
-      "correct": 0,
-      "explanation": "Zvukový kodek je tiež súčasťou dodacej špecifikácie a v súbore B sa líši."
-    },
-    {
-      "id": "v05-098",
-      "subtopic": "Praktická kontrola súboru",
-      "level": 3,
-      "question": "Výstup má byť video s priehľadným pozadím v MOV + ProRes 4444. Údaje uvádzajú túto kombináciu, ale v prehrávači vidno jednoliate pozadie. Aký je ďalší rozumný krok?",
-      "answers": [
-        "Overiť iba to, či súbor používa MOV a ProRes 4444.",
-        "Overiť, či výstup skutočne obsahuje alfa kanál a či ho použitý nástroj zobrazí.",
-        "Overiť iba to, či je pozadie jednoliate pri prehrávaní.",
-        "Zmeniť len šírku a výšku exportu."
-      ],
-      "correct": 1,
-      "explanation": "Kodek môže podporovať alfa kanál, ale treba overiť jeho prítomnosť aj interpretáciu v cieľovom nástroji."
-    },
-    {
-      "id": "v05-099",
-      "subtopic": "Praktická kontrola súboru",
-      "level": 3,
-      "question": "Na strihovom počítači prehrávaš MOV s ProRes. Klient potvrdil iba MP4 s H.264/AAC. Ktorú verziu použiješ na odovzdanie a čo ponecháš na strih?",
-      "answers": [
-        "Pre klienta MOV + ProRes, na strih MP4 + H.264/AAC.",
-        "Pre klienta MP4 s ProRes, na strih MOV s H.264.",
-        "Pre klienta potvrdený MP4 + H.264/AAC, na strih MOV + ProRes.",
-        "Pre klienta MOV + ProRes, pretože na strihovom počítači funguje."
-      ],
-      "correct": 2,
-      "explanation": "Pri výbere sa riaď cieľovým zariadením a účelom konkrétnej kópie."
-    },
-    {
-      "id": "v05-100",
-      "subtopic": "Praktická kontrola súboru",
-      "level": 3,
-      "question": "Oba klipy majú MP4 a obraz H.264. Prvý má zvuk AAC, druhý AC-3. Na cieľovom zariadení hrá zvuk iba pri prvom. Čo máš overiť podľa tohto rozdielu?",
-      "answers": [
-        "Podporu H.264 pri druhom klipe.",
-        "Podporu AAC pri druhom klipe.",
-        "Podporu ďalšieho kontajnera pri druhom klipe.",
-        "Podporu AC-3 na cieľovom zariadení."
-      ],
-      "correct": 3,
-      "explanation": "Rovnaký obrazový kodek nevypovedá o tom, či zariadenie dokáže dekódovať konkrétny zvuk."
     }
   ]
 }
